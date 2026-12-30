@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:51:26.278Z",
+  "generated_at": "2026-12-30T18:30:29.142Z",
   "runs": [
     {
       "id": "actuia",
@@ -7,10 +7,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 2289,
+      "ms": 1402,
       "items": 15,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "arxiv_cs_ai",
@@ -18,10 +18,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1397,
+      "ms": 319,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "aws_ml",
@@ -29,10 +29,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 2661,
+      "ms": 243,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "clawlabs_free_models",
@@ -40,10 +40,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1476,
+      "ms": 202,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_cline_cline",
@@ -51,10 +51,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1906,
+      "ms": 523,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_codewhale_hq_codewhale",
@@ -62,10 +62,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 2292,
+      "ms": 1218,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_openai_codex",
@@ -73,10 +73,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1331,
+      "ms": 172,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_deepseek_ai_deepseek_harness",
@@ -84,10 +84,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1697,
+      "ms": 559,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "free_llm_catalog",
@@ -95,10 +95,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1610,
+      "ms": 709,
       "items": 580,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "google_ai_blog",
@@ -106,10 +106,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1771,
+      "ms": 528,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "deepmind_blog",
@@ -117,10 +117,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1467,
+      "ms": 391,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_aaif_goose_goose",
@@ -128,10 +128,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 2028,
+      "ms": 645,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "hn_algolia_0",
@@ -139,10 +139,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1810,
+      "ms": 5179,
       "items": 12,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "hn_algolia_1",
@@ -150,10 +150,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1940,
+      "ms": 6319,
       "items": 16,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_nousresearch_hermes_agent",
@@ -161,10 +161,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1458,
+      "ms": 1157,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "hf_blog",
@@ -172,21 +172,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1481,
+      "ms": 269,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "import_ai",
-      "source": "Import AI",
-      "tier": 2,
-      "ok": true,
-      "http_status": 200,
-      "ms": 1516,
-      "items": 18,
-      "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_kilo_org_kilocode",
@@ -194,10 +183,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1789,
+      "ms": 520,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "korben",
@@ -205,10 +194,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1507,
-      "items": 9,
+      "ms": 531,
+      "items": 10,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "litellm_prices",
@@ -216,10 +205,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 208,
+      "ms": 81,
       "items": 352,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "ml_mastery",
@@ -227,10 +216,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1450,
+      "ms": 345,
       "items": 10,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "models_dev",
@@ -238,10 +227,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1683,
+      "ms": 649,
       "items": 200,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "next_ink",
@@ -249,10 +238,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 2686,
+      "ms": 1949,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "numerama",
@@ -260,10 +249,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1479,
-      "items": 2,
+      "ms": 392,
+      "items": 3,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "nvidia_blog",
@@ -271,10 +260,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1489,
+      "ms": 356,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_cheaper_inference_omniroute",
@@ -282,10 +271,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 4172,
+      "ms": 3298,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "openai_news",
@@ -293,10 +282,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1589,
+      "ms": 512,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "yt_openai",
@@ -304,10 +293,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1455,
+      "ms": 373,
       "items": 10,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_anomalyco_opencode",
@@ -315,10 +304,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 2433,
+      "ms": 355,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_openhands_openhands",
@@ -326,10 +315,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 2163,
+      "ms": 813,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "openrouter_models",
@@ -337,10 +326,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1579,
+      "ms": 481,
       "items": 18,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_earendil_works_pi",
@@ -348,10 +337,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1928,
+      "ms": 691,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_qwenlm_qwen_code",
@@ -359,10 +348,10 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 2845,
+      "ms": 1581,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "simon_willison",
@@ -370,10 +359,10 @@
       "tier": 2,
       "ok": true,
       "http_status": 200,
-      "ms": 1473,
+      "ms": 371,
       "items": 15,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "gh_zoo_code_org_zoo_code",
@@ -381,10 +370,21 @@
       "tier": 1,
       "ok": true,
       "http_status": 200,
-      "ms": 1981,
+      "ms": 888,
       "items": 5,
       "error": null,
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "import_ai",
+      "source": "Import AI",
+      "tier": 2,
+      "ok": false,
+      "http_status": 403,
+      "ms": 254,
+      "items": 0,
+      "error": "HTTP 403",
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "mit_csail",
@@ -392,10 +392,10 @@
       "tier": 2,
       "ok": false,
       "http_status": null,
-      "ms": 4,
+      "ms": 6,
       "items": 0,
       "error": "Désactivée — page HTML « Client Challenge » servie en HTTP 200 (protection anti-bot), aucun élément RSS",
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "siecle_digital",
@@ -403,15 +403,15 @@
       "tier": 2,
       "ok": false,
       "http_status": null,
-      "ms": 2,
+      "ms": 3,
       "items": 0,
       "error": "Désactivée — HTTP 403 (protection anti-bot) y compris avec un User-Agent navigateur",
-      "ran_at": "2026-12-30T13:51:26.278Z"
+      "ran_at": "2026-12-30T18:30:29.142Z"
     }
   ],
   "summary": {
     "total": 37,
-    "ok": 35,
-    "failed": 2
+    "ok": 34,
+    "failed": 3
   }
 }

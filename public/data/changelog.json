@@ -1,4 +1,95 @@
 {
-  "generated_at": "2026-12-30T13:51:26.278Z",
-  "entries": []
+  "generated_at": "2026-12-30T18:30:29.142Z",
+  "entries": [
+    {
+      "id": "c_add_kilo/reflection/beam-contributor_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "added",
+      "entity_ref": "kilo/reflection/beam-contributor",
+      "before": null,
+      "after": "Reflection: Beam 1.0 Contributor (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_add_kilo/upstage/solar-mini-4-5-free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "added",
+      "entity_ref": "kilo/upstage/solar-mini-4-5-free",
+      "before": null,
+      "after": "Upstage: Solar Mini 4.5 (free) (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_add_kilo/recursive/flint-v1.1:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "added",
+      "entity_ref": "kilo/recursive/flint-v1.1:free",
+      "before": null,
+      "after": "Recursive: Flint 1.1 (free) (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_add_kilo/scaledown/toolcall_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "added",
+      "entity_ref": "kilo/scaledown/toolcall",
+      "before": null,
+      "after": "ScaleDown: Toolcall (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_add_kilo/scaledown/toolcall:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "added",
+      "entity_ref": "kilo/scaledown/toolcall:free",
+      "before": null,
+      "after": "ScaleDown: Toolcall (free) (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/nvidia/nemotron-3.5-super-vl:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "removed",
+      "entity_ref": "kilo/nvidia/nemotron-3.5-super-vl:free",
+      "before": "NVIDIA: Nemotron 3.5 Super VL (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "removed",
+      "entity_ref": "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "before": "NVIDIA: Nemotron 3 Nano Omni (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/nvidia/nemotron-3.5-lightning:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "removed",
+      "entity_ref": "kilo/nvidia/nemotron-3.5-lightning:free",
+      "before": "NVIDIA: Nemotron 3.5 Lightning (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/prime-intellect/intellect-4:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "removed",
+      "entity_ref": "kilo/prime-intellect/intellect-4:free",
+      "before": "Prime Intellect: INTELLECT-4 (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/~recursive/flint-latest:free_2026-12-30",
+      "date": "2026-12-30T18:30:29.142Z",
+      "kind": "removed",
+      "entity_ref": "kilo/~recursive/flint-latest:free",
+      "before": "Recursive: Flint Latest (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    }
+  ]
 }

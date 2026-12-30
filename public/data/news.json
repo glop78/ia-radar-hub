@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-30T13:51:26.278Z",
-  "count": 219,
+  "generated_at": "2026-12-30T18:30:29.142Z",
+  "count": 209,
   "items": [
+    {
+      "id": "n_e8bb0c53",
+      "title": "Exportation du catalogue OmniRoute Radar (glissant)",
+      "titleOriginal": "OmniRoute Radar catalog export (rolling)",
+      "summaryOriginal": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
+      "summary_fr": "Exportation stable du catalogue OmniRoute vers Radar. Mise à jour automatique; il ne s'agit PAS d'une version du produit.",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
+      "source": "OmniRoute (GitHub)",
+      "source_kind": "github",
+      "published_at": "2026-12-30T14:44:42.000Z",
+      "excerpt": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
+      "tags": [
+        "release",
+        "harness"
+      ],
+      "cluster_id": "c_b083afad",
+      "score": 85,
+      "verification_tier": "verified_api",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
     {
       "id": "n_c4088346",
       "title": "Agent Hermes canary canary.20261230T064714Z-v1.1.2",
@@ -23,7 +45,7 @@
       "cluster_id": "c_cce41c8a",
       "score": 85,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3ba03f67",
@@ -45,7 +67,7 @@
       "cluster_id": "c_b992fdc5",
       "score": 85,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_52c79e0f",
@@ -68,29 +90,7 @@
       "cluster_id": "c_ba188421",
       "score": 85,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_e8bb0c53",
-      "title": "Exportation du catalogue OmniRoute Radar (glissant)",
-      "titleOriginal": "OmniRoute Radar catalog export (rolling)",
-      "summaryOriginal": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
-      "summary_fr": "Exportation stable du catalogue OmniRoute vers Radar. Mise à jour automatique; il ne s'agit PAS d'une version du produit.",
-      "lang": "en",
-      "translationStatus": "auto_fr",
-      "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
-      "source": "OmniRoute (GitHub)",
-      "source_kind": "github",
-      "published_at": "2026-12-30T03:27:07.000Z",
-      "excerpt": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
-      "tags": [
-        "release",
-        "harness"
-      ],
-      "cluster_id": "c_b083afad",
-      "score": 85,
-      "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_85883c9f",
@@ -113,7 +113,7 @@
       "cluster_id": "c_b01f354d",
       "score": 85,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b7f322e6",
@@ -134,29 +134,28 @@
       "cluster_id": "c_987127b0",
       "score": 83,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
-      "id": "n_f267e9ab",
-      "title": "Show HN: Kanti TTS – Modèle de synthèse vocale neuronale open source de 254 Ko fonctionnant uniquement sur processeur",
-      "titleOriginal": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "summaryOriginal": "238 points · 81 commentaires — Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our…",
-      "summary_fr": "236 points · 80 commentaires — Kanti TTS est une série open source de modèles neuronaux de synthèse vocale extrêmement petits, optimisés pour une prononciation claire et de haute qualité des mots couramment utilisés. Nous sommes ravis de lancer un aperçu de deux de nos…",
+      "id": "n_9ada9af3",
+      "title": "Dropbox transforme le processus de lancement de produits avec AWS Quick",
+      "titleOriginal": "Dropbox transforms product launch process with AWS Quick",
+      "summaryOriginal": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that…",
+      "summary_fr": "Découvrez comment Dropbox a utilisé AWS Quick pour automatiser la préparation au lancement de produits. La plateforme d'orchestration de contenu pour la préparation au lancement (LRCOP) remplace un processus manuel de 40 heures consistant à compiler des notes de version, des FAQ et des guides d'assistance provenant de plus de 20 systèmes par un pipeline d'IA basé sur les flux rapides et les bases de connaissances AWS qui…",
       "lang": "en",
       "translationStatus": "auto_fr",
-      "url": "https://kantiai.com/",
-      "source": "Hacker News",
-      "source_kind": "api",
-      "published_at": "2026-12-29T14:34:56.000Z",
-      "excerpt": "238 points · 81 commentaires — Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "source": "AWS Machine Learning",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T16:32:47.000Z",
+      "excerpt": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that…",
       "tags": [
-        "hn",
-        "open_source"
+        "release"
       ],
-      "cluster_id": "c_4b4a2c1c",
-      "score": 83,
-      "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "cluster_id": "c_e26e2f35",
+      "score": 81,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5d12382c",
@@ -179,7 +178,7 @@
       "cluster_id": "c_db04df0c",
       "score": 81,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_906e85f4",
@@ -201,7 +200,7 @@
       "cluster_id": "c_e7855269",
       "score": 81,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5ffe2283",
@@ -223,7 +222,7 @@
       "cluster_id": "c_93c3cbb9",
       "score": 79,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_04fb9323",
@@ -247,7 +246,7 @@
       "cluster_id": "c_ba188421",
       "score": 79,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_e0219cd5",
@@ -269,30 +268,152 @@
       "cluster_id": "c_26f0372e",
       "score": 79,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
-      "id": "n_36309479",
-      "title": "Harnais DeepSeek v0.4.1-alpha.1",
-      "titleOriginal": "DeepSeek Harness v0.4.1-alpha.1",
-      "summaryOriginal": "中文 | English 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui 体验优化 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
-      "summary_fr": "Chinois | Anglais 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui Optimisation de l’expérience La mise en page Markdown des conversations améliore la lisibilité des réponses courtes, réduit l’espacement entre les titres, les liens et les paragraphes et améliore l’indentation des listes imbriquées. @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
+      "id": "n_7b25c10d",
+      "title": "Comment fonctionnent les LLM: un guide intuitif et visuel",
+      "titleOriginal": "How LLMs work, an intuitive and visual guide",
+      "summaryOriginal": "212 points · 28 commentaires",
+      "summary_fr": "212 points · 28 commentaires",
       "lang": "en",
       "translationStatus": "auto_fr",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
-      "source": "DeepSeek Harness (GitHub)",
-      "source_kind": "github",
-      "published_at": "2026-12-29T15:04:35.000Z",
-      "excerpt": "中文 | English 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui 体验优化 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "source": "Hacker News",
+      "source_kind": "api",
+      "published_at": "2026-12-30T16:38:29.000Z",
+      "excerpt": "212 points · 28 commentaires",
       "tags": [
-        "release",
-        "harness",
-        "agent"
+        "hn"
       ],
-      "cluster_id": "c_9c14c7c9",
-      "score": 79,
-      "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "cluster_id": "c_57d5821d",
+      "score": 75,
+      "verification_tier": "community_feed",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_64e669f7",
+      "title": "De la première connexion à l'application fonctionnelle: AWS Quick User Group – Bengaluru",
+      "titleOriginal": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "summaryOriginal": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the…",
+      "summary_fr": "Récapitulatif du premier meetup du groupe d'utilisateurs AWS Quick en Inde et dans la région APAC, qui s'est tenu à Bangalore le 13 octobre 2026. Quatre-vingt-dix-neuf participants, dont la plupart découvraient l’IA agentique pour la première fois, ont chacun créé une application fonctionnelle en un après-midi. Découvrez comment un consultant utilise AWS Quick chaque semaine, ce que les débutants ont créé et comment se lancer avec…",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+      "source": "AWS Machine Learning",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T16:30:52.000Z",
+      "excerpt": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the…",
+      "tags": [],
+      "cluster_id": "c_a28e9683",
+      "score": 75,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_7e5be081",
+      "title": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+      "titleOriginal": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+      "summaryOriginal": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les gouvernements devront se transformer en États-providence…",
+      "summary_fr": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les gouvernements devront se transformer en États-providence…",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta",
+      "source": "Next.ink",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T16:22:00.000Z",
+      "excerpt": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les gouvernements devront se transformer en États-providence…",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_57693e96",
+      "score": 75,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_877c18e0",
+      "title": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+      "titleOriginal": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+      "summaryOriginal": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauces par ses concurrents. Firefox se porte indéniablement…",
+      "summary_fr": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauces par ses concurrents. Firefox se porte indéniablement…",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma",
+      "source": "Next.ink",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T14:56:45.000Z",
+      "excerpt": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauces par ses concurrents. Firefox se porte indéniablement…",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_4514df65",
+      "score": 75,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_7a945dd5",
+      "title": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
+      "titleOriginal": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
+      "summaryOriginal": "Mise à jour du 30 décembre à 15h00. Le pirate 0xRuby a mis en vente ce qu’il affirme avoir récupéré sur le site de l’Assemblée nationale (via un dump des bases de données). Le total représenterait 35 millions de lignes et près de 60 000 comptes. Il y aurait également les secrets et configurations du […]",
+      "summary_fr": "Mise à jour du 30 décembre à 15h00. Le pirate 0xRuby a mis en vente ce qu’il affirme avoir récupéré sur le site de l’Assemblée nationale (via un dump des bases de données). Le total représenterait 35 millions de lignes et près de 60 000 comptes. Il y aurait également les secrets et configurations du […]",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage",
+      "source": "Next.ink",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T14:09:52.000Z",
+      "excerpt": "Mise à jour du 30 décembre à 15h00. Le pirate 0xRuby a mis en vente ce qu’il affirme avoir récupéré sur le site de l’Assemblée nationale (via un dump des bases de données). Le total représenterait 35 millions de lignes et près de 60 000 comptes. Il y aurait également les secrets et configurations du […]",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_9814e037",
+      "score": 75,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_90c05ace",
+      "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+      "titleOriginal": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+      "summaryOriginal": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+      "summary_fr": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://korben.info/asus-faille-touchpad-pilotes.html",
+      "source": "Korben",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T14:09:05.000Z",
+      "excerpt": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_43e65dc5",
+      "score": 75,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_b640bf18",
+      "title": "House of the Dragon : pas de panique, voici l’arbre généalogique des Targaryen",
+      "titleOriginal": "House of the Dragon : pas de panique, voici l’arbre généalogique des Targaryen",
+      "summaryOriginal": "House of the Dragon met en scène une vaste galerie de personnages, dont beaucoup viennent d'une seule famille, la dynastie Targaryen. Pour ne rien arranger, ses membres ont tendance à utiliser les mêmes prénoms. Voilà un arbre généalogique pour s'y retrouver.",
+      "summary_fr": "House of the Dragon met en scène une vaste galerie de personnages, dont beaucoup viennent d'une seule famille, la dynastie Targaryen. Pour ne rien arranger, ses membres ont tendance à utiliser les mêmes prénoms. Voilà un arbre généalogique pour s'y retrouver.",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://www.numerama.com/pop-culture/1138566-house-of-the-dragon-pas-de-panique-voici-larbre-genealogique-des-targaryen.html",
+      "source": "Numerama",
+      "source_kind": "rss",
+      "published_at": "2026-12-30T13:55:06.000Z",
+      "excerpt": "House of the Dragon met en scène une vaste galerie de personnages, dont beaucoup viennent d'une seule famille, la dynastie Targaryen. Pour ne rien arranger, ses membres ont tendance à utiliser les mêmes prénoms. Voilà un arbre généalogique pour s'y retrouver.",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_ce69af1d",
+      "score": 75,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_4249b0cf",
@@ -311,7 +432,7 @@
       "cluster_id": "c_63ddd802",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0b50576b",
@@ -332,7 +453,7 @@
       "cluster_id": "c_afee67a1",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d278233a",
@@ -353,7 +474,7 @@
       "cluster_id": "c_de192858",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_787c7684",
@@ -375,7 +496,7 @@
       "cluster_id": "c_0463eb83",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_efcc9a11",
@@ -394,7 +515,7 @@
       "cluster_id": "c_85a71754",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0a182cce",
@@ -415,7 +536,7 @@
       "cluster_id": "c_21cc773a",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c07f3563",
@@ -434,7 +555,7 @@
       "cluster_id": "c_aa456c3c",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3fd43714",
@@ -453,7 +574,7 @@
       "cluster_id": "c_c72e59dd",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fe8aa92d",
@@ -474,7 +595,7 @@
       "cluster_id": "c_21cc773a",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_f65d8fa1",
@@ -493,7 +614,7 @@
       "cluster_id": "c_1d5b14ae",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_63229b13",
@@ -512,16 +633,16 @@
       "cluster_id": "c_3a5a60da",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5b7fe942",
-      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "title": "L'intérêt d'un suivi adaptatif pour apprendre à partir d'étiquettes vérifiées de manière sélective",
       "titleOriginal": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
       "summaryOriginal": "arXiv:2612.45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agnostic classification…",
-      "summary_fr": "",
+      "summary_fr": "arXiv: 2612.45685v1 Type d’annonce: nouveau Résumé: Une règle de filtrage aléatoire détermine si une étiquette d’apprentissage est vérifiée. Une fois la vérification terminée, les évaluations supplémentaires des règles ne peuvent qu’expliquer pourquoi un élément a été sélectionné. Dans quelle mesure de telles évaluations peuvent-elles améliorer l’apprentissage? Nous donnons des bornes minimax correspondantes pour la classification agnostique…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://arxiv.org/abs/2612.45685",
       "source": "arXiv cs.AI",
       "source_kind": "rss",
@@ -533,16 +654,16 @@
       "cluster_id": "c_6d84ec14",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fc4868a8",
-      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "title": "RelShield: des boucliers aussi permissifs que possible pour les agents utilisant des outils sur des données relationnelles",
       "titleOriginal": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
       "summaryOriginal": "arXiv:2612.45692v1 Announce Type: new Abstract: Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they modify. Existing guardrails typically enforce safety specifications over…",
-      "summary_fr": "",
+      "summary_fr": "arXiv: 2612.45692v1 Type d’annonce: nouveau Résumé: Les agents linguistiques utilisant des outils peuvent automatiser les processus métier sans coder en dur un flux de contrôle distinct pour chaque demande d’utilisateur, mais ils doivent néanmoins satisfaire aux exigences permanentes concernant les données qu’ils modifient. Les garde-fous existants appliquent généralement des spécifications de sécurité sur…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://arxiv.org/abs/2612.45692",
       "source": "arXiv cs.AI",
       "source_kind": "rss",
@@ -554,16 +675,16 @@
       "cluster_id": "c_35142243",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_814a6d45",
-      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "title": "L'IA est-elle au service de l'humanité ou l'humanité est-elle au service de l'IA? Un cadre multidimensionnel pour évaluer les avantages pour l'être humain, les coûts des ressources et les risques sociétaux",
       "titleOriginal": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
       "summaryOriginal": "arXiv:2612.45710v1 Announce Type: new Abstract: The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources, alongside employment displacement, inequality,…",
-      "summary_fr": "",
+      "summary_fr": "arXiv: 2612.45710v1 Type d’annonce: nouveau Résumé: Les progrès rapides de l’intelligence artificielle (IA) ont amélioré la productivité, les découvertes scientifiques et les opportunités économiques. Cependant, les demandes croissantes de ressources financières, humaines, informatiques et environnementales, ainsi que les suppressions d’emplois, les inégalités…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://arxiv.org/abs/2612.45710",
       "source": "arXiv cs.AI",
       "source_kind": "rss",
@@ -573,16 +694,16 @@
       "cluster_id": "c_0633d88a",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b6fb0363",
       "title": "Jarvis",
       "titleOriginal": "Jarvis",
       "summaryOriginal": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
-      "summary_fr": "",
+      "summary_fr": "Utiliser Skydive d’OpenAI pour contrôler vocalement Bambu Studio sur mon Mac, décrire à voix haute un objet 3D simple qu’il modélise ensuite et envoie à l’imprimante, c’est l’expérience la plus proche de Jarvis de Tony Stark que j’aie jamais vécue. Tags: IA générative, OpenAI, impression 3D, IA, LLM",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis",
       "source": "Simon Willison",
       "source_kind": "rss",
@@ -592,117 +713,16 @@
       "cluster_id": "c_83a2bf36",
       "score": 75,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_72e781e9",
-      "title": "Reuse Layer: What compounds when AI engineers leave the room",
-      "titleOriginal": "Reuse Layer: What compounds when AI engineers leave the room",
-      "summaryOriginal": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse…",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
-      "source": "AWS Machine Learning",
-      "source_kind": "rss",
-      "published_at": "2026-12-29T16:52:04.000Z",
-      "excerpt": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse…",
-      "tags": [
-        "agent"
-      ],
-      "cluster_id": "c_e4cdc897",
-      "score": 75,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_75c03313",
-      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-      "titleOriginal": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-      "summaryOriginal": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
-      "source": "AWS Machine Learning",
-      "source_kind": "rss",
-      "published_at": "2026-12-29T16:50:05.000Z",
-      "excerpt": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
-      "tags": [
-        "agent"
-      ],
-      "cluster_id": "c_88842c51",
-      "score": 75,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_b1e17ca9",
-      "title": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-      "titleOriginal": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-      "summaryOriginal": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement…",
-      "summary_fr": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement…",
-      "lang": "fr",
-      "translationStatus": "native_fr",
-      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere",
-      "source": "Next.ink",
-      "source_kind": "rss",
-      "published_at": "2026-12-29T15:25:11.000Z",
-      "excerpt": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement…",
-      "tags": [
-        "fr"
-      ],
-      "cluster_id": "c_d8e5be12",
-      "score": 75,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_00f4475f",
-      "title": "60 of our biggest announcements in 2026",
-      "titleOriginal": "60 of our biggest announcements in 2026",
-      "summaryOriginal": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "source": "Google AI",
-      "source_kind": "rss",
-      "published_at": "2026-12-29T15:00:00.000Z",
-      "excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "tags": [],
-      "cluster_id": "c_1541aa14",
-      "score": 75,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_b293bb81",
-      "title": "The latest AI news we announced in December 2026",
-      "titleOriginal": "The latest AI news we announced in December 2026",
-      "summaryOriginal": "Here are Google’s latest AI updates from December 2026",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "source": "Google AI",
-      "source_kind": "rss",
-      "published_at": "2026-12-29T15:00:00.000Z",
-      "excerpt": "Here are Google’s latest AI updates from December 2026",
-      "tags": [],
-      "cluster_id": "c_e581b413",
-      "score": 75,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fd0cfc78",
-      "title": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
+      "title": "Agent Hermes canary canary.20261229T064713Z-v1.1.2",
       "titleOriginal": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
       "summaryOriginal": "Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Release Date: December 29, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and…",
-      "summary_fr": "",
+      "summary_fr": "Agent Hermes v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Date de sortie: 29 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
       "source": "Hermes Agent (GitHub)",
       "source_kind": "github",
@@ -716,16 +736,16 @@
       "cluster_id": "c_cce41c8a",
       "score": 75,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_42d01214",
       "title": "Codex CLI 0.181.0-alpha.34",
       "titleOriginal": "Codex CLI 0.181.0-alpha.34",
       "summaryOriginal": "Release 0.181.0-alpha.34",
-      "summary_fr": "",
+      "summary_fr": "Version 0.181.0-alpha.34",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
       "source": "Codex CLI (GitHub)",
       "source_kind": "github",
@@ -739,16 +759,16 @@
       "cluster_id": "c_d4c303c4",
       "score": 75,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_cbb3f674",
-      "title": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
+      "title": "Agent Hermes canary canary.20261228T065539Z-v1.1.2",
       "titleOriginal": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
       "summaryOriginal": "Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and…",
-      "summary_fr": "",
+      "summary_fr": "Agent Hermes v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Date de sortie: 28 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
       "source": "Hermes Agent (GitHub)",
       "source_kind": "github",
@@ -762,16 +782,16 @@
       "cluster_id": "c_cce41c8a",
       "score": 75,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_ead03992",
-      "title": "Hermes Agent canary canary.20261228T024322Z-v1.1.2",
+      "title": "Agent Hermes canary canary.20261228T024322Z-v1.1.2",
       "titleOriginal": "Hermes Agent canary canary.20261228T024322Z-v1.1.2",
       "summaryOriginal": "Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and…",
-      "summary_fr": "",
+      "summary_fr": "Agent Hermes v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Date de sortie: 28 décembre 2026 Téléchargements Hermes Bureau Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
       "source": "Hermes Agent (GitHub)",
       "source_kind": "github",
@@ -785,16 +805,16 @@
       "cluster_id": "c_cce41c8a",
       "score": 75,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_9f205e14",
-      "title": "Hermes Agent v1.1.2",
+      "title": "Agent Hermes v1.1.2",
       "titleOriginal": "Hermes Agent v1.1.2",
       "summaryOriginal": "Hermes Agent v1.1.2 Release Date: December 27, 2026 Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this…",
-      "summary_fr": "",
+      "summary_fr": "Hermes Agent v1.1.2 Date de sortie: 27 décembre 2026 Version corrective. Ce tag regroupe les 343 PR fusionnées depuis la v1.1.1 dans une version stable pour chaque canal: les applications de bureau (macOS.dmg/.zip, installateurs Windows, AppImages Linux), l'application Microsoft Store, l'interface de ligne de commande (CLI), Docker et Hermes Cloud. Notes complètes et sélectionnées pour cette…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
       "source": "Hermes Agent (GitHub)",
       "source_kind": "github",
@@ -808,7 +828,29 @@
       "cluster_id": "c_cce41c8a",
       "score": 75,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_f267e9ab",
+      "title": "Show HN: Kanti TTS – Modèle de synthèse vocale neuronale open source de 254 Ko fonctionnant uniquement sur processeur",
+      "titleOriginal": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "summaryOriginal": "244 points · 88 commentaires — Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our…",
+      "summary_fr": "236 points · 80 commentaires — Kanti TTS est une série open source de modèles neuronaux de synthèse vocale extrêmement petits, optimisés pour une prononciation claire et de haute qualité des mots couramment utilisés. Nous sommes ravis de lancer un aperçu de deux de nos…",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://kantiai.com/",
+      "source": "Hacker News",
+      "source_kind": "api",
+      "published_at": "2026-12-29T14:34:56.000Z",
+      "excerpt": "244 points · 88 commentaires — Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our…",
+      "tags": [
+        "hn",
+        "open_source"
+      ],
+      "cluster_id": "c_4b4a2c1c",
+      "score": 73,
+      "verification_tier": "community_feed",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0c3b0d18",
@@ -830,16 +872,39 @@
       "cluster_id": "c_49248ae9",
       "score": 71,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_36309479",
+      "title": "Harnais DeepSeek v0.4.1-alpha.1",
+      "titleOriginal": "DeepSeek Harness v0.4.1-alpha.1",
+      "summaryOriginal": "中文 | English 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui 体验优化 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
+      "summary_fr": "Chinois | Anglais 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui Optimisation de l’expérience La mise en page Markdown des conversations améliore la lisibilité des réponses courtes, réduit l’espacement entre les titres, les liens et les paragraphes et améliore l’indentation des listes imbriquées. @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
+      "source": "DeepSeek Harness (GitHub)",
+      "source_kind": "github",
+      "published_at": "2026-12-29T15:04:35.000Z",
+      "excerpt": "中文 | English 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui 体验优化 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
+      "tags": [
+        "release",
+        "harness",
+        "agent"
+      ],
+      "cluster_id": "c_9c14c7c9",
+      "score": 69,
+      "verification_tier": "verified_api",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3f4b5f41",
-      "title": "DeepSeek Harness v0.4.0-rc.2",
+      "title": "Harnais DeepSeek v0.4.0-rc.2",
       "titleOriginal": "DeepSeek Harness v0.4.0-rc.2",
       "summaryOriginal": "中文 | English 问题修复 write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205 Bug Fixes New files created via write, apply_patch, and similar tools now use 0644 instead of the previous restrictive 0600 permissions. by @tianyicui Fixed the fork button not showing…",
-      "summary_fr": "",
+      "summary_fr": "中文 | Anglais 问题修复 Les opérations de création de fichiers des outils write, apply_patch, etc. utilisent désormais les autorisations 0644 au lieu des autorisations 0600 qui limitaient précédemment les accès en lecture. @tianyicui Correction du problème selon lequel les tours terminés ou arrêtés manuellement pouvaient ne pas afficher le bouton de branchement dans certains résultats. @liukx0205 Corrections de bugs Les nouveaux fichiers créés via write, apply_patch et des outils similaires utilisent désormais les autorisations 0644 au lieu des autorisations 0600 restrictives utilisées précédemment. par @tianyicui Correction du problème d’affichage du bouton Fork…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2",
       "source": "DeepSeek Harness (GitHub)",
       "source_kind": "github",
@@ -853,14 +918,14 @@
       "cluster_id": "c_9c14c7c9",
       "score": 69,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0c0c8c30",
       "title": "OpenCode v2.7.0",
       "titleOriginal": "OpenCode v2.7.0",
       "summaryOriginal": "Highlights Call OpenCode from Code Mode: Scripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\"), controlled by the new opencode_api permission. (#76688, #76081, #77067, #77072) Web fetching moves into Code Mode: Replaced the standalone webfetch tool with fetch() inside Code Mode, still…",
-      "summary_fr": "",
+      "summary_fr": "Points forts Appel d’OpenCode à partir du mode Code: les scripts peuvent désormais appeler les routes de l’API OpenCode figurant sur la liste d’autorisation avec fetch(\"opencode:///api/...\"), contrôlées par la nouvelle autorisation opencode_api. (#76688, #76081, #77067, #77072) La récupération Web passe en mode Code: remplacement de l’outil webfetch autonome par fetch() dans le mode Code, toujours…",
       "lang": "en",
       "translationStatus": "auto_fr",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
@@ -876,14 +941,14 @@
       "cluster_id": "c_4a3d95ab",
       "score": 69,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_264d7d14",
       "title": "Kilo Code JetBrains 7.2.1",
       "titleOriginal": "Kilo Code JetBrains 7.2.1",
       "summaryOriginal": "Added Hosted Kilo Cloud sessions in Agent Manager, sharing the worktree editor chrome with local sessions, including session rows, date groups, badges, busy spinners, and refresh from the row menu. Cloud workspace management: create, switch, and delete Cloud workspaces, remember the profile per repository, and apply…",
-      "summary_fr": "",
+      "summary_fr": "Ajout des sessions Kilo Cloud hébergées dans Agent Manager, partageant l'interface de l'éditeur de l'arborescence de travail avec les sessions locales, y compris les lignes de session, les groupes de dates, les badges, les indicateurs d'activité et l'actualisation à partir du menu de la ligne. Gestion des espaces de travail Cloud: créez, changez et supprimez des espaces de travail Cloud, mémorisez le profil par dépôt et appliquez…",
       "lang": "en",
       "translationStatus": "auto_fr",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1",
@@ -899,7 +964,108 @@
       "cluster_id": "c_e5f185d2",
       "score": 69,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_72e781e9",
+      "title": "Couche de réutilisation: ce qui se passe lorsque les ingénieurs en IA quittent la pièce",
+      "titleOriginal": "Reuse Layer: What compounds when AI engineers leave the room",
+      "summaryOriginal": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse…",
+      "summary_fr": "Lorsque les ingénieurs en IA déployés en première ligne partent, les prompts, les pipelines et les évaluations qu'ils ont affinés partent avec eux. Cet article présente l’architecture d’une couche de réutilisation, un catalogue régi qui intègre, enrichit et met en évidence des éléments constitutifs validés en fonction de leur finalité, afin que les ingénieurs et les agents d’IA puissent les trouver, leur faire confiance et les réutiliser…",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "source": "AWS Machine Learning",
+      "source_kind": "rss",
+      "published_at": "2026-12-29T16:52:04.000Z",
+      "excerpt": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse…",
+      "tags": [
+        "agent"
+      ],
+      "cluster_id": "c_e4cdc897",
+      "score": 65,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_75c03313",
+      "title": "Pas d'humain, pas de navigateur, pas de problème: accès au modèle régi par Amazon Bedrock AgentCore",
+      "titleOriginal": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "summaryOriginal": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "summary_fr": "Les agents de codage fonctionnent de plus en plus sans surveillance, sans qu'aucun humain ne soit présent pour effectuer la connexion dans le navigateur. Cet article explique comment attribuer à chaque agent sa propre identité machine, de courte durée et révocable, ainsi qu'un accès régi aux modèles par le biais des cibles d'inférence de la passerelle Amazon Bedrock AgentCore, en utilisant l'octroi d'autorisations par identifiants client OAuth 2.0.",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "source_kind": "rss",
+      "published_at": "2026-12-29T16:50:05.000Z",
+      "excerpt": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "tags": [
+        "agent"
+      ],
+      "cluster_id": "c_88842c51",
+      "score": 65,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_b1e17ca9",
+      "title": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+      "titleOriginal": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+      "summaryOriginal": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement…",
+      "summary_fr": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement…",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere",
+      "source": "Next.ink",
+      "source_kind": "rss",
+      "published_at": "2026-12-29T15:25:11.000Z",
+      "excerpt": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement…",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_d8e5be12",
+      "score": 65,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_00f4475f",
+      "title": "60 de nos plus grandes annonces en 2026",
+      "titleOriginal": "60 of our biggest announcements in 2026",
+      "summaryOriginal": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "summary_fr": "Un calendrier mois par mois de 60 de nos principaux lancements Google AI en 2026, notamment Gemini 4, Gemini Omni, Pixel 11 et plus encore.",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "source": "Google AI",
+      "source_kind": "rss",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "tags": [],
+      "cluster_id": "c_1541aa14",
+      "score": 65,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_b293bb81",
+      "title": "Les dernières actualités sur l’IA que nous avons annoncées en décembre 2026",
+      "titleOriginal": "The latest AI news we announced in December 2026",
+      "summaryOriginal": "Here are Google’s latest AI updates from December 2026",
+      "summary_fr": "Voici les dernières mises à jour de Google en matière d’IA, datant de décembre 2026",
+      "lang": "en",
+      "translationStatus": "auto_fr",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI",
+      "source_kind": "rss",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "excerpt": "Here are Google’s latest AI updates from December 2026",
+      "tags": [],
+      "cluster_id": "c_e581b413",
+      "score": 65,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_453bd4a4",
@@ -921,7 +1087,7 @@
       "cluster_id": "c_634cf610",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_029e8780",
@@ -942,14 +1108,14 @@
       "cluster_id": "c_10d31430",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_9aa802ea",
       "title": "Apprendre aux agents d’IA à dire « Je ne sais pas »: abstention et remontée en Python",
       "titleOriginal": "Teaching AI Agents to Say ‘I Don’t Know’: Abstention and Escalation in Python",
       "summaryOriginal": "In this article, you will learn how to build a lightweight abstention and escalation router that lets an AI agent decide when to answer, ask...",
-      "summary_fr": "",
+      "summary_fr": "Dans cet article, vous allez apprendre à créer un routeur d'abstention et de remontée léger qui permet à un agent d'IA de décider quand répondre, poser des questions...",
       "lang": "en",
       "translationStatus": "auto_fr",
       "url": "https://machinelearningmastery.com/teaching-ai-agents-to-say-i-dont-know-abstention-and-escalation-in-python",
@@ -963,21 +1129,21 @@
       "cluster_id": "c_00e4a226",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_f2131079",
       "title": "Show HN: Trapman – Un labyrinthe de pièges à l'infini pour les agents d'attaque de l'IA comme ARTEX",
       "titleOriginal": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summaryOriginal": "149 points · 38 commentaires — So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I…",
-      "summary_fr": "",
+      "summaryOriginal": "174 points · 47 commentaires — So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I…",
+      "summary_fr": "174 points · 47 commentaires — J’ai donc regardé ARTEX et j’ai été choqué. Je me suis dit: et si je pouvais créer un monde d’infrastructures qui se décompose à la volée pour les attaquants comme ARTEX, afin de les occuper, de les ralentir et de leur faire perdre tous leurs tokens? Alors j’ai…",
       "lang": "en",
       "translationStatus": "auto_fr",
       "url": "https://github.com/colombo-77/trapman",
       "source": "Hacker News",
       "source_kind": "api",
       "published_at": "2026-12-29T11:30:35.000Z",
-      "excerpt": "149 points · 38 commentaires — So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I…",
+      "excerpt": "174 points · 47 commentaires — So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I…",
       "tags": [
         "hn",
         "agent"
@@ -985,7 +1151,7 @@
       "cluster_id": "c_8bb7bb6d",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_4276f902",
@@ -1006,7 +1172,7 @@
       "cluster_id": "c_beed2446",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_bac2894a",
@@ -1027,7 +1193,7 @@
       "cluster_id": "c_71652615",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8f4d87ed",
@@ -1048,7 +1214,7 @@
       "cluster_id": "c_fae0b41b",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_bdab8186",
@@ -1069,7 +1235,7 @@
       "cluster_id": "c_c5373159",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_10922094",
@@ -1090,7 +1256,7 @@
       "cluster_id": "c_bbc03406",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_a70233c6",
@@ -1111,37 +1277,37 @@
       "cluster_id": "c_9d1095e0",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8da20597",
       "title": "Show HN: Stem Fission, un nouveau modèle de séparation des sources musicales",
       "titleOriginal": "Show HN: Stem Fission, a new music source separation model",
-      "summaryOriginal": "155 points · 47 commentaires — Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you…",
-      "summary_fr": "",
+      "summaryOriginal": "155 points · 48 commentaires — Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you…",
+      "summary_fr": "155 points · 48 commentaires — Bonjour à tous! Je m'appelle Reuben et je dirige l'équipe qui a créé Stem Fission, un nouveau modèle de séparation des sources musicales. Il prend une chanson et en sépare les voix/la batterie/la basse/les autres instruments. Certains d'entre vous…",
       "lang": "en",
       "translationStatus": "auto_fr",
       "url": "https://github.com/facebookresearch/stem-fission",
       "source": "Hacker News",
       "source_kind": "api",
       "published_at": "2026-12-28T21:28:47.000Z",
-      "excerpt": "155 points · 47 commentaires — Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you…",
+      "excerpt": "155 points · 48 commentaires — Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you…",
       "tags": [
         "hn"
       ],
       "cluster_id": "c_f7650ca3",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_87e51e5d",
-      "title": "LLMs compel us to do more and more, faster and faster, less and less well",
+      "title": "Les LLM nous obligent à faire de plus en plus, de plus en plus vite, de moins en moins bien",
       "titleOriginal": "LLMs compel us to do more and more, faster and faster, less and less well",
       "summaryOriginal": "27 points · 2 commentaires",
-      "summary_fr": "",
+      "summary_fr": "27 points · 2 commentaires",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
       "source": "Hacker News",
       "source_kind": "api",
@@ -1153,28 +1319,28 @@
       "cluster_id": "c_cb8b90d8",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_6397f99c",
-      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "title": "Les autorités de réglementation ont imputé aux passagers les traumatismes crâniens liés aux montagnes russes de Six Flags",
       "titleOriginal": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
-      "summaryOriginal": "136 points · 36 commentaires",
-      "summary_fr": "",
+      "summaryOriginal": "137 points · 36 commentaires",
+      "summary_fr": "137 points · 36 commentaires",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://lamaterial.com/p/x2-six-flags-investigation",
       "source": "Hacker News",
       "source_kind": "api",
       "published_at": "2026-12-28T20:39:24.000Z",
-      "excerpt": "136 points · 36 commentaires",
+      "excerpt": "137 points · 36 commentaires",
       "tags": [
         "hn"
       ],
       "cluster_id": "c_3faaddaf",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_846fd06f",
@@ -1196,16 +1362,16 @@
       "cluster_id": "c_1a7cce0b",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_101d7f7d",
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "title": "Kit d’approvisionnement des fournisseurs et CLI OWASP LLM v2.0 et NIST AI 600-1",
       "titleOriginal": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
       "summaryOriginal": "40 points · 1 commentaires",
-      "summary_fr": "",
+      "summary_fr": "40 points · 1 commentaire",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
       "source": "Hacker News",
       "source_kind": "api",
@@ -1217,37 +1383,37 @@
       "cluster_id": "c_16df265c",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_161c433e",
-      "title": "Why is everyone excited to be unemployed?",
+      "title": "Pourquoi tout le monde est-il ravi d'être au chômage?",
       "titleOriginal": "Why is everyone excited to be unemployed?",
-      "summaryOriginal": "102 points · 107 commentaires",
-      "summary_fr": "",
+      "summaryOriginal": "104 points · 107 commentaires",
+      "summary_fr": "104 points · 107 commentaires",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://foal.neocities.org/post/llm_programming",
       "source": "Hacker News",
       "source_kind": "api",
       "published_at": "2026-12-28T18:39:27.000Z",
-      "excerpt": "102 points · 107 commentaires",
+      "excerpt": "104 points · 107 commentaires",
       "tags": [
         "hn"
       ],
       "cluster_id": "c_302bcb43",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_7621d667",
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "title": "Comment WEX a créé une passerelle MCP partagée et sensible à l'identité pour les personnes et les agents avec Amazon Bedrock AgentCore",
       "titleOriginal": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
       "summaryOriginal": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable…",
-      "summary_fr": "",
+      "summary_fr": "Comment WEX et AWS Professional Services ont créé une passerelle MCP (Model Context Protocol) partagée et sensible à l'identité sur Amazon Bedrock AgentCore. Elle offre à près de 6 500 personnes et à un nombre croissant d’agents d’IA un accès régi et authentifié par Okta à des systèmes d’entreprise tels que Jira, GitHub et Splunk, chaque action étant traçable…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
       "source": "AWS Machine Learning",
       "source_kind": "rss",
@@ -1259,16 +1425,16 @@
       "cluster_id": "c_88842c51",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5db3d8d8",
-      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "title": "Présentation des agents gérés Amazon Bedrock pour OpenAI (version préliminaire)",
       "titleOriginal": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
       "summaryOriginal": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your…",
-      "summary_fr": "",
+      "summary_fr": "Amazon Bedrock Managed Agents for OpenAI (BMA) exécute la boucle d'agent Codex d'OpenAI en tant que fonctionnalité gérée sur Amazon Bedrock, ce qui vous permet de créer et d'exécuter des agents à long terme et à état conservé, tout en maintenant l'inférence et l'état de la session sur Amazon Bedrock et l'exécution des outils sur les ressources de calcul que vous contrôlez. Découvrez ce qu'est un agent et créez votre…",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "source": "AWS Machine Learning",
       "source_kind": "rss",
@@ -1280,16 +1446,16 @@
       "cluster_id": "c_88842c51",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5f5d61a6",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "title": "Conception pour des modèles en évolution rapide: gestion de la fin de vie des modèles de fondation sur Amazon Bedrock",
       "titleOriginal": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
       "summaryOriginal": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing…",
       "summary_fr": "",
       "lang": "en",
-      "translationStatus": "untranslated",
+      "translationStatus": "auto_fr",
       "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
       "source": "AWS Machine Learning",
       "source_kind": "rss",
@@ -1299,7 +1465,7 @@
       "cluster_id": "c_88842c51",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_70adfcd9",
@@ -1318,7 +1484,7 @@
       "cluster_id": "c_6cb8e331",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_197d7849",
@@ -1339,28 +1505,7 @@
       "cluster_id": "c_acc5b542",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_1dd378e0",
-      "title": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
-      "titleOriginal": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
-      "summaryOriginal": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure judiciaire montrent aussi que le groupe n’avait guère intérêt à leur envoyer des lecteurs. C’est le secret…",
-      "summary_fr": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure judiciaire montrent aussi que le groupe n’avait guère intérêt à leur envoyer des lecteurs. C’est le secret…",
-      "lang": "fr",
-      "translationStatus": "native_fr",
-      "url": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens",
-      "source": "Next.ink",
-      "source_kind": "rss",
-      "published_at": "2026-12-28T14:23:39.000Z",
-      "excerpt": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure judiciaire montrent aussi que le groupe n’avait guère intérêt à leur envoyer des lecteurs. C’est le secret…",
-      "tags": [
-        "fr"
-      ],
-      "cluster_id": "c_7bc3fdd1",
-      "score": 65,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b3d37e98",
@@ -1381,7 +1526,7 @@
       "cluster_id": "c_60a78610",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d37b83bc",
@@ -1402,34 +1547,13 @@
       "cluster_id": "c_5ba3c1c5",
       "score": 65,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_393f1b92",
-      "title": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
-      "titleOriginal": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
-      "summaryOriginal": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l’a signalé l’un des sites automatisés de relevés de fuites de données. Elle y indique qu’ « un incident […]",
-      "summary_fr": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l’a signalé l’un des sites automatisés de relevés de fuites de données. Elle y indique qu’ « un incident […]",
-      "lang": "fr",
-      "translationStatus": "native_fr",
-      "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees",
-      "source": "Next.ink",
-      "source_kind": "rss",
-      "published_at": "2026-12-28T08:48:59.000Z",
-      "excerpt": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l’a signalé l’un des sites automatisés de relevés de fuites de données. Elle y indique qu’ « un incident […]",
-      "tags": [
-        "fr"
-      ],
-      "cluster_id": "c_de8b83a4",
-      "score": 65,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_990d48f8",
       "title": "Unbricking a Fiio Echo Mini",
       "titleOriginal": "Unbricking a Fiio Echo Mini",
-      "summaryOriginal": "29 points · 10 commentaires",
+      "summaryOriginal": "30 points · 10 commentaires",
       "summary_fr": "",
       "lang": "en",
       "translationStatus": "untranslated",
@@ -1437,75 +1561,14 @@
       "source": "Hacker News",
       "source_kind": "api",
       "published_at": "2026-12-28T00:32:13.000Z",
-      "excerpt": "29 points · 10 commentaires",
+      "excerpt": "30 points · 10 commentaires",
       "tags": [
         "hn"
       ],
       "cluster_id": "c_87225572",
       "score": 65,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_97d0c613",
-      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
-      "titleOriginal": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
-      "summaryOriginal": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu…",
-      "summary_fr": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu…",
-      "lang": "fr",
-      "translationStatus": "native_fr",
-      "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre",
-      "source": "ActuIA",
-      "source_kind": "rss",
-      "published_at": "2026-12-27T15:54:17.000Z",
-      "excerpt": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu…",
-      "tags": [
-        "fr"
-      ],
-      "cluster_id": "c_d3290e88",
-      "score": 65,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_9ec80f15",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "titleOriginal": "Dedicated cryptanalysis safeguards for Gemini",
-      "summaryOriginal": "",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "source": "Google DeepMind",
-      "source_kind": "rss",
-      "published_at": "2026-12-27T14:50:31.000Z",
-      "excerpt": "",
-      "tags": [],
-      "cluster_id": "c_3095d167",
-      "score": 65,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_8dbd5675",
-      "title": "Rust's LLM policy doesn't work",
-      "titleOriginal": "Rust's LLM policy doesn't work",
-      "summaryOriginal": "30 points · 73 commentaires",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
-      "source": "Hacker News",
-      "source_kind": "api",
-      "published_at": "2026-12-27T14:29:52.000Z",
-      "excerpt": "30 points · 73 commentaires",
-      "tags": [
-        "hn"
-      ],
-      "cluster_id": "c_38d2b595",
-      "score": 65,
-      "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3526f6c3",
@@ -1527,7 +1590,7 @@
       "cluster_id": "c_0f27ede6",
       "score": 65,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_23132a54",
@@ -1549,7 +1612,7 @@
       "cluster_id": "c_e5f185d2",
       "score": 65,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_35cf3d75",
@@ -1570,7 +1633,7 @@
       "cluster_id": "c_617511e3",
       "score": 64,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_9828c0a8",
@@ -1591,7 +1654,7 @@
       "cluster_id": "c_5b61a4f0",
       "score": 64,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_073bc46b",
@@ -1614,29 +1677,7 @@
       "cluster_id": "c_6826de97",
       "score": 63,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_e80e6211",
-      "title": "LiteBox - Pourquoi ça ne remplacera pas encore WSL",
-      "titleOriginal": "LiteBox - Pourquoi ça ne remplacera pas encore WSL",
-      "summaryOriginal": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
-      "summary_fr": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
-      "lang": "fr",
-      "translationStatus": "native_fr",
-      "url": "https://korben.info/litebox-microsoft-linux-windows.html",
-      "source": "Korben",
-      "source_kind": "rss",
-      "published_at": "2026-12-23T14:30:40.000Z",
-      "excerpt": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
-      "tags": [
-        "open_source",
-        "fr"
-      ],
-      "cluster_id": "c_6d0cb5a3",
-      "score": 63,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_f45b60f9",
@@ -1659,7 +1700,7 @@
       "cluster_id": "c_7f0f4130",
       "score": 61,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0824b9cd",
@@ -1682,7 +1723,7 @@
       "cluster_id": "c_1787fcf2",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_1247f951",
@@ -1705,7 +1746,7 @@
       "cluster_id": "c_9c14c7c9",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0c0fe048",
@@ -1728,7 +1769,7 @@
       "cluster_id": "c_fcf7dd92",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_f2d3e093",
@@ -1750,7 +1791,7 @@
       "cluster_id": "c_77a0055b",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_66b1c8cc",
@@ -1773,7 +1814,7 @@
       "cluster_id": "c_e5f185d2",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0d7bb2aa",
@@ -1795,7 +1836,7 @@
       "cluster_id": "c_229d1c39",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_45774047",
@@ -1817,7 +1858,7 @@
       "cluster_id": "c_1e88a55d",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c1d430a3",
@@ -1840,7 +1881,7 @@
       "cluster_id": "c_1e88a55d",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_18953593",
@@ -1862,7 +1903,7 @@
       "cluster_id": "c_0f27ede6",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5c5e8be3",
@@ -1884,7 +1925,29 @@
       "cluster_id": "c_0f27ede6",
       "score": 59,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_e80e6211",
+      "title": "LiteBox - Pourquoi ça ne remplacera pas encore WSL",
+      "titleOriginal": "LiteBox - Pourquoi ça ne remplacera pas encore WSL",
+      "summaryOriginal": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
+      "summary_fr": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://korben.info/litebox-microsoft-linux-windows.html",
+      "source": "Korben",
+      "source_kind": "rss",
+      "published_at": "2026-12-23T14:30:40.000Z",
+      "excerpt": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
+      "tags": [
+        "open_source",
+        "fr"
+      ],
+      "cluster_id": "c_6d0cb5a3",
+      "score": 57,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8903e456",
@@ -1906,7 +1969,7 @@
       "cluster_id": "c_88842c51",
       "score": 57,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_32c9ccf3",
@@ -1928,7 +1991,7 @@
       "cluster_id": "c_b8d653fb",
       "score": 57,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5a4a92b1",
@@ -1950,7 +2013,7 @@
       "cluster_id": "c_8ddaf241",
       "score": 57,
       "verification_tier": "community_feed",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_2d5b6388",
@@ -1972,7 +2035,7 @@
       "cluster_id": "c_1f9a7c25",
       "score": 57,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_acbda82d",
@@ -1993,7 +2056,47 @@
       "cluster_id": "c_4a507398",
       "score": 57,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_97d0c613",
+      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "titleOriginal": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "summaryOriginal": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu…",
+      "summary_fr": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu…",
+      "lang": "fr",
+      "translationStatus": "native_fr",
+      "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre",
+      "source": "ActuIA",
+      "source_kind": "rss",
+      "published_at": "2026-12-27T15:54:17.000Z",
+      "excerpt": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu…",
+      "tags": [
+        "fr"
+      ],
+      "cluster_id": "c_d3290e88",
+      "score": 55,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
+    },
+    {
+      "id": "n_9ec80f15",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "titleOriginal": "Dedicated cryptanalysis safeguards for Gemini",
+      "summaryOriginal": "",
+      "summary_fr": "",
+      "lang": "en",
+      "translationStatus": "untranslated",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Google DeepMind",
+      "source_kind": "rss",
+      "published_at": "2026-12-27T14:50:31.000Z",
+      "excerpt": "",
+      "tags": [],
+      "cluster_id": "c_3095d167",
+      "score": 55,
+      "verification_tier": "official_rss",
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c94863db",
@@ -2012,7 +2115,7 @@
       "cluster_id": "c_c6bc9380",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_65675730",
@@ -2033,7 +2136,7 @@
       "cluster_id": "c_d22c253c",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_02d92511",
@@ -2054,7 +2157,7 @@
       "cluster_id": "c_29763ee5",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b26b91d4",
@@ -2073,7 +2176,7 @@
       "cluster_id": "c_2d1c305b",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fe1fcad3",
@@ -2092,7 +2195,7 @@
       "cluster_id": "c_9e7349d9",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_56c09b94",
@@ -2113,7 +2216,7 @@
       "cluster_id": "c_fb97a81e",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_cfdf2945",
@@ -2134,7 +2237,7 @@
       "cluster_id": "c_f65c278c",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_1ddf620d",
@@ -2155,7 +2258,7 @@
       "cluster_id": "c_1a7a79dd",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b325d222",
@@ -2177,7 +2280,7 @@
       "cluster_id": "c_88842c51",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b78e9b1a",
@@ -2196,7 +2299,7 @@
       "cluster_id": "c_fa6ec2e7",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_96ea2db7",
@@ -2212,10 +2315,10 @@
       "published_at": "2026-12-23T21:52:19.000Z",
       "excerpt": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
       "tags": [],
-      "cluster_id": "c_7c87e62a",
+      "cluster_id": "c_a28e9683",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_2d0e10ca",
@@ -2236,7 +2339,7 @@
       "cluster_id": "c_8d434733",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3e884221",
@@ -2257,48 +2360,7 @@
       "cluster_id": "c_fe7e7f97",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_b3762d27",
-      "title": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
-      "titleOriginal": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
-      "summaryOriginal": "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l’amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L’entreprise va débourser jusqu’à 3,5 millions de dollars pour avoir exploité leurs noms sans leur consentement ni rémunération. Les vrais experts se…",
-      "summary_fr": "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l’amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L’entreprise va débourser jusqu’à 3,5 millions de dollars pour avoir exploité leurs noms sans leur consentement ni rémunération. Les vrais experts se…",
-      "lang": "fr",
-      "translationStatus": "native_fr",
-      "url": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia",
-      "source": "Next.ink",
-      "source_kind": "rss",
-      "published_at": "2026-12-23T16:34:09.000Z",
-      "excerpt": "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l’amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L’entreprise va débourser jusqu’à 3,5 millions de dollars pour avoir exploité leurs noms sans leur consentement ni rémunération. Les vrais experts se…",
-      "tags": [
-        "multimodal",
-        "fr"
-      ],
-      "cluster_id": "c_c2ee9226",
-      "score": 55,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_7148b947",
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "titleOriginal": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to…",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
-      "source": "AWS Machine Learning",
-      "source_kind": "rss",
-      "published_at": "2026-12-23T16:21:50.000Z",
-      "excerpt": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to…",
-      "tags": [],
-      "cluster_id": "c_7c87e62a",
-      "score": 55,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_45599031",
@@ -2319,7 +2381,7 @@
       "cluster_id": "c_e5602da3",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3b09a155",
@@ -2340,7 +2402,7 @@
       "cluster_id": "c_e2bd11fe",
       "score": 55,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_362cf3e1",
@@ -2362,7 +2424,7 @@
       "cluster_id": "c_26f0372e",
       "score": 55,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_9c087fe3",
@@ -2385,7 +2447,7 @@
       "cluster_id": "c_1787fcf2",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_16061998",
@@ -2408,7 +2470,7 @@
       "cluster_id": "c_4a3d95ab",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b930a252",
@@ -2431,7 +2493,7 @@
       "cluster_id": "c_aa149219",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fdb4cf3b",
@@ -2453,7 +2515,7 @@
       "cluster_id": "c_077c6873",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_920f257f",
@@ -2475,7 +2537,7 @@
       "cluster_id": "c_77a0055b",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fc71d570",
@@ -2498,7 +2560,7 @@
       "cluster_id": "c_7a548cb6",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d66bae4a",
@@ -2520,7 +2582,7 @@
       "cluster_id": "c_693e2f86",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5f3ecff7",
@@ -2542,7 +2604,7 @@
       "cluster_id": "c_693e2f86",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c390da6b",
@@ -2564,7 +2626,7 @@
       "cluster_id": "c_693e2f86",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_bfd84f3a",
@@ -2586,7 +2648,7 @@
       "cluster_id": "c_693e2f86",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d57b3200",
@@ -2610,7 +2672,7 @@
       "cluster_id": "c_094958b3",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c274c37e",
@@ -2634,7 +2696,7 @@
       "cluster_id": "c_68a88b8d",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_6b3be7f8",
@@ -2658,7 +2720,7 @@
       "cluster_id": "c_7a548cb6",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_1da9709e",
@@ -2680,7 +2742,7 @@
       "cluster_id": "c_333a9d39",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_9713e885",
@@ -2703,7 +2765,7 @@
       "cluster_id": "c_26f0372e",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_f8c9e724",
@@ -2726,7 +2788,7 @@
       "cluster_id": "c_7a548cb6",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_4e60875f",
@@ -2748,28 +2810,26 @@
       "cluster_id": "c_1e88a55d",
       "score": 53,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
-      "id": "n_2bf27867",
-      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-      "titleOriginal": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-      "summaryOriginal": "Will we give robots the moon?",
+      "id": "n_7148b947",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "titleOriginal": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to…",
       "summary_fr": "",
       "lang": "en",
       "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-      "source": "Import AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "source": "AWS Machine Learning",
       "source_kind": "rss",
-      "published_at": "2026-10-12T12:30:39.000Z",
-      "excerpt": "Will we give robots the moon?",
-      "tags": [
-        "open_source"
-      ],
-      "cluster_id": "c_588d24a2",
-      "score": 53,
+      "published_at": "2026-12-23T16:21:50.000Z",
+      "excerpt": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to…",
+      "tags": [],
+      "cluster_id": "c_a28e9683",
+      "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_a9d91a70",
@@ -2790,7 +2850,7 @@
       "cluster_id": "c_0df2d306",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c3223e35",
@@ -2811,7 +2871,7 @@
       "cluster_id": "c_fd8f206a",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c85cabeb",
@@ -2830,7 +2890,7 @@
       "cluster_id": "c_eb3a28f8",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d54983d4",
@@ -2849,7 +2909,7 @@
       "cluster_id": "c_cc66d0ea",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_512d171c",
@@ -2870,47 +2930,7 @@
       "cluster_id": "c_16ae9b00",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_ae79c6ee",
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "titleOriginal": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "summaryOriginal": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for…",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
-      "source": "AWS Machine Learning",
-      "source_kind": "rss",
-      "published_at": "2026-12-22T23:03:22.000Z",
-      "excerpt": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for…",
-      "tags": [],
-      "cluster_id": "c_88842c51",
-      "score": 49,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_c4815761",
-      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "titleOriginal": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "summaryOriginal": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full…",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
-      "source": "AWS Machine Learning",
-      "source_kind": "rss",
-      "published_at": "2026-12-22T22:45:37.000Z",
-      "excerpt": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full…",
-      "tags": [
-        "agent"
-      ],
-      "cluster_id": "c_88842c51",
-      "score": 49,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_42d44c1a",
@@ -2931,7 +2951,7 @@
       "cluster_id": "c_1c2e657b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b810402d",
@@ -2952,7 +2972,7 @@
       "cluster_id": "c_eb4b95b4",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_60db9adb",
@@ -2974,7 +2994,7 @@
       "cluster_id": "c_0949829b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_7609e486",
@@ -2995,7 +3015,7 @@
       "cluster_id": "c_62828da7",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_ee991b81",
@@ -3016,7 +3036,7 @@
       "cluster_id": "c_49f52496",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d3cf59ca",
@@ -3035,7 +3055,7 @@
       "cluster_id": "c_62ff13e8",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_2280db67",
@@ -3054,7 +3074,7 @@
       "cluster_id": "c_47e2731e",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5766a8b1",
@@ -3073,7 +3093,7 @@
       "cluster_id": "c_90b841b9",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d7d07962",
@@ -3092,7 +3112,7 @@
       "cluster_id": "c_fd2f4f28",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_ddb6468b",
@@ -3111,7 +3131,7 @@
       "cluster_id": "c_979e2f8d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_86517017",
@@ -3130,7 +3150,7 @@
       "cluster_id": "c_86b35100",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0c011818",
@@ -3151,7 +3171,7 @@
       "cluster_id": "c_0df2d306",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_152d8e65",
@@ -3170,7 +3190,7 @@
       "cluster_id": "c_216b1047",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8cbecb64",
@@ -3189,7 +3209,7 @@
       "cluster_id": "c_e721a50b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b376e196",
@@ -3208,7 +3228,7 @@
       "cluster_id": "c_91e9055b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_341ed510",
@@ -3227,7 +3247,7 @@
       "cluster_id": "c_da1aaec3",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_a6b247fc",
@@ -3246,7 +3266,7 @@
       "cluster_id": "c_bd78df54",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8134c618",
@@ -3265,7 +3285,7 @@
       "cluster_id": "c_3aac23c7",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b645d14c",
@@ -3286,7 +3306,7 @@
       "cluster_id": "c_c1cc479f",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_2fbd99af",
@@ -3308,7 +3328,7 @@
       "cluster_id": "c_fdd31f46",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5a3b8e23",
@@ -3327,7 +3347,7 @@
       "cluster_id": "c_7dd7decc",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_10583a66",
@@ -3349,7 +3369,7 @@
       "cluster_id": "c_7882aa5d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_de882df4",
@@ -3368,7 +3388,7 @@
       "cluster_id": "c_179c48ca",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_88c4b3d4",
@@ -3387,7 +3407,7 @@
       "cluster_id": "c_76848661",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_e4868c4a",
@@ -3408,7 +3428,7 @@
       "cluster_id": "c_f2bf55f0",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_85d61bd9",
@@ -3429,7 +3449,7 @@
       "cluster_id": "c_60b57005",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8ff37570",
@@ -3448,7 +3468,7 @@
       "cluster_id": "c_d997c442",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_e6f7d5d3",
@@ -3467,7 +3487,7 @@
       "cluster_id": "c_46a38901",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_a3669142",
@@ -3488,7 +3508,7 @@
       "cluster_id": "c_ec668eff",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_16c98524",
@@ -3507,7 +3527,7 @@
       "cluster_id": "c_4a7edafb",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_4b59a58f",
@@ -3526,7 +3546,7 @@
       "cluster_id": "c_0e25df2b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_a02b2534",
@@ -3545,7 +3565,7 @@
       "cluster_id": "c_6293427f",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5b6add3e",
@@ -3566,7 +3586,7 @@
       "cluster_id": "c_b080720d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_7325ec41",
@@ -3585,7 +3605,7 @@
       "cluster_id": "c_6293427f",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_88d62228",
@@ -3607,7 +3627,7 @@
       "cluster_id": "c_36000fc8",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_f29e888f",
@@ -3626,7 +3646,7 @@
       "cluster_id": "c_81f88214",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_27df27b1",
@@ -3648,7 +3668,7 @@
       "cluster_id": "c_a3744d4d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_667dc5bc",
@@ -3667,7 +3687,7 @@
       "cluster_id": "c_e7ca1c23",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_5525bb71",
@@ -3686,7 +3706,7 @@
       "cluster_id": "c_95640461",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_da7c5d1e",
@@ -3707,7 +3727,7 @@
       "cluster_id": "c_f96d6c94",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_3b6b7789",
@@ -3726,7 +3746,7 @@
       "cluster_id": "c_2ec5bc4d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_176e076c",
@@ -3745,7 +3765,7 @@
       "cluster_id": "c_5bfeb757",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d4ae4142",
@@ -3764,7 +3784,7 @@
       "cluster_id": "c_eaee756b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_2b82cb75",
@@ -3783,7 +3803,7 @@
       "cluster_id": "c_2b64bd5e",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_251d2bf7",
@@ -3802,7 +3822,7 @@
       "cluster_id": "c_707e02ae",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_79b2d8f3",
@@ -3821,7 +3841,7 @@
       "cluster_id": "c_6293427f",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_86f61abf",
@@ -3842,7 +3862,7 @@
       "cluster_id": "c_862c0a1c",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_888dd1bb",
@@ -3863,7 +3883,7 @@
       "cluster_id": "c_269cbffb",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d33ac080",
@@ -3884,7 +3904,7 @@
       "cluster_id": "c_273a8d48",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_0bce6b47",
@@ -3906,7 +3926,7 @@
       "cluster_id": "c_cc138aae",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_4a440ea2",
@@ -3928,7 +3948,7 @@
       "cluster_id": "c_0fdc0ec6",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_be10d86c",
@@ -3949,7 +3969,7 @@
       "cluster_id": "c_ed580ed3",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_8aa821fd",
@@ -3970,7 +3990,7 @@
       "cluster_id": "c_3cd444ca",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_314e587b",
@@ -3989,7 +4009,7 @@
       "cluster_id": "c_6941c8c9",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_d98519e0",
@@ -4010,7 +4030,7 @@
       "cluster_id": "c_9fdca1f5",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_88afa491",
@@ -4029,7 +4049,7 @@
       "cluster_id": "c_e7428b4d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_17c3926d",
@@ -4048,7 +4068,7 @@
       "cluster_id": "c_a812eb25",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_19049fc4",
@@ -4069,7 +4089,7 @@
       "cluster_id": "c_2a169326",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b9f3f58b",
@@ -4088,7 +4108,7 @@
       "cluster_id": "c_79e9d48f",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_1f7afef0",
@@ -4107,7 +4127,7 @@
       "cluster_id": "c_28a5e572",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_80ff11ab",
@@ -4126,7 +4146,7 @@
       "cluster_id": "c_278b2c9b",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_fbdc05d9",
@@ -4145,26 +4165,7 @@
       "cluster_id": "c_7d219f60",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_392aa193",
-      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "titleOriginal": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "summaryOriginal": "Who decides about the moon?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-12-07T14:02:45.000Z",
-      "excerpt": "Who decides about the moon?",
-      "tags": [],
-      "cluster_id": "c_02f8ee9a",
-      "score": 49,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_c0ed938d",
@@ -4183,7 +4184,7 @@
       "cluster_id": "c_2a169326",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_2ca4b8d1",
@@ -4202,7 +4203,7 @@
       "cluster_id": "c_b425bf3d",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_587eff6c",
@@ -4221,7 +4222,7 @@
       "cluster_id": "c_7b0665fe",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_b09aaef9",
@@ -4242,7 +4243,7 @@
       "cluster_id": "c_ffd1c035",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_452e2132",
@@ -4261,7 +4262,7 @@
       "cluster_id": "c_cd7bd261",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_1693fd3f",
@@ -4280,7 +4281,7 @@
       "cluster_id": "c_be2b97b5",
       "score": 49,
       "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_aa368b1f",
@@ -4303,7 +4304,7 @@
       "cluster_id": "c_1e88a55d",
       "score": 49,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_115b9f30",
@@ -4325,7 +4326,7 @@
       "cluster_id": "c_7a548cb6",
       "score": 49,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_14d8e6bf",
@@ -4348,7 +4349,7 @@
       "cluster_id": "c_0f27ede6",
       "score": 49,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     },
     {
       "id": "n_e93db6b5",
@@ -4371,201 +4372,7 @@
       "cluster_id": "c_26f0372e",
       "score": 49,
       "verification_tier": "verified_api",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_44678685",
-      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "titleOriginal": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "summaryOriginal": "What else reaches back in time besides AI?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-11-30T13:31:36.000Z",
-      "excerpt": "What else reaches back in time besides AI?",
-      "tags": [],
-      "cluster_id": "c_02f8ee9a",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_5d4cc950",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "titleOriginal": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "summaryOriginal": "Could the scientific method be emergent?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-11-23T14:11:17.000Z",
-      "excerpt": "Could the scientific method be emergent?",
-      "tags": [
-        "benchmark"
-      ],
-      "cluster_id": "c_588d24a2",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_91045d8d",
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "titleOriginal": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "summaryOriginal": "Plus: CucumberVision!",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-11-16T14:01:15.000Z",
-      "excerpt": "Plus: CucumberVision!",
-      "tags": [],
-      "cluster_id": "c_ef395d21",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_ea50b8ce",
-      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "titleOriginal": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "summaryOriginal": "When do you think we'll have robots on the moon?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-11-09T13:31:34.000Z",
-      "excerpt": "When do you think we'll have robots on the moon?",
-      "tags": [],
-      "cluster_id": "c_588d24a2",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_0e638a44",
-      "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-      "titleOriginal": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-      "summaryOriginal": "What do LLMs think about vision models?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-11-02T14:30:54.000Z",
-      "excerpt": "What do LLMs think about vision models?",
-      "tags": [
-        "multimodal"
-      ],
-      "cluster_id": "c_f2c318ce",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_3b8336f5",
-      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "titleOriginal": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "summaryOriginal": "What is “night” to a machine?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-10-26T12:31:52.000Z",
-      "excerpt": "What is “night” to a machine?",
-      "tags": [],
-      "cluster_id": "c_bec864fa",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_31694126",
-      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
-      "titleOriginal": "Import AI 477: In which I tell the IMF the Singularity has begun",
-      "summaryOriginal": "What do you think?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-10-19T12:31:37.000Z",
-      "excerpt": "What do you think?",
-      "tags": [],
-      "cluster_id": "c_ab4ec979",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_3ca0b2b6",
-      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
-      "titleOriginal": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
-      "summaryOriginal": "Who chooses what AI gets to do?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-475-swarm-scaling-google",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-10-05T12:32:30.000Z",
-      "excerpt": "Who chooses what AI gets to do?",
-      "tags": [],
-      "cluster_id": "c_02f8ee9a",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_86509f52",
-      "title": "Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop",
-      "titleOriginal": "Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop",
-      "summaryOriginal": "Where do you exceed the capabilities of an LLM?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-474-platonic-mindspace",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-09-28T12:32:03.000Z",
-      "excerpt": "Where do you exceed the capabilities of an LLM?",
-      "tags": [],
-      "cluster_id": "c_588d24a2",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
-    },
-    {
-      "id": "n_46a12527",
-      "title": "Import AI 473: The US's superintelligence strategy; human brain in a mouse skull; and machine hermeneutics",
-      "titleOriginal": "Import AI 473: The US's superintelligence strategy; human brain in a mouse skull; and machine hermeneutics",
-      "summaryOriginal": "Is the wall AI is hitting in the room with us right now?",
-      "summary_fr": "",
-      "lang": "en",
-      "translationStatus": "untranslated",
-      "url": "https://importai.substack.com/p/import-ai-473-the-uss-superintelligence",
-      "source": "Import AI",
-      "source_kind": "rss",
-      "published_at": "2026-09-21T12:31:04.000Z",
-      "excerpt": "Is the wall AI is hitting in the room with us right now?",
-      "tags": [],
-      "cluster_id": "c_588d24a2",
-      "score": 45,
-      "verification_tier": "official_rss",
-      "checked_at": "2026-12-30T13:51:26.278Z"
+      "checked_at": "2026-12-30T18:30:29.142Z"
     }
   ]
 }

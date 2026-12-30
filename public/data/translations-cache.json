@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:51:26.278Z",
+  "updated_at": "2026-12-30T18:30:29.142Z",
   "entries": {
     "t_c36d99fe": {
       "fr": "Agent Hermes canary canary.20261230T064714Z-v1.1.2",
@@ -291,6 +291,201 @@
       "fr": "Show HN: Stem Fission, un nouveau modèle de séparation des sources musicales",
       "provider": "mymemory",
       "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_c76d3bf5": {
+      "fr": "Dropbox transforme le processus de lancement de produits avec AWS Quick",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_42e76905": {
+      "fr": "Découvrez comment Dropbox a utilisé AWS Quick pour automatiser la préparation au lancement de produits. La plateforme d'orchestration de contenu pour la préparation au lancement (LRCOP) remplace un processus manuel de 40 heures consistant à compiler des notes de version, des FAQ et des guides d'assistance provenant de plus de 20 systèmes par un pipeline d'IA basé sur les flux rapides et les bases de connaissances AWS qui…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_1a58ad13": {
+      "fr": "Comment fonctionnent les LLM: un guide intuitif et visuel",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_5747f58b": {
+      "fr": "212 points · 28 commentaires",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_d337ec61": {
+      "fr": "De la première connexion à l'application fonctionnelle: AWS Quick User Group – Bengaluru",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_68f95021": {
+      "fr": "Récapitulatif du premier meetup du groupe d'utilisateurs AWS Quick en Inde et dans la région APAC, qui s'est tenu à Bangalore le 13 octobre 2026. Quatre-vingt-dix-neuf participants, dont la plupart découvraient l’IA agentique pour la première fois, ont chacun créé une application fonctionnelle en un après-midi. Découvrez comment un consultant utilise AWS Quick chaque semaine, ce que les débutants ont créé et comment se lancer avec…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_28597374": {
+      "fr": "L'intérêt d'un suivi adaptatif pour apprendre à partir d'étiquettes vérifiées de manière sélective",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_5559be29": {
+      "fr": "RelShield: des boucliers aussi permissifs que possible pour les agents utilisant des outils sur des données relationnelles",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_92a13c9a": {
+      "fr": "L'IA est-elle au service de l'humanité ou l'humanité est-elle au service de l'IA? Un cadre multidimensionnel pour évaluer les avantages pour l'être humain, les coûts des ressources et les risques sociétaux",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_a495bf5b": {
+      "fr": "Jarvis",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_b5983e72": {
+      "fr": "Agent Hermes canary canary.20261229T064713Z-v1.1.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_3e1a8666": {
+      "fr": "Codex CLI 0.181.0-alpha.34",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_93b2663e": {
+      "fr": "Agent Hermes canary canary.20261228T065539Z-v1.1.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_455ccdce": {
+      "fr": "Agent Hermes canary canary.20261228T024322Z-v1.1.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_2004b9fa": {
+      "fr": "Agent Hermes v1.1.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_15fa3dab": {
+      "fr": "Harnais DeepSeek v0.4.0-rc.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_1ae53aa3": {
+      "fr": "中文 | Anglais 问题修复 Les opérations de création de fichiers des outils write, apply_patch, etc. utilisent désormais les autorisations 0644 au lieu des autorisations 0600 qui limitaient précédemment les accès en lecture. @tianyicui Correction du problème selon lequel les tours terminés ou arrêtés manuellement pouvaient ne pas afficher le bouton de branchement dans certains résultats. @liukx0205 Corrections de bugs Les nouveaux fichiers créés via write, apply_patch et des outils similaires utilisent désormais les autorisations 0644 au lieu des autorisations 0600 restrictives utilisées précédemment. par @tianyicui Correction du problème d’affichage du bouton Fork…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_3edef5a4": {
+      "fr": "Points forts Appel d’OpenCode à partir du mode Code: les scripts peuvent désormais appeler les routes de l’API OpenCode figurant sur la liste d’autorisation avec fetch(\"opencode:///api/...\"), contrôlées par la nouvelle autorisation opencode_api. (#76688, #76081, #77067, #77072) La récupération Web passe en mode Code: remplacement de l’outil webfetch autonome par fetch() dans le mode Code, toujours…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_54d7f024": {
+      "fr": "Ajout des sessions Kilo Cloud hébergées dans Agent Manager, partageant l'interface de l'éditeur de l'arborescence de travail avec les sessions locales, y compris les lignes de session, les groupes de dates, les badges, les indicateurs d'activité et l'actualisation à partir du menu de la ligne. Gestion des espaces de travail Cloud: créez, changez et supprimez des espaces de travail Cloud, mémorisez le profil par dépôt et appliquez…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_afd1aa7f": {
+      "fr": "Couche de réutilisation: ce qui se passe lorsque les ingénieurs en IA quittent la pièce",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_d7fd8b22": {
+      "fr": "Pas d'humain, pas de navigateur, pas de problème: accès au modèle régi par Amazon Bedrock AgentCore",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_b9bf06d3": {
+      "fr": "60 de nos plus grandes annonces en 2026",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_c3b32acb": {
+      "fr": "Les dernières actualités sur l’IA que nous avons annoncées en décembre 2026",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_222d30c6": {
+      "fr": "Dans cet article, vous allez apprendre à créer un routeur d'abstention et de remontée léger qui permet à un agent d'IA de décider quand répondre, poser des questions...",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_d19f807b": {
+      "fr": "174 points · 47 commentaires — J’ai donc regardé ARTEX et j’ai été choqué. Je me suis dit: et si je pouvais créer un monde d’infrastructures qui se décompose à la volée pour les attaquants comme ARTEX, afin de les occuper, de les ralentir et de leur faire perdre tous leurs tokens? Alors j’ai…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_ff54992b": {
+      "fr": "155 points · 48 commentaires — Bonjour à tous! Je m'appelle Reuben et je dirige l'équipe qui a créé Stem Fission, un nouveau modèle de séparation des sources musicales. Il prend une chanson et en sépare les voix/la batterie/la basse/les autres instruments. Certains d'entre vous…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_596551b9": {
+      "fr": "Les LLM nous obligent à faire de plus en plus, de plus en plus vite, de moins en moins bien",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_d8e62999": {
+      "fr": "27 points · 2 commentaires",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_8ee7f2c6": {
+      "fr": "Les autorités de réglementation ont imputé aux passagers les traumatismes crâniens liés aux montagnes russes de Six Flags",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_ec0d698a": {
+      "fr": "137 points · 36 commentaires",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_ee55c2c5": {
+      "fr": "Kit d’approvisionnement des fournisseurs et CLI OWASP LLM v2.0 et NIST AI 600-1",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_c2c7cdb5": {
+      "fr": "40 points · 1 commentaire",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_fcf3fac2": {
+      "fr": "Pourquoi tout le monde est-il ravi d'être au chômage?",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_cf2b6886": {
+      "fr": "104 points · 107 commentaires",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_aa03232f": {
+      "fr": "Comment WEX a créé une passerelle MCP partagée et sensible à l'identité pour les personnes et les agents avec Amazon Bedrock AgentCore",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_a126c907": {
+      "fr": "Comment WEX et AWS Professional Services ont créé une passerelle MCP (Model Context Protocol) partagée et sensible à l'identité sur Amazon Bedrock AgentCore. Elle offre à près de 6 500 personnes et à un nombre croissant d’agents d’IA un accès régi et authentifié par Okta à des systèmes d’entreprise tels que Jira, GitHub et Splunk, chaque action étant traçable…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_f0b1937e": {
+      "fr": "Présentation des agents gérés Amazon Bedrock pour OpenAI (version préliminaire)",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_b4b09122": {
+      "fr": "Amazon Bedrock Managed Agents for OpenAI (BMA) exécute la boucle d'agent Codex d'OpenAI en tant que fonctionnalité gérée sur Amazon Bedrock, ce qui vous permet de créer et d'exécuter des agents à long terme et à état conservé, tout en maintenant l'inférence et l'état de la session sur Amazon Bedrock et l'exécution des outils sur les ressources de calcul que vous contrôlez. Découvrez ce qu'est un agent et créez votre…",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
+    },
+    "t_96391eec": {
+      "fr": "Conception pour des modèles en évolution rapide: gestion de la fin de vie des modèles de fondation sur Amazon Bedrock",
+      "provider": "mymemory",
+      "at": "2026-12-30T18:30:29.142Z"
     }
   }
 }
