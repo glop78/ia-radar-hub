@@ -1,7 +1,7 @@
 import type { NewsItem } from '../../../packages/core/src/schema';
 import { getText, withSource, type Ctx } from '../context';
 import { parseFeed } from '../feed-parse';
-import { GITHUB_REPOS } from '../feeds';
+import { GITHUB_REPOS, isAutomatedNoise } from '../feeds';
 import { extractTags, makeNewsId, scoreNews } from './rss';
 
 /** Plafond par dépôt : 5 Mo pour OmniRoute (atom volumineux), 1,5 Mo sinon. */
@@ -23,6 +23,7 @@ export async function collectGitHubReleases(ctx: Ctx): Promise<NewsItem[]> {
         for (const e of entries) {
           const version = e.title.replace(new RegExp(`^${name}\\s*`, 'i'), '').trim() || 'release';
           const title = `${name} ${version}`;
+          if (isAutomatedNoise(e.title) || isAutomatedNoise(title)) continue;
           const excerpt = e.excerpt.slice(0, 320);
           items.push({
             id: makeNewsId(e.url, title),

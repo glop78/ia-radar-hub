@@ -362,6 +362,16 @@ export async function getMeta(env: Env): Promise<Record<string, unknown> | null>
   return row ? parseJson<Record<string, unknown>>(row.value_json, {}) : null;
 }
 
+/**
+ * Date de génération du snapshot : meta.generated_at si présent, sinon ISO courant.
+ * Garantit que /api/tips, /api/alerts et /api/changelog restent valides (Zod) même sans meta.
+ */
+export async function getGeneratedAt(env: Env): Promise<string> {
+  const meta = await getMeta(env);
+  const value = meta?.generated_at;
+  return typeof value === 'string' && !Number.isNaN(Date.parse(value)) ? value : new Date().toISOString();
+}
+
 export async function setMeta(env: Env, key: string, value: unknown, now: string): Promise<void> {
   await env.DB.prepare('INSERT INTO meta (key, value_json, updated_at) VALUES (?, ?, ?) ON CONFLICT(key) DO UPDATE SET value_json = excluded.value_json, updated_at = excluded.updated_at')
     .bind(key, JSON.stringify(value), now)

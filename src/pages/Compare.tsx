@@ -211,12 +211,12 @@ export function Compare({ route, navigate }: { route: Route; navigate: (page: Pa
               <h2 className="text-[13px] font-semibold">Top 10 fournisseurs</h2>
               <span className="mono-label">offres gratuites</span>
             </div>
-            <div className="h-[190px] w-full min-w-0">
+            <div className="h-[230px] w-full min-w-0">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={charts.providers} layout="vertical" margin={{ top: 0, right: 16, bottom: 0, left: 8 }}>
                   <CartesianGrid stroke="var(--color-line)" strokeDasharray="3 3" horizontal={false} />
                   <XAxis type="number" tick={AXIS} stroke="var(--color-line)" allowDecimals={false} />
-                  <YAxis type="category" dataKey="name" width={130} tick={{ ...AXIS, fontSize: 10 }} stroke="var(--color-line)" />
+                  <YAxis type="category" dataKey="name" width={160} interval={0} tick={{ ...AXIS, fontSize: 10 }} stroke="var(--color-line)" />
                   <Tooltip content={<BarTip />} cursor={{ fill: 'var(--color-surface-2)' }} />
                   <Bar dataKey="count" radius={[0, 3, 3, 0]} fill="var(--color-tech)" />
                 </BarChart>

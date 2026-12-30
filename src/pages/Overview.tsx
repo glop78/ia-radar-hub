@@ -10,7 +10,7 @@ import {
   ShieldCheck,
 } from '@phosphor-icons/react';
 import { useData } from '@/data/store';
-import { selectBriefing, contextBucket } from '@/lib/brief';
+import { selectBriefing, contextBucket, isFreeNoCard, pickTopByProvider } from '@/lib/brief';
 import { formatContext, formatNumber, readingMinutes, relativeTime } from '@/lib/format';
 import { Badge, EmptyState, PageHeader, Skeleton, Stat } from '@/components/ui';
 import { Sparkline } from '@/components/Sparkline';
@@ -19,11 +19,10 @@ import type { ModelOffer } from '@/data/types';
 
 const BUCKETS = ['< 32 K', '32 – 128 K', '128 – 200 K', '200 K – 1 M', '≥ 1 M', 'Inconnu'];
 
+/** Top 3 par usage, avec au plus 1 modèle par fournisseur (diversité des directs). */
 function topBy(models: ModelOffer[], pred: (m: ModelOffer) => boolean, cmp: (a: ModelOffer, b: ModelOffer) => number): ModelOffer[] {
-  return models
-    .filter((m) => m.status === 'active' && m.pricing.is_free && m.card_requirement === 'none' && pred(m))
-    .sort(cmp)
-    .slice(0, 3);
+  const eligible = models.filter((m) => m.status === 'active' && m.pricing.is_free && m.card_requirement === 'none' && pred(m));
+  return pickTopByProvider(eligible, 3, cmp);
 }
 
 export function Overview({ navigate }: { navigate: (page: 'gratuits' | 'actus' | 'statut' | 'alertes', params?: Record<string, string | undefined>) => void }) {
@@ -33,7 +32,7 @@ export function Overview({ navigate }: { navigate: (page: 'gratuits' | 'actus' |
     if (!data) return null;
     const active = data.models.filter((m) => m.status === 'active');
     const degraded = data.models.filter((m) => m.status === 'degraded');
-    const freeNoCard = active.filter((m) => m.card_requirement === 'none');
+    const freeNoCard = data.models.filter(isFreeNoCard);
     const briefing = selectBriefing(data.news, 5);
     const radar = selectBriefing(data.news, 8).slice(0, 8);
     const ctxCounts = BUCKETS.map((b) => data.models.filter((m) => contextBucket(m.context_tokens) === b).length);
@@ -110,7 +109,7 @@ export function Overview({ navigate }: { navigate: (page: 'gratuits' | 'actus' |
   }
 
   const toolsTop = topBy(data.models, (m) => m.tools, (a, b) => b.quality_score - a.quality_score);
-  const ctxTop = topBy(data.models, (m) => (m.context_tokens ?? 0) >= 200_000, (a, b) => (b.context_tokens ?? 0) - (a.context_tokens ?? 0));
+  const ctxTop = topBy(data.models, (m) => (m.context_tokens ?? 0) >= 200_000, (a, b) => b.quality_score - a.quality_score);
   const visionTop = topBy(data.models, (m) => m.vision, (a, b) => b.quality_score - a.quality_score);
   const reasonTop = topBy(data.models, (m) => m.reasoning, (a, b) => b.quality_score - a.quality_score);
 

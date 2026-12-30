@@ -11,7 +11,8 @@ import {
   defaultGeneratorOptions,
 } from '../src/lib/generator';
 import { exportPrefs, parseImportedPrefs } from '../src/lib/prefs';
-import { selectBriefing, modelBand, contextBucket } from '../src/lib/brief';
+import { selectBriefing, modelBand, contextBucket, isFreeNoCard, pickTopByProvider } from '../src/lib/brief';
+import { matchesPreset } from '../src/lib/presets';
 import { filterNews, loadDataset } from '../src/data/client';
 import { parseLimits, readingMinutes, relativeTime } from '../src/lib/format';
 import { buildSearchDocs, buildSearchIndex, runSearch } from '../src/lib/search';
@@ -86,6 +87,34 @@ describe('export OPML 2.0', () => {
   });
 });
 
+describe('diversité et définitions partagées', () => {
+  it('pickTopByProvider limite à 1 modèle par fournisseur', () => {
+    const tools = models.filter((m) => m.status === 'active' && m.pricing.is_free && m.card_requirement === 'none' && m.tools);
+    const top = pickTopByProvider(tools, 3, (a, b) => b.quality_score - a.quality_score);
+    expect(top).toHaveLength(3);
+    expect(new Set(top.map((m) => m.provider_slug)).size).toBe(3);
+  });
+
+  it('« sans CB » est défini une seule fois : 540 offres (537 actives + 3 dégradées)', () => {
+    const noCard = models.filter(isFreeNoCard);
+    expect(noCard).toHaveLength(540);
+    expect(noCard.filter((m) => m.status === 'active')).toHaveLength(537);
+  });
+
+  it('préréglages : directs sans proxy, ZDR et 1M contexte renvoient des résultats cohérents', () => {
+    const direct = models.filter((m) => matchesPreset(m, 'direct'));
+    expect(direct.length).toBeGreaterThan(0);
+    expect(direct.every((m) => m.card_requirement === 'none' && m.pricing.is_free)).toBe(true);
+    const reliable = models.filter((m) => matchesPreset(m, 'reliable'));
+    expect(reliable.length).toBeGreaterThan(0);
+    expect(reliable.every((m) => Boolean(m.rate_limit || m.daily_limit || m.credits))).toBe(true);
+    const long = models.filter((m) => matchesPreset(m, 'long'));
+    expect(long.length).toBeGreaterThan(0);
+    expect(long.every((m) => (m.context_tokens ?? 0) >= 1_000_000)).toBe(true);
+    expect(models.filter((m) => matchesPreset(m, 'zdr')).every((m) => ['zdr', 'no_training'].includes(m.data_policy))).toBe(true);
+  });
+});
+
 describe('générateur de configuration', () => {
   const opts = defaultGeneratorOptions(models);
   const selected = models.filter((m) => [opts.primaryId, ...opts.fallbackIds].includes(m.id));
@@ -97,6 +126,12 @@ describe('générateur de configuration', () => {
       expect(m.card_requirement).toBe('none');
       expect(m.tools).toBe(true);
     }
+  });
+
+  it('la cascade par défaut garde 1 modèle maximum par fournisseur', () => {
+    const selectedProviders = selected.map((m) => m.provider_slug || m.provider);
+    expect(new Set(selectedProviders).size).toBe(selectedProviders.length);
+    expect(opts.fallbackIds.length).toBeLessThanOrEqual(2);
   });
 
   it('candidateModels respecte ZDR et contexte minimum', () => {

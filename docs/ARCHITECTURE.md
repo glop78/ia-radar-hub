@@ -42,7 +42,8 @@ Trois modes de fonctionnement pour **un seul front** :
   l'API par 200, valide chaque payload avec les schémas Zod de `packages/core`, puis replie sur
   `./data/*.json` avec avertissements non bloquants. `store.tsx` expose
   `{ status, mode, data, warnings, reload }`.
-- **Librairies** : `brief.ts` (briefing, bandes de carte, paliers de contexte), `generator.ts`
+- **Librairies** : `brief.ts` (briefing, bandes de carte, paliers, `isFreeNoCard`,
+  `pickTopByProvider`), `presets.ts` (préréglages 1 clic), `generator.ts`
   (LiteLLM YAML, router JSON, AGENTS.md, memory-bank), `snippets.ts` (6 extraits), `opml.ts`
   (OPML 2.0 échappé), `search.ts` (MiniSearch), `prefs.ts` (localStorage + import/export Zod),
   `labels.ts`, `harnesses.ts`, `format.ts`.
@@ -55,9 +56,10 @@ Trois modes de fonctionnement pour **un seul front** :
 - **Design system** : `src/styles.css` — tokens OKLCH, thèmes « Obsidian Technical » (dark par
   défaut) et « Paper Engineering » (light), polices auto-hébergées Fontsource (Space Grotesk,
   Inter, JetBrains Mono), `tabular-nums`, `prefers-reduced-motion`.
-- **PWA** : `public/sw.js` (cache shell + snapshots, version `ai-radar-v1`, contournement de
-  `/api/*`, `/rss.xml`, `/img/*`), `public/manifest.webmanifest`, `public/api/health` (stub
-  `ok:false` évitant un 404 en hébergement statique).
+- **PWA** : `public/sw.js` (version `ai-radar-v2` ; **network-first** pour les navigations et
+  `index.html` avec `cache: 'no-store'`, network-first pour `./data/*.json`, cache-first pour les
+  assets hachés ; contournement de `/api/*`, `/rss.xml`, `/img/*`), `public/manifest.webmanifest`,
+  `public/api/health` (stub `ok:false` évitant un 404 en hébergement statique).
 
 ## 3. Contrat de données (`packages/core/`)
 
@@ -81,10 +83,13 @@ Schémas Zod partagés pipeline / Worker / frontend :
    `models.json`, models.dev `api.json`, GitHub Releases `.atom` (19 harnais), flux RSS
    EN/FR/YouTube, HN Algolia.
 2. **Enrichissement** : LiteLLM prices (contexte/prix), fusion ClawLabs, déduplication, score
-   qualité déterministe, annotation EEE (liste blanche).
-3. **Actualités** : parsing RSS/Atom, nettoyage, dédup, clusters, scoring éditorial, traduction
-   FR en cascade (OpenRouter `:free` → Workers AI `m2m100` → MyMemory → non traduit) avec cache
-   `translations-cache.json` et contrôle de cohérence des compteurs.
+   qualité déterministe (bonus fournisseurs officiels/directs + quota/politique documentés,
+   pénalité proxys opaques), annotation EEE (liste blanche) et tag `topup_10` OpenRouter.
+3. **Actualités** : parsing RSS/Atom, filtre mots-clés Unicode (frontières de mots, 1 mot fort
+   dans le titre ou 2 distincts pour les flux généralistes), exclusion des exports automatisés,
+   dédup, clusters, scoring éditorial, traduction FR en cascade (OpenRouter `:free` → Workers AI
+   `m2m100` → MyMemory → non traduit) avec cache `translations-cache.json` et contrôle de
+   cohérence des compteurs.
 4. **Diff & alertes** : comparaison avec le snapshot précédent (`added`, `removed`, `status`,
    promos, expirations) → `changelog.json`, `alerts.json`.
 5. **Validation Zod** de chaque fichier avant écriture dans `public/data/`.
@@ -110,9 +115,9 @@ Schémas Zod partagés pipeline / Worker / frontend :
 | GET | `/api/models/:id` | fiche modèle |
 | GET | `/api/free-models.json` | format `{object:'list', data:[…]}` (OmniRoute / free-llm-proxy-router) |
 | GET | `/api/news` | actus (`lang`, `q`, `tag`, `source`, pagination) |
-| GET | `/api/changelog` | diff sur `days` (1–365) |
-| GET | `/api/alerts` | alertes (`severity`, `kind`, pagination) |
-| GET | `/api/tips` | 14 astuces |
+| GET | `/api/changelog` | diff sur `days` (1–365, `generated_at`) |
+| GET | `/api/alerts` | alertes (`severity`, `kind`, pagination, `generated_at`) |
+| GET | `/api/tips` | 14 astuces (`generated_at` inclus) |
 | GET | `/rss.xml` | flux RSS des actus (`tag`, `lang`, `limit`) |
 | GET | `/img/*` | proxy d'images cache R2 (allowlist `IMG_ALLOWED_HOSTS`, sinon 503) |
 | POST | `/api/ingest` | ingestion snapshot (Bearer, Zod, `db.batch`) |

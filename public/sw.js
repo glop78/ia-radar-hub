@@ -2,7 +2,7 @@
  * Ne met JAMAIS en cache : /api/*, /rss.xml, /img/*, requêtes non-GET, cross-origin.
  * Chemins relatifs pour fonctionner sous un sous-dossier GitHub Pages.
  */
-const VERSION = 'ai-radar-v1';
+const VERSION = 'ai-radar-v2';
 const SHELL = ['./', './index.html', './favicon.svg', './manifest.webmanifest'];
 const DATA = [
   './data/meta.json',
@@ -40,19 +40,28 @@ function isBypassed(url) {
   return p.includes('/api/') || p.endsWith('/rss.xml') || p.includes('/img/') || p.includes('/admin');
 }
 
+function isAppShell(url) {
+  const p = url.pathname;
+  return p.endsWith('/') || p.endsWith('/index.html');
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (isBypassed(url)) return;
 
-  // Navigation : réseau d'abord, repli cache shell (SPA hash).
-  if (req.mode === 'navigate') {
+  // Navigations ET index.html : réseau d'abord (no-store), repli cache shell.
+  // Indispensable après un redéploiement Vite : l'ancien index référence des chunks
+  // hachés supprimés (« Failed to fetch dynamically imported module »).
+  if (req.mode === 'navigate' || isAppShell(url)) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then((res) => {
-          const copy = res.clone();
-          caches.open(VERSION).then((c) => c.put('./index.html', copy)).catch(() => undefined);
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(VERSION).then((c) => c.put('./index.html', copy)).catch(() => undefined);
+          }
           return res;
         })
         .catch(() => caches.match('./index.html').then((r) => r || caches.match('./'))),

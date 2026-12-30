@@ -104,6 +104,9 @@ export async function collectModelsDev(ctx: Ctx): Promise<{ providers: Provider[
           structuredOutput: false,
           freeNoCard: false,
           rateLimit: null,
+          providerSlug: slug,
+          hasDocumentedQuota: false,
+          hasDocumentedDataPolicy: false,
         });
         models.push({
           id: `${pid}/${mid}`,

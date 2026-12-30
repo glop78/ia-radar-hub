@@ -12,10 +12,20 @@ export interface GeneratorOptions {
 
 export function defaultGeneratorOptions(models: ModelOffer[]): GeneratorOptions {
   const eligible = models
-    .filter((m) => m.status === 'active' && m.card_requirement === 'none' && m.tools)
-    .sort((a, b) => b.quality_score - a.quality_score);
-  const primary = eligible[0]?.id ?? models[0]?.id ?? '';
-  const fallbacks = eligible.slice(1, 3).map((m) => m.id);
+    .filter((m) => m.status === 'active' && m.pricing.is_free && m.card_requirement === 'none' && m.tools)
+    .sort((a, b) => b.quality_score - a.quality_score || a.id.localeCompare(b.id));
+  // Cascade par défaut : 1 modèle maximum par fournisseur (primaire + 2 replis distincts).
+  const seen = new Set<string>();
+  const picked: ModelOffer[] = [];
+  for (const m of eligible) {
+    const key = m.provider_slug || m.provider;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    picked.push(m);
+    if (picked.length >= 3) break;
+  }
+  const primary = picked[0]?.id ?? models[0]?.id ?? '';
+  const fallbacks = picked.slice(1, 3).map((m) => m.id);
   return { primaryId: primary, fallbackIds: fallbacks, includeOllama: true, includeZdrOnly: false, minContext: 32_000 };
 }
 
@@ -36,13 +46,21 @@ function yamlString(value: string): string {
   return JSON.stringify(value);
 }
 
+/** Sélection dans l'ordre exact de la cascade (primaire puis replis). */
+function selectOrdered(models: ModelOffer[], opts: GeneratorOptions): ModelOffer[] {
+  const byId = new Map(models.map((m) => [m.id, m]));
+  return [opts.primaryId, ...opts.fallbackIds]
+    .map((id) => byId.get(id))
+    .filter((m): m is ModelOffer => Boolean(m));
+}
+
 function modelName(m: ModelOffer): string {
   return m.slug.replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '') || m.id.replace(/[^a-zA-Z0-9._-]+/g, '-');
 }
 
 /** Construit litellm_config.yaml (cascade + garde-fous DeepSeek V4.1 Flash 1214). */
 export function buildLiteLlmConfig(models: ModelOffer[], opts: GeneratorOptions): string {
-  const selected = models.filter((m) => [opts.primaryId, ...opts.fallbackIds].includes(m.id));
+  const selected = selectOrdered(models, opts);
   const lines: string[] = [
     '# litellm_config.yaml — généré par AI Radar Hub (0 €, sans carte bancaire)',
     '# Les clés restent dans vos variables d’environnement (jamais dans ce fichier).',
@@ -112,7 +130,7 @@ export function buildLiteLlmConfig(models: ModelOffer[], opts: GeneratorOptions)
 
 /** JSON de routage compatible free-llm-proxy-router / OmniRoute. */
 export function buildRouterJson(models: ModelOffer[], opts: GeneratorOptions): string {
-  const selected = models.filter((m) => [opts.primaryId, ...opts.fallbackIds].includes(m.id));
+  const selected = selectOrdered(models, opts);
   const payload = {
     version: 1,
     generated_at: new Date().toISOString(),
@@ -143,7 +161,7 @@ export function buildRouterJson(models: ModelOffer[], opts: GeneratorOptions): s
 
 /** AGENTS.md minimal (< 100 lignes) à déposer à la racine d'un dépôt. */
 export function buildAgentsMd(models: ModelOffer[], opts: GeneratorOptions): string {
-  const selected = models.filter((m) => [opts.primaryId, ...opts.fallbackIds].includes(m.id)).slice(0, 4);
+  const selected = selectOrdered(models, opts).slice(0, 4);
   const lines: string[] = [
     '# AGENTS.md — règles agents (généré par AI Radar Hub)',
     '',
@@ -189,7 +207,7 @@ export function buildAgentsMd(models: ModelOffer[], opts: GeneratorOptions): str
 
 /** Memory bank minimale (3 fichiers courts). */
 export function buildMemoryBank(models: ModelOffer[], opts: GeneratorOptions): Record<string, string> {
-  const selected = models.filter((m) => [opts.primaryId, ...opts.fallbackIds].includes(m.id));
+  const selected = selectOrdered(models, opts);
   const primary = selected[0];
   return {
     'memory-bank/projectbrief.md': `# Project Brief\n\n- Objectif : livrer un projet à coût 0 € avec des modèles gratuits vérifiés.\n- Modèle primaire : ${primary ? `\`${primary.id}\` (${primary.provider})` : 'à définir'}.\n- Contrainte : aucune carte bancaire, aucun secret dans le dépôt.\n- Source des données : snapshot AI Radar Hub (vérifier \`checked_at\`).\n`,

@@ -128,6 +128,9 @@ export async function collectFreeLLM(ctx: Ctx): Promise<FreeLlmResult> {
           structuredOutput: false,
           freeNoCard: card === 'none',
           rateLimit,
+          providerSlug: slug,
+          hasDocumentedQuota: Boolean(rateLimit || dailyLimit || p.credits),
+          hasDocumentedDataPolicy: false,
         });
         models.push({
           id: `${slug}/${key}`,

@@ -1,20 +1,20 @@
 # Sources, règles et limites — AI Radar Hub
 
 Snapshot livré : `generated_at = 2026-12-30T13:51:26.278Z`, `reference_date = 2026-12-30`.
-Chiffres clés : **788 modèles**, **127 fournisseurs**, **219 actualités**, **33 alertes**,
-**14 astuces**, **37 sources** suivies (**35 OK**, **2 désactivées**).
+Chiffres clés : **788 modèles**, **127 fournisseurs**, **198 actualités**, **41 alertes**,
+**14 astuces**, **37 sources** suivies (**34 OK**, **3 désactivées**).
 
 Aucune donnée n'est inventée : chaque fiche porte `verification_tier`, `source_url`,
 `checked_at`, `evidence_excerpt`, `data_policy`, `card_requirement`, `eea_status`, `expires_at`.
 Quand l'information n'est pas documentée par l'éditeur, la valeur reste `unknown`.
 
-## 1. Sources actives (35 OK)
+## 1. Sources actives (34 OK)
 
 | Famille | Exemples de sources | Tier | Statut |
 |---|---|---|---|
 | Catalogues API | OpenRouter `/api/v1/models`, Free-LLM `catalog.json`, ClawLabsAI `models.json`, models.dev `api.json`, LiteLLM prices | 1 | OK (HTTP 200) |
 | Harnais (GitHub Releases `.atom`) | OpenCode, Codex CLI, Cline, Goose, Kilo Code, OpenHands, Pi, Qwen Code, Zoo Code, CodeWhale, DeepSeek Harness, Hermes Agent, OmniRoute | 1 | OK (5 items/source) |
-| Actualités tech EN | OpenAI, Google DeepMind, Google AI, Hugging Face, NVIDIA, AWS ML, arXiv cs.AI, Simon Willison, Import AI, ML Mastery | 2 | OK (18 items/source) |
+| Actualités tech EN | OpenAI, Google DeepMind, Google AI, Hugging Face, NVIDIA, AWS ML, arXiv cs.AI, Simon Willison, ML Mastery | 2 | OK (18 items/source) |
 | Actualités tech FR | ActuIA, Korben, Next.ink, Numerama | 2 | OK |
 | YouTube | OpenAI (YouTube) — titre + description uniquement | 2 | OK |
 | Hacker News | HN Algolia (`LLM`, `open source model`) | 1 | OK (repli de hnrss) |
@@ -28,6 +28,7 @@ Le détail par source (statut HTTP, latence, nombre d'items, erreur éventuelle)
 |---|---|---|
 | MIT News — CSAIL | Page HTML « Client Challenge » servie en **HTTP 200** (protection anti-bot), aucun élément RSS | **Désactivée** (comptée en échec explicite dans `health.json`) — pas de contournement |
 | Siècle Digital | **HTTP 403** anti-bot, y compris avec un User-Agent navigateur | **Désactivée** |
+| Import AI (Substack) | **HTTP 403** sur les runners CI Azure (Substack bloque les IP datacenter) | **Désactivée** |
 | hnrss.org | **HTTP 502** | Remplacée par **HN Algolia** (API JSON publique sans clé) |
 | Reddit / X / Nitter | API fermées, IP cloud bloquées en 403 | **Non scrapés** par conception |
 | Transcriptions YouTube | Réservées aux IP résidentielles (403/429 depuis le cloud) | **Jamais tentées depuis le cloud** ; option `local-collector/` + `yt-dlp` en local |
@@ -37,6 +38,13 @@ Le détail par source (statut HTTP, latence, nombre d'items, erreur éventuelle)
 
 Les sources désactivées restent visibles dans `#/statut` avec leur motif exact : l'absence de
 données est signalée, jamais masquée.
+
+**Filtre mots-clés (flux généralistes)** : matching par **frontières de mots Unicode** après
+normalisation (minuscules, sans accents). `ia`/`ai` ne matchent plus à l'intérieur de
+« familial », « faille », « généalogique » ou « Dubaï ». Pour Numerama, Korben et Next.ink, il
+faut **au moins 1 mot-clé IA fort dans le titre OU 2 mots-clés distincts** (titre + chapô).
+Les exports automatisés (« Exportation du catalogue OmniRoute Radar », « catalog export ») sont
+exclus. Le briefing du snapshot livré ne contient ni « House of the Dragon » ni « ASUS Touchpad ».
 
 ## 3. Traduction FR des actualités
 
@@ -55,7 +63,7 @@ Ordre strict, chaque étage est optionnel et ne bloque jamais le suivant :
 
 Cache `public/data/translations-cache.json` (clé = hash URL + titre) : aucune retraduction.
 Contrôle de cohérence bloquant dans le pipeline : `native_fr + auto_fr + untranslated = total`.
-Snapshot livré : **219** actus = **35** `native_fr` + **25** `auto_fr` + **159** `untranslated`.
+Snapshot livré : **198** actus = **32** `native_fr` + **24** `auto_fr` + **142** `untranslated`.
 
 ## 4. Règle EEE / RGPD — annotation honnête
 
@@ -115,6 +123,7 @@ décembre 2026 :
 | Snapshot daté | Les offres/promos peuvent changer ; chaque fiche indique `checked_at` et `expires_at` (sinon « durée non garantie ») |
 | 2 sources désactivées | MIT News CSAIL, Siècle Digital — visibles dans `health.json` |
 | Quotas gratuits | Affichés tels que documentés (RPM/RPD/TPM/TPD) ; en cas d'absence : « non documenté » |
+| Palier 10 $ OpenRouter | Dépôt unique **optionnel** (1 000 RPD au lieu de 50) : l'offre de base reste `none` (sans CB) et porte le tag `topup_10` |
 
 ## 7. Niveaux de vérification
 

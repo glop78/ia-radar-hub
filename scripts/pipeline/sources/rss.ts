@@ -2,7 +2,7 @@ import type { NewsItem } from '../../../packages/core/src/schema';
 import { hashString } from '../../../packages/core/src/decode';
 import { HttpError, getText, withSource, type Ctx } from '../context';
 import { parseFeed } from '../feed-parse';
-import { matchesAiKeywords, type FeedDef } from '../feeds';
+import { isAutomatedNoise, passesGeneralistFilter, type FeedDef } from '../feeds';
 
 const FREE_RE = /\b(free|gratuit|gratuite|gratuits|quota|rate limit|promo|gratis|no cost|zero cost)\b/i;
 const OPEN_RE = /\b(open[- ]source|open[- ]weight|open weights|open model|licence libre|apache 2|mit license)\b/i;
@@ -71,7 +71,8 @@ export async function collectFeeds(ctx: Ctx, defs: FeedDef[], opts: CollectOptio
         for (const r of raw) {
           if (items.length >= maxPerFeed) break;
           const haystack = `${r.title} ${r.excerpt}`;
-          if (!def.aiNative && !matchesAiKeywords(haystack, def.lang)) continue;
+          if (isAutomatedNoise(r.title)) continue;
+          if (!def.aiNative && !passesGeneralistFilter(r.title, r.excerpt, def.lang)) continue;
 
           const excerpt = r.excerpt.slice(0, 320);
           const isFr = def.lang === 'fr';

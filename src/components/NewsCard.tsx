@@ -96,8 +96,8 @@ export function NewsCard({
       </div>
 
       <button type="button" className="mt-2 block w-full text-left" onClick={onOpen}>
-        <h2 className="text-[14.5px] font-medium leading-snug text-fg hover:text-ok">{title}</h2>
-        {summary && <p className="mt-1.5 line-clamp-3 text-[12.5px] leading-relaxed text-muted">{summary}</p>}
+        <h2 className="text-[15.5px] font-medium leading-snug text-fg hover:text-ok">{title}</h2>
+        {summary && <p className="mt-2 line-clamp-3 text-[13px] leading-relaxed text-fg/75">{summary}</p>}
       </button>
 
       <div className="mt-3 flex flex-wrap items-center gap-1.5">

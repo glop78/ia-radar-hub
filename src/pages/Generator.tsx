@@ -115,12 +115,21 @@ export function Generator({ route, navigate }: { route: Route; navigate: (page: 
         }
       />
 
+      <section className="card flex flex-wrap items-start gap-x-5 gap-y-1.5 px-4 py-3 text-[11.5px] leading-relaxed text-muted" aria-label="Glossaire">
+        <span className="flex items-center gap-1.5 font-medium text-fg"><Info size={13} className="text-tech" /> En bref</span>
+        <span><strong className="font-medium text-fg">ZDR</strong> : zéro rétention des données.</span>
+        <span><strong className="font-medium text-fg">RPM / RPD</strong> : requêtes par minute / par jour.</span>
+        <span><strong className="font-medium text-fg">Fallback Ollama</strong> : repli local hors-ligne si l’API échoue.</span>
+        <span><strong className="font-medium text-fg">Sans CB</strong> : aucune carte bancaire requise.</span>
+      </section>
+
       <section className="card p-4" aria-label="Contraintes">
-        <div className="grid gap-4 lg:grid-cols-4">
-          <label className="block">
+        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-[1.5fr_1fr_1fr_1fr]">
+          <label className="block min-w-0">
             <span className="mono-label">Modèle primaire</span>
             <select
-              className="input mt-1.5"
+              className="input mt-1.5 w-full min-w-0 text-[12px]"
+              title={primary ? `${primary.name} — ${primary.provider} (${formatContext(primary.context_tokens)})` : undefined}
               value={effective.primaryId}
               onChange={(e) => update({ primaryId: e.target.value, fallbackIds: effective.fallbackIds.filter((id) => id !== e.target.value) })}
             >
@@ -139,10 +148,10 @@ export function Generator({ route, navigate }: { route: Route; navigate: (page: 
             )}
           </label>
 
-          <label className="block">
+          <label className="block min-w-0">
             <span className="mono-label">Repli 1</span>
             <select
-              className="input mt-1.5"
+              className="input mt-1.5 w-full min-w-0 text-[12px]"
               value={effective.fallbackIds[0] ?? ''}
               onChange={(e) => update({ fallbackIds: [e.target.value, effective.fallbackIds[1] ?? ''].filter(Boolean) })}
             >
@@ -153,10 +162,10 @@ export function Generator({ route, navigate }: { route: Route; navigate: (page: 
             </select>
           </label>
 
-          <label className="block">
+          <label className="block min-w-0">
             <span className="mono-label">Repli 2</span>
             <select
-              className="input mt-1.5"
+              className="input mt-1.5 w-full min-w-0 text-[12px]"
               value={effective.fallbackIds[1] ?? ''}
               onChange={(e) => update({ fallbackIds: [effective.fallbackIds[0] ?? '', e.target.value].filter(Boolean) })}
             >
@@ -173,7 +182,7 @@ export function Generator({ route, navigate }: { route: Route; navigate: (page: 
           <div className="space-y-2">
             <label className="block">
               <span className="mono-label">Contexte minimum</span>
-              <select className="input mt-1.5" value={String(effective.minContext)} onChange={(e) => update({ minContext: Number(e.target.value) })}>
+              <select className="input mt-1.5 w-full min-w-0 text-[12px]" title="Taille minimale de contexte (en tokens) acceptée pour les modèles candidats" value={String(effective.minContext)} onChange={(e) => update({ minContext: Number(e.target.value) })}>
                 <option value="0">Indifférent</option>
                 <option value="32000">≥ 32 K</option>
                 <option value="128000">≥ 128 K</option>
@@ -181,11 +190,11 @@ export function Generator({ route, navigate }: { route: Route; navigate: (page: 
                 <option value="1000000">≥ 1 M</option>
               </select>
             </label>
-            <label className="flex items-center gap-2 text-[12px]">
+            <label className="flex items-center gap-2 text-[12px]" title="Ne garder que les offres à politique zéro rétention (zdr) ou sans entraînement (no_training)">
               <input type="checkbox" checked={effective.includeZdrOnly} onChange={(e) => update({ includeZdrOnly: e.target.checked })} />
               ZDR / sans entraînement uniquement
             </label>
-            <label className="flex items-center gap-2 text-[12px]">
+            <label className="flex items-center gap-2 text-[12px]" title="Ajoute un modèle local Ollama en dernier recours hors-ligne (litellm_config.yaml)">
               <input type="checkbox" checked={effective.includeOllama} onChange={(e) => update({ includeOllama: e.target.checked })} />
               Repli local Ollama
             </label>

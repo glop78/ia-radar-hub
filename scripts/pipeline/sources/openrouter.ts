@@ -66,6 +66,9 @@ export async function collectOpenRouter(ctx: Ctx): Promise<OpenRouterResult> {
         structuredOutput: structured,
         freeNoCard: true,
         rateLimit: null,
+        providerSlug: 'openrouter',
+        hasDocumentedQuota: false,
+        hasDocumentedDataPolicy: false,
       });
 
       models.push({

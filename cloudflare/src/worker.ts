@@ -12,6 +12,7 @@ import {
   textResponse,
 } from './http';
 import {
+  getGeneratedAt,
   getMeta,
   getModel,
   listAlerts,
@@ -237,23 +238,29 @@ app.get('/api/news', async (c) => {
 app.get('/api/changelog', async (c) => {
   const url = new URL(c.req.url);
   const days = Math.min(365, Math.max(1, Number(url.searchParams.get('days')) || 30));
-  const entries = await listChangelog(c.env, { days, limit: parseLimit(url.searchParams.get('limit'), 100, 500) });
-  return jsonResponse(c.req.raw, c.env, { count: entries.length, entries }, { cacheControl: CACHE.short });
+  const [entries, generated_at] = await Promise.all([
+    listChangelog(c.env, { days, limit: parseLimit(url.searchParams.get('limit'), 100, 500) }),
+    getGeneratedAt(c.env),
+  ]);
+  return jsonResponse(c.req.raw, c.env, { generated_at, count: entries.length, entries }, { cacheControl: CACHE.short });
 });
 
 app.get('/api/alerts', async (c) => {
   const url = new URL(c.req.url);
-  const alerts = await listAlerts(c.env, {
-    limit: parseLimit(url.searchParams.get('limit'), 50, 200),
-    severity: url.searchParams.get('severity') ?? undefined,
-    kind: url.searchParams.get('kind') ?? undefined,
-  });
-  return jsonResponse(c.req.raw, c.env, { count: alerts.length, alerts }, { cacheControl: CACHE.short });
+  const [alerts, generated_at] = await Promise.all([
+    listAlerts(c.env, {
+      limit: parseLimit(url.searchParams.get('limit'), 50, 200),
+      severity: url.searchParams.get('severity') ?? undefined,
+      kind: url.searchParams.get('kind') ?? undefined,
+    }),
+    getGeneratedAt(c.env),
+  ]);
+  return jsonResponse(c.req.raw, c.env, { generated_at, count: alerts.length, alerts }, { cacheControl: CACHE.short });
 });
 
 app.get('/api/tips', async (c) => {
-  const tips = await listTips(c.env);
-  return jsonResponse(c.req.raw, c.env, { count: tips.length, tips }, { cacheControl: CACHE.long });
+  const [tips, generated_at] = await Promise.all([listTips(c.env), getGeneratedAt(c.env)]);
+  return jsonResponse(c.req.raw, c.env, { generated_at, count: tips.length, tips }, { cacheControl: CACHE.long });
 });
 
 /* ------------------------------------------------------------------ */

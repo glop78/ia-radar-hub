@@ -44,6 +44,13 @@ function readData<T = unknown>(name: string, fallback: T): T {
   }
 }
 
+/** Date de génération : meta.generated_at sinon ISO courant (parité avec le Worker). */
+function generatedAt(): string {
+  const meta = readData<{ generated_at?: string }>('meta.json', {});
+  const value = meta?.generated_at;
+  return typeof value === 'string' && !Number.isNaN(Date.parse(value)) ? value : new Date().toISOString();
+}
+
 /* ------------------------------- helpers ------------------------------- */
 
 function cors(origin: string | undefined, strict = false): Record<string, string> {
@@ -286,19 +293,19 @@ async function handleApi(req: IncomingMessage, res: ServerResponse, url: URL): P
     const days = Math.min(365, Math.max(1, Number(sp.get('days')) || 30));
     const since = Date.now() - days * 86_400_000;
     const entries = (readData<{ entries?: Array<{ date: string }> }>('changelog.json', { entries: [] }).entries ?? []).filter((e) => Date.parse(e.date) >= since);
-    json(req, res, 200, { count: entries.length, entries });
+    json(req, res, 200, { generated_at: generatedAt(), count: entries.length, entries });
     return true;
   }
 
   if (p === '/api/alerts') {
     const alerts = readData<{ alerts?: unknown[] }>('alerts.json', { alerts: [] }).alerts ?? [];
-    json(req, res, 200, { count: alerts.length, alerts });
+    json(req, res, 200, { generated_at: generatedAt(), count: alerts.length, alerts });
     return true;
   }
 
   if (p === '/api/tips') {
     const tips = readData<{ tips?: unknown[] }>('tips.json', { tips: [] }).tips ?? [];
-    json(req, res, 200, { count: tips.length, tips }, 'public, max-age=600');
+    json(req, res, 200, { generated_at: generatedAt(), count: tips.length, tips }, 'public, max-age=600');
     return true;
   }
 

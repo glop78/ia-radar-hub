@@ -3,6 +3,26 @@
  * Aucune métrique inventée : chaque point est justifié par un attribut vérifiable de la source.
  */
 
+/**
+ * Fournisseurs officiels / directs de confiance : ils opèrent leur propre offre,
+ * documentent un quota et/ou une politique de données, contrairement aux proxys
+ * qui revendent des modèles sans métadonnées (« Données : inconnu / Quota : — »).
+ */
+export const TRUSTED_PROVIDER_SLUGS: ReadonlySet<string> = new Set([
+  'openrouter',
+  'nvidia-nim',
+  'google-ai-studio',
+  'cloudflare-workers-ai',
+  'ovh-ai',
+  'cerebras',
+  'groq-cloud',
+  'scaleway',
+]);
+
+export function isTrustedProvider(slug: string | null | undefined): boolean {
+  return Boolean(slug && TRUSTED_PROVIDER_SLUGS.has(slug));
+}
+
 export interface QualityInput {
   contextTokens: number | null;
   tools: boolean;
@@ -15,6 +35,12 @@ export interface QualityInput {
   freeNoCard: boolean;
   /** Limite connue (ex: "20 RPM") — pénalité si très restrictive. */
   rateLimit?: string | null;
+  /** Fournisseur (slug) pour le bonus direct/officiel et la pénalité proxy. */
+  providerSlug?: string | null;
+  /** Un quota est documenté (rate_limit, daily_limit ou credits renseignés). */
+  hasDocumentedQuota?: boolean;
+  /** La politique de données est documentée (zdr / no_training / may_train). */
+  hasDocumentedDataPolicy?: boolean;
 }
 
 function contextPoints(ctx: number | null): number {
@@ -54,6 +80,16 @@ export function computeQualityScore(input: QualityInput): number {
     score += Math.max(0, Math.min(26, input.benchmark * 0.26));
   }
   score += ratePenalty(input.rateLimit);
+
+  // Confiance fournisseur : les directs/officiels documentés passent devant les proxys opaques.
+  const trusted = isTrustedProvider(input.providerSlug);
+  if (trusted) score += 8;
+  if (input.hasDocumentedQuota) score += 3;
+  if (input.hasDocumentedDataPolicy) score += 4;
+  if (input.providerSlug && !trusted && !input.hasDocumentedQuota && !input.hasDocumentedDataPolicy) {
+    score -= 5;
+  }
+
   return Math.round(Math.max(0, Math.min(100, score)) * 10) / 10;
 }
 

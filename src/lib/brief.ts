@@ -76,6 +76,30 @@ export const BANDS: BandMeta[] = [
   { id: 'retired', label: 'Retiré / 402', note: 'Offre inactive, dégradée ou devenue payante.', tone: 'crit' },
 ];
 
+/** Définition unique de « sans CB » : offre gratuite, non retirée, sans carte requise. */
+export function isFreeNoCard(m: ModelOffer): boolean {
+  return m.pricing.is_free && m.status !== 'dead' && m.card_requirement === 'none';
+}
+
+/** Sélectionne au plus `limit` modèles en gardant 1 seul modèle par fournisseur. */
+export function pickTopByProvider(
+  models: ModelOffer[],
+  limit: number,
+  cmp: (a: ModelOffer, b: ModelOffer) => number,
+): ModelOffer[] {
+  const sorted = [...models].sort(cmp);
+  const seen = new Set<string>();
+  const out: ModelOffer[] = [];
+  for (const m of sorted) {
+    const key = m.provider_slug || m.provider;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(m);
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
 export function modelBand(m: ModelOffer): BandId {
   if (m.status === 'dead' || !m.pricing.is_free) return 'retired';
   switch (m.card_requirement) {

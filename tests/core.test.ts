@@ -6,6 +6,8 @@ import {
   cleanText,
   cleanUrl,
   computeQualityScore,
+  isTrustedProvider,
+  TRUSTED_PROVIDER_SLUGS,
   constantTimeEqual,
   decodeEntities,
   dedupeModels,
@@ -187,6 +189,29 @@ describe('clustering', () => {
     expect(out[0]!.cluster_id).toBe(out[1]!.cluster_id);
     expect(out[0]!.cluster_id).not.toBe(out[2]!.cluster_id);
     expect(tokenJaccard('deepseek v4 flash gratuit openrouter', 'deepseek v4 flash gratuit openrouter')).toBe(1);
+  });
+});
+
+describe('scoring : confiance fournisseur', () => {
+  it('les fournisseurs officiels/directs documentés passent devant un proxy opaque', () => {
+    const base = {
+      contextTokens: 128_000,
+      tools: true,
+      reasoning: true,
+      vision: false,
+      structuredOutput: true,
+      freeNoCard: true,
+      rateLimit: '20 RPM',
+    };
+    const direct = computeQualityScore({ ...base, providerSlug: 'ovh-ai', hasDocumentedQuota: true, hasDocumentedDataPolicy: true });
+    const proxy = computeQualityScore({ ...base, providerSlug: 'pollinations-ai', hasDocumentedQuota: false, hasDocumentedDataPolicy: false });
+    expect(direct).toBeGreaterThan(proxy);
+    expect(direct - proxy).toBeGreaterThanOrEqual(15);
+    for (const slug of ['openrouter', 'nvidia-nim', 'google-ai-studio', 'cloudflare-workers-ai', 'ovh-ai']) {
+      expect(isTrustedProvider(slug), slug).toBe(true);
+      expect(TRUSTED_PROVIDER_SLUGS.has(slug)).toBe(true);
+    }
+    expect(isTrustedProvider('pollinations-ai')).toBe(false);
   });
 });
 

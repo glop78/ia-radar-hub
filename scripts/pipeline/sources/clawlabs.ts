@@ -66,6 +66,9 @@ export async function collectClawLabs(ctx: Ctx): Promise<ClawLabsResult> {
         benchmark,
         freeNoCard: true,
         rateLimit: m.rate_limit ?? null,
+        providerSlug: 'openrouter',
+        hasDocumentedQuota: Boolean(m.rate_limit),
+        hasDocumentedDataPolicy: false,
       });
       const offer: ModelOffer = {
         id: m.id,

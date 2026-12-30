@@ -169,3 +169,27 @@
 ### Approches rejetées
 - Ajouter `personal_only_no_end_users` au filtre EEE-RGPD : non, le filtre reste strictement `ok` (compatible utilisateurs finaux).
 - Injecter `_headers` dans le Worker uniquement : conservé en fichier statique (Cloudflare Pages/Workers assets/Netlify) + `SECURITY_HEADERS` Worker déjà en place.
+
+## Tour 6 — P6_PROD_POLISH (2026-12-30) — S12_PROD_POLISH_DONE
+
+### Corrections livrées
+1. **generated_at (critique)** : `getGeneratedAt(env)` dans `cloudflare/src/db.ts` (meta.generated_at sinon ISO) ; `GET /api/tips`, `/api/alerts`, `/api/changelog` renvoient désormais `generated_at` (Worker + `server/preview-proxy.ts` par parité). Test SQL réel : les 3 réponses passent `TipsFileSchema` / `AlertsFileSchema` / `ChangelogFileSchema`.
+2. **Filtre mots-clés** : `scripts/pipeline/feeds.ts` réécrit avec frontières de mots Unicode (`(?<![\p{L}\p{N}])…(?!…)`) après normalisation ; `ia`/`ai` ne matchent plus « familial », « faille », « généalogique » ; `passesGeneralistFilter` exige 1 mot fort dans le titre OU 2 mots-clés distincts pour Numerama/Korben/Next.ink ; `isAutomatedNoise` exclut « Exportation du catalogue OmniRoute Radar » / « catalog export » (RSS + GitHub) ; Import AI désactivé (HTTP 403 Substack sur CI Azure).
+3. **Scoring & diversité** : `TRUSTED_PROVIDER_SLUGS` (OpenRouter, NVIDIA NIM, Google AI Studio, Cloudflare Workers AI, OVHcloud, Cerebras, Groq, Scaleway) +8, quota documenté +3, politique documentée +4, proxy opaque -5 ; `pickTopByProvider` (1 modèle/fournisseur par colonne M1) ; `defaultGeneratorOptions` (1 fournisseur par niveau de cascade) ; ordre de cascade préservé dans litellm/router/agents/memory ; définition unique `isFreeNoCard` → **540** partout (537 actives + 3 dégradées) ; tag `topup_10` sur les offres OpenRouter avec « $10 topup » (palier optionnel, base sans CB conservée).
+4. **Lisibilité/UX** : Compare YAxis `interval={0}` + `width={160}` + hauteur 230 px (10 labels visibles) ; sidebar `min-h-0` + footer compact `shrink-0` (Réf. 2026-12-30 sur une ligne) ; `#/gratuits` préréglages 1 clic (`src/lib/presets.ts` + `ModelPresets.tsx` : Recommandés fiables 95, Directs sans proxy 105, ZDR 9, 1M 259), cartes max 3 colonnes, typo/contraste secondaires relevés ; `#/actus` 2 colonnes `gap-4`, titres 15.5 px, puce « Hors bruit / Éditorial » (exclut releases + Hacker News) ; `#/generateur` bandeau glossaire (ZDR, RPM/RPD, fallback Ollama, sans CB), selects élargis + tooltips.
+5. **Service worker** : `ai-radar-v2`, network-first `cache: 'no-store'` pour navigations ET `index.html` (évite les chunks hachés obsolètes après redéploiement), data JSON network-first, assets hachés cache-first.
+
+### Preuves (sorties exactes)
+- `pnpm run pipeline` -> `788 modèles, 127 providers, 198 actus, 41 alertes, 8 changements, sources 34/37` (3 désactivées : MIT CSAIL, Siècle Digital, Import AI). 0 « House of the Dragon », 0 « ASUS Touchpad », 0 « OmniRoute Radar », 0 « Import AI » dans news + briefing.
+- `pnpm run typecheck` exit 0 ; `pnpm run typecheck:worker` exit 0.
+- `pnpm run test` -> `Test Files 4 passed (4) / Tests 89 passed (89)`.
+- `pnpm run check:config` -> `14 contrôles OK, 0 erreur`.
+- `pnpm run build` -> ✓ 654 ms (index 591,71 kB gzip 184,80) ; `VITE_STATIC_MODE=true` ✓ 653 ms ; rebuild edge ✓ 580 ms.
+- `wrangler deploy --dry-run` -> `Read 64 files`, `Total Upload: 874.71 KiB / gzip: 146.24 KiB`, bindings DB + ASSETS.
+- Headless Chromium (preview API) : 8 routes × 2 thèmes, 0 erreur console, 0 overflow ; `#/gratuits` préréglages 95/105/9/259, 3 colonnes ; `#/` 540 sans CB, 3 fournisseurs distincts par colonne ; `#/comparateur` 10 labels Y ; `#/actus` 198 actus, éditorial 130, 2 colonnes ; `#/generateur` bandeau présent, selects 357/238/238/238 px ; `#/statut` aucune alerte jaune, 34/37.
+- Preview proxy : `/api/tips`, `/api/alerts`, `/api/changelog?days=365` renvoient `generated_at=2026-12-30T19:59:05.338Z`.
+
+### Corrections
+- `buildLiteLlmConfig`/`buildRouterJson`/`buildAgentsMd`/`buildMemoryBank` utilisaient l'ordre du tableau `models` au lieu de l'ordre de la cascade → helper `selectOrdered`.
+- `preset` manquant dans les dépendances du `useMemo` de `#/gratuits` → ajouté.
+- Compteurs de tests front/snapshot mis à jour (198 actus, 41 alertes, 34 sources OK).

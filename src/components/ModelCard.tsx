@@ -43,33 +43,38 @@ export function ModelCard({
       </div>
       <button type="button" className="mt-1.5 w-full min-w-0 text-left" onClick={onOpen}>
         <h3 className="line-clamp-2 text-[13px] font-medium leading-snug text-fg hover:text-ok">{m.name}</h3>
-        <p className="mt-0.5 truncate font-mono text-[10.5px] text-muted">{m.id}</p>
+        <p className="mt-1 truncate font-mono text-[11px] text-fg/65">{m.id}</p>
       </button>
 
       <div className="mt-3 grid grid-cols-3 gap-2 border-y border-line/70 py-2">
         <div>
           <p className="mono-label">Contexte</p>
-          <p className="tnum mt-0.5 font-mono text-[12px]">{formatContext(m.context_tokens)}</p>
+          <p className="tnum mt-0.5 font-mono text-[12.5px]">{formatContext(m.context_tokens)}</p>
         </div>
         <div>
           <p className="mono-label">Score</p>
-          <p className={`tnum mt-0.5 font-mono text-[12px] ${SCORE_CLASS[scoreTone(m.quality_score)]}`}>
+          <p className={`tnum mt-0.5 font-mono text-[12.5px] ${SCORE_CLASS[scoreTone(m.quality_score)]}`}>
             {m.quality_score.toFixed(1)}
           </p>
         </div>
         <div>
           <p className="mono-label">Quota</p>
-          <p className="tnum mt-0.5 truncate font-mono text-[11px]" title={m.rate_limit ?? undefined}>
+          <p className="tnum mt-0.5 truncate font-mono text-[11.5px] text-fg/80" title={m.rate_limit ?? undefined}>
             {limits.rpm ?? limits.rpd ?? '—'}
           </p>
         </div>
       </div>
 
-      <div className="mt-2.5 flex flex-wrap items-center gap-1 text-[10.5px]">
+      <div className="mt-2.5 flex flex-wrap items-center gap-1 text-[11px]">
         {m.tools && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-tech">tools</span>}
         {m.vision && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-tech">vision</span>}
         {m.reasoning && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-tech">raisonnement</span>}
         {m.structured_output && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">JSON</span>}
+        {m.tags.includes('topup_10') && (
+          <span className="rounded bg-surface-2 px-1.5 py-0.5 text-warn" title="Palier 10 $ optionnel (dépôt unique) pour étendre le quota OpenRouter — l’offre de base reste sans carte">
+            Palier 10 $ opt.
+          </span>
+        )}
         <Badge tone={policy.tone}>{policy.label}</Badge>
       </div>
 

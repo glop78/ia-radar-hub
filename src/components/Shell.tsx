@@ -221,12 +221,12 @@ export function Shell({
   return (
     <div className="min-h-screen bg-bg text-fg">
       <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r border-line bg-surface/60 backdrop-blur-sm lg:flex">
-        <div className="flex h-14 items-center border-b border-line px-4">
+        <div className="flex h-14 shrink-0 items-center border-b border-line px-4">
           <a href="#/" className="rounded">
             <Logo />
           </a>
         </div>
-        <div className="scroll-thin flex-1 overflow-y-auto px-2.5 py-3">
+        <div className="scroll-thin min-h-0 flex-1 overflow-y-auto px-2.5 py-3">
           <p className="mono-label px-2 pb-2">Modules</p>
           {nav}
           <div className="mt-5 border-t border-line pt-4">
@@ -253,12 +253,11 @@ export function Shell({
             </dl>
           </div>
         </div>
-        <div className="border-t border-line px-4 py-3">
-          <p className="mono-label">0 € · sans carte</p>
-          <p className="mt-1 text-[11px] leading-snug text-muted">
-            Snapshot {data ? relativeTime(data.meta.generated_at) : '—'}
-            <br />
-            Réf. {data?.meta.reference_date ?? '—'}
+        <div className="shrink-0 border-t border-line px-4 py-2.5">
+          <p className="mono-label leading-none">0 € · sans carte</p>
+          <p className="mt-1 flex items-center justify-between gap-2 text-[10.5px] leading-tight text-muted">
+            <span className="truncate">Snapshot {data ? relativeTime(data.meta.generated_at) : '—'}</span>
+            <span className="tnum shrink-0 whitespace-nowrap font-mono">Réf. {data?.meta.reference_date ?? '—'}</span>
           </p>
         </div>
       </aside>

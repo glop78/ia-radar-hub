@@ -87,8 +87,14 @@ Fichier : `src/styles.css` (Tailwind v4, tokens OKLCH dans `@theme`).
 
 ## 6. Ajuster les bandes, paliers et scores
 
+- Fournisseurs de confiance (bonus directs/officiels) : `TRUSTED_PROVIDER_SLUGS` dans
+  `packages/core/src/scoring.ts`. Le score ajoute +8 (direct), +3 (quota documenté), +4
+  (politique de données documentée) et -5 (proxy sans quota ni politique).
+- Préréglages 1 clic de `#/gratuits` : `src/lib/presets.ts` (`PRESETS`, `matchesPreset`).
+- Diversité : 1 modèle maximum par fournisseur dans chaque colonne « Top choix » (`pickTopByProvider`)
+  et dans la cascade par défaut du générateur (`defaultGeneratorOptions`).
 - Bandes de cartes (Permanent sans CB / Dépôt unique / Promo-Essai / Non documenté / Retiré) :
-  `src/lib/brief.ts` (`BANDS`, `modelBand`).
+  `src/lib/brief.ts` (`BANDS`, `modelBand`, `isFreeNoCard`).
 - Paliers de contexte et top picks par usage : `src/lib/brief.ts` (`contextBucket`,
   `selectBriefing`).
 - Score qualité : `packages/core/src/scoring.ts` (`computeQualityScore`).

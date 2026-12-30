@@ -81,6 +81,9 @@ export async function enrichWithLiteLLM(ctx: Ctx, models: ModelOffer[]): Promise
           structuredOutput: m.structured_output,
           freeNoCard: m.card_requirement === 'none',
           rateLimit: m.rate_limit ?? null,
+          providerSlug: m.provider_slug,
+          hasDocumentedQuota: Boolean(m.rate_limit || m.daily_limit || m.credits),
+          hasDocumentedDataPolicy: m.data_policy !== 'unknown',
         });
         enriched += 1;
       }

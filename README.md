@@ -6,7 +6,7 @@ backend optionnel Cloudflare Workers + D1 + Hono. **Aucune carte bancaire requis
 mode recommandé ; R2 reste strictement optionnel.
 
 > Données de référence du snapshot livré : **30 décembre 2026** — 788 modèles, 127 fournisseurs,
-> 219 actualités, 33 alertes, 14 astuces, 37 sources suivies (35 OK, 2 désactivées).
+> 198 actualités, 41 alertes, 14 astuces, 37 sources suivies (34 OK, 3 désactivées).
 
 ## Les 8 vues
 
@@ -20,6 +20,8 @@ mode recommandé ; R2 reste strictement optionnel.
 | `#/generateur` | Cascade de modèles gratuits actifs sans CB → `litellm_config.yaml` (garde-fous DeepSeek 1214), `router.json`, `AGENTS.md`, `memory-bank/` |
 | `#/astuces` | 14 fiches filtrables, copie, favoris |
 | `#/statut` | Santé des 37 sources, sources exclues fin 2026, budget Cloudflare 0 €, règle EEE, export/import JSON des préférences (Zod), panneau admin 401 fail-closed |
+
+Préréglages 1 clic sur `#/gratuits` : Recommandés fiables · Directs sans proxy · ZDR / Privé · 1M contexte.
 
 Toutes les routes fonctionnent aussi en sous-dossier (`https://compte.github.io/ai-radar-hub/`) :
 chemins relatifs, hash router, `base: './'`.

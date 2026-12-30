@@ -73,6 +73,13 @@ export function applyDocumentedEea(models: ModelOffer[], providers: Provider[]):
   }
 
   for (const m of models) {
+    // OpenRouter : le palier 10 $ (1 000 RPD au lieu de 50) est un dépôt unique OPTIONNEL.
+    // L'offre gratuite de base reste sans carte (`card_requirement: 'none'`) ; on ne
+    // requalifie donc pas la fiche, on signale le palier par un tag explicite.
+    if (m.provider_slug === 'openrouter' && /\$10\s*(?:topup|top-up)/i.test(m.daily_limit ?? '')) {
+      if (!m.tags.includes('topup_10')) m.tags = [...m.tags, 'topup_10'];
+    }
+
     const direct = DOCUMENTED_MODEL_EEA[m.id];
     const providerAnn = DOCUMENTED_PROVIDER_EEA[m.provider_slug];
     const ann = direct ?? providerAnn;

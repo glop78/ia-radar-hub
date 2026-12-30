@@ -71,7 +71,11 @@ export function News({ route, navigate }: { route: Route; navigate: (page: PageI
     const cutoff = periodMs > 0 ? Date.now() - periodMs : 0;
     let items = filterNews(data.news, { lang: lang as 'all' | 'fr' | 'auto_fr' | 'en', source: source || undefined, q });
     if (periodMs > 0) items = items.filter((n) => Date.parse(n.published_at) >= cutoff);
-    if (scope === 'editorial') items = items.filter((n) => n.source_kind !== 'github' && !n.tags.includes('release') && !n.tags.includes('harness'));
+    if (scope === 'editorial') {
+      items = items.filter(
+        (n) => n.source_kind !== 'github' && !n.tags.includes('release') && !n.tags.includes('harness') && n.source !== 'Hacker News',
+      );
+    }
     if (scope === 'releases') items = items.filter((n) => n.source_kind === 'github' || n.tags.includes('release') || n.tags.includes('harness'));
     if (!showHidden) items = items.filter((n) => !prefs.hidden.includes(n.id));
     if (sort === 'score') items = [...items].sort((a, b) => b.score - a.score || b.published_at.localeCompare(a.published_at));
@@ -196,9 +200,17 @@ export function News({ route, navigate }: { route: Route; navigate: (page: PageI
           </select>
           <select className="input w-auto py-1 text-[12px]" value={scope} onChange={(e) => qs.set({ scope: e.target.value === 'all' ? undefined : e.target.value })} aria-label="Périmètre">
             <option value="all">Périmètre : tout</option>
-            <option value="editorial">Éditorial (hors releases)</option>
+            <option value="editorial">Éditorial / hors bruit</option>
             <option value="releases">Releases GitHub / harnais</option>
           </select>
+          <button
+            type="button"
+            className={`chip ${scope === 'editorial' ? 'chip-active' : ''}`}
+            onClick={() => qs.set({ scope: scope === 'editorial' ? undefined : 'editorial' })}
+            title="Sans releases GitHub ni bruit Hacker News"
+          >
+            Hors bruit / Éditorial
+          </button>
           <select className="input w-auto py-1 text-[12px]" value={sort} onChange={(e) => qs.set({ sort: e.target.value === 'recent' ? undefined : e.target.value })} aria-label="Tri">
             <option value="recent">Plus récentes</option>
             <option value="score">Score éditorial</option>
@@ -215,7 +227,7 @@ export function News({ route, navigate }: { route: Route; navigate: (page: PageI
       {groups.length === 0 ? (
         <EmptyState title="Aucune actualité" hint="Aucune actu ne correspond aux filtres actifs." action={<button type="button" className="btn btn-primary mt-2" onClick={() => qs.reset()}>Réinitialiser</button>} />
       ) : (
-        <div className="grid gap-3 xl:grid-cols-2">
+        <div className="grid gap-4 lg:grid-cols-2">
           {groups.slice(0, 120).map((g) => (
             <NewsCard
               key={g.primary.id}

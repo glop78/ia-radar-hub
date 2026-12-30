@@ -8,14 +8,16 @@ import {
 } from '@phosphor-icons/react';
 import { useData } from '@/data/store';
 import { useQueryState, type PageId, type Route } from '@/lib/router';
-import { BANDS, bandMeta, modelBand, type BandId } from '@/lib/brief';
+import { BANDS, bandMeta, modelBand, isFreeNoCard, type BandId } from '@/lib/brief';
 import { formatNumber } from '@/lib/format';
 import { toggleCompare, getPrefs, subscribePrefs, toggleInList } from '@/lib/prefs';
+import { matchesPreset, type PresetId } from '@/lib/presets';
 import { useSyncExternalStore } from 'react';
 import { Badge, EmptyState, PageHeader, Skeleton } from '@/components/ui';
 import { ModelsTable } from '@/components/ModelsTable';
 import { ModelDrawer } from '@/components/ModelDrawer';
 import { ModelCard } from '@/components/ModelCard';
+import { ModelPresets } from '@/components/ModelPresets';
 import { useToast } from '@/components/Toast';
 import type { ModelOffer } from '@/data/types';
 
@@ -42,6 +44,7 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
 
   const view = qs.get('view', 'cards');
   const band = qs.get('band');
+  const preset = qs.get('preset');
   const q = qs.get('q');
   const tools = qs.get('tools') === '1';
   const vision = qs.get('vision') === '1';
@@ -84,10 +87,11 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
     const list = data.models.filter((m) => {
       if (query && !`${m.name} ${m.id} ${m.provider} ${m.tags.join(' ')}`.toLowerCase().includes(query)) return false;
       if (band && modelBand(m) !== band) return false;
+      if (!matchesPreset(m, preset)) return false;
       if (tools && !m.tools) return false;
       if (vision && !m.vision) return false;
       if (reasoning && !m.reasoning) return false;
-      if (noCard && m.card_requirement !== 'none') return false;
+      if (noCard && !isFreeNoCard(m)) return false;
       if (zdr && m.data_policy !== 'zdr' && m.data_policy !== 'no_training') return false;
       if (eea && m.eea_status !== 'ok') return false;
       if (compat && !providerMap.get(m.provider_slug)?.openai_compatible) return false;
@@ -103,7 +107,7 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
       recent: (a, b) => String(b.checked_at).localeCompare(String(a.checked_at)),
     };
     return [...list].sort(sorters[sort] ?? sorters.quality!);
-  }, [data, q, band, tools, vision, reasoning, noCard, zdr, eea, compat, minCtx, provider, tier, sort, providerMap]);
+  }, [data, q, band, preset, tools, vision, reasoning, noCard, zdr, eea, compat, minCtx, provider, tier, sort, providerMap]);
 
   const grouped = useMemo(() => {
     const map = new Map<BandId, ModelOffer[]>();
@@ -116,7 +120,7 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
     return map;
   }, [filtered]);
 
-  const activeFacets = [tools, vision, reasoning, noCard, zdr, eea, compat].filter(Boolean).length + (minCtx ? 1 : 0) + (provider ? 1 : 0) + (tier ? 1 : 0) + (band ? 1 : 0);
+  const activeFacets = [tools, vision, reasoning, noCard, zdr, eea, compat, preset].filter(Boolean).length + (minCtx ? 1 : 0) + (provider ? 1 : 0) + (tier ? 1 : 0) + (band ? 1 : 0);
 
   const openModel = (id: string) => qs.set({ open: id });
   const closeModel = () => qs.set({ open: undefined });
@@ -215,6 +219,9 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
             </button>
           </div>
         </div>
+        <div className="mt-2.5 border-t border-line/70 pt-2.5">
+          <ModelPresets active={preset} onToggle={(id: PresetId) => qs.set({ preset: preset === id ? undefined : id })} />
+        </div>
         <div className="mt-2.5 flex flex-wrap items-center gap-2">
           <Funnel size={13} className="text-muted" />
           <select className="input w-auto py-1 text-[12px]" value={minCtx} onChange={(e) => qs.set({ min_ctx: e.target.value || undefined })} aria-label="Contexte minimum">
@@ -245,7 +252,7 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
             {activeFacets > 0 && ` · ${activeFacets} filtre(s)`}
           </span>
           {activeFacets > 0 && (
-            <button type="button" className="btn px-2 py-1 text-[11px]" onClick={() => { qs.set({ band: undefined, q: undefined, tools: undefined, vision: undefined, reasoning: undefined, no_card: undefined, zdr: undefined, eea: undefined, compat: undefined, min_ctx: undefined, provider: undefined, tier: undefined }); setSearch(''); }}>
+            <button type="button" className="btn px-2 py-1 text-[11px]" onClick={() => { qs.set({ band: undefined, q: undefined, tools: undefined, vision: undefined, reasoning: undefined, no_card: undefined, zdr: undefined, eea: undefined, compat: undefined, min_ctx: undefined, provider: undefined, tier: undefined, preset: undefined }); setSearch(''); }}>
               <X size={11} /> Réinitialiser
             </button>
           )}
@@ -281,7 +288,7 @@ export function FreeModels({ route, navigate }: { route: Route; navigate: (page:
                 {list.length === 0 ? (
                   <div className="card px-4 py-5 text-[12px] text-muted">Aucune offre dans cette catégorie pour les filtres actifs.</div>
                 ) : (
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                     {list.slice(0, 60).map((m) => (
                       <ModelCard
                         key={m.id}

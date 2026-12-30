@@ -5,6 +5,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import worker from '../cloudflare/src/worker';
 import type { Env } from '../cloudflare/src/types';
 import { createD1 } from './helpers/d1-sqlite';
+import { AlertsFileSchema, ChangelogFileSchema, TipsFileSchema } from '../packages/core/src/schema';
 
 const ROOT = resolve(__dirname, '..');
 const DATA = resolve(ROOT, 'public', 'data');
@@ -200,6 +201,23 @@ describe('Routes worker (Hono) sur SQLite réel', () => {
     expect(overview.counts.models).toBe(788);
     expect(overview.picks.tools.length).toBeGreaterThan(0);
     expect(overview.radar.length).toBeGreaterThan(0);
+  });
+
+  it('GET /api/tips, /api/alerts, /api/changelog renvoient generated_at et passent les schémas Zod', async () => {
+    const tipsRes = await call('/api/tips');
+    const tipsBody = await tipsRes.json();
+    expect(typeof (tipsBody as { generated_at?: string }).generated_at).toBe('string');
+    expect(TipsFileSchema.safeParse(tipsBody).success).toBe(true);
+
+    const alertsRes = await call('/api/alerts?limit=5');
+    const alertsBody = await alertsRes.json();
+    expect(typeof (alertsBody as { generated_at?: string }).generated_at).toBe('string');
+    expect(AlertsFileSchema.safeParse(alertsBody).success).toBe(true);
+
+    const changelogRes = await call('/api/changelog?days=365');
+    const changelogBody = await changelogRes.json();
+    expect(typeof (changelogBody as { generated_at?: string }).generated_at).toBe('string');
+    expect(ChangelogFileSchema.safeParse(changelogBody).success).toBe(true);
   });
 
   it('ETag : seconde requête identique -> 304', async () => {

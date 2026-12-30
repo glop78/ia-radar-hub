@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { parseFeed } from '../scripts/pipeline/feed-parse';
 import { cacheKey, chunkByBytes, byteLength, resetMyMemoryCounter, translateNews } from '../scripts/pipeline/translate';
 import { extractTags, scoreNews } from '../scripts/pipeline/sources/rss';
-import { matchesAiKeywords } from '../scripts/pipeline/feeds';
+import { isAutomatedNoise, matchesAiKeywords, passesGeneralistFilter } from '../scripts/pipeline/feeds';
 import { normalizeModelKey } from '../scripts/pipeline/sources/litellm';
 import { buildFreeModelsApi, diffModels, finalizeNews, mergeClawLabs } from '../scripts/pipeline/build-snapshot';
 import type { ModelOffer, NewsItem, TranslationsCache } from '../packages/core/src/schema';
@@ -67,6 +67,38 @@ describe('filtrage et scoring', () => {
   it('matchesAiKeywords filtre les flux généralistes FR', () => {
     expect(matchesAiKeywords('OpenAI dévoile un nouveau modèle gratuit', 'fr')).toBe(true);
     expect(matchesAiKeywords('Recette de tarte aux pommes', 'fr')).toBe(false);
+  });
+
+  it('frontières de mots Unicode : « généalogique », « faille », « familial » ne matchent pas IA/AI', () => {
+    for (const text of [
+      'Un arbre généalogique familial',
+      'Une faille de sécurité dans le familial',
+      'Généalogique : la faille du siècle',
+      'Dubaï accueille un salon',
+    ]) {
+      expect(matchesAiKeywords(text, 'fr'), text).toBe(false);
+      expect(matchesAiKeywords(text, 'en'), text).toBe(false);
+    }
+    expect(matchesAiKeywords('L’IA progresse vite', 'fr')).toBe(true);
+    expect(matchesAiKeywords('AI is eating software', 'en')).toBe(true);
+    expect(matchesAiKeywords('Un LLM open-weight', 'en')).toBe(true);
+  });
+
+  it('flux généralistes : 1 mot-clé fort dans le titre OU 2 mots-clés distincts', () => {
+    // Un seul mot-clé faible dans le chapô -> rejeté
+    expect(passesGeneralistFilter('Une nouvelle puce dévoilée', 'Elle pourrait servir à l’inférence locale', 'fr')).toBe(false);
+    // Mot-clé fort dans le titre -> accepté
+    expect(passesGeneralistFilter('ChatGPT arrive sur montre connectée', '', 'fr')).toBe(true);
+    // Deux mots-clés distincts (titre + chapô) -> accepté
+    expect(passesGeneralistFilter('Une puce pour datacenters', 'NVIDIA accélère l’inférence des modèles', 'fr')).toBe(true);
+    // Bruit sans rapport -> rejeté
+    expect(passesGeneralistFilter('Notre arbre généalogique familial', 'Une faille dans l’album photo', 'fr')).toBe(false);
+  });
+
+  it('exclut les exports automatisés de catalogue', () => {
+    expect(isAutomatedNoise('Exportation du catalogue OmniRoute Radar (glissant)')).toBe(true);
+    expect(isAutomatedNoise('OmniRoute catalog export')).toBe(true);
+    expect(isAutomatedNoise('OpenCode v1.4.2')).toBe(false);
   });
 
   it('extractTags détecte gratuité, open source, release', () => {
