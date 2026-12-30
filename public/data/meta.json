@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:11:38.531Z",
+  "generated_at": "2026-12-30T23:43:52.320Z",
   "reference_date": "2026-12-30",
   "source_count": 37,
   "ok_count": 34,
@@ -9,14 +9,14 @@
     "free_models": 788,
     "providers": 127,
     "news": 198,
-    "alerts": 33,
-    "changelog": 0,
+    "alerts": 43,
+    "changelog": 10,
     "tips": 14
   },
   "degraded": false,
   "translations": {
-    "translated": 48,
-    "untranslated": 118,
-    "cache_size": 97
+    "translated": 67,
+    "untranslated": 99,
+    "cache_size": 136
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:11:38.531Z",
+  "updated_at": "2026-12-30T23:43:52.320Z",
   "entries": {
     "t_c36d99fe": {
       "fr": "Agent Hermes canary canary.20261230T064714Z-v1.1.2",
@@ -486,6 +486,201 @@
       "fr": "Présentation des agents gérés Amazon Bedrock pour OpenAI (version préliminaire)",
       "provider": "mymemory",
       "at": "2026-12-30T20:11:38.531Z"
+    },
+    "t_c62febdf": {
+      "fr": "Version de Qwen Code v0.35.0-nightly.20261230.f36ce0fa",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_d313c057": {
+      "fr": "Ce qui a changé refactor(acp-bridge): typer les messages de compétence, d’extension, de hook et de mémoire du protocole ACP par @qqqys dans #23189 ci(managed-agent): arrêter de déclencher la suite complète SDK Java lors des approbations de PR par @yiliang114 dans #23176 fix(deps): mettre à jour tar vers la version 8.2.3 pour effacer les résultats CVE de gravité élevée par @yiliang114 dans #23188…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_42e12f01": {
+      "fr": "OpenCode - natif 0.1.0-preview.11",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_7eafafc1": {
+      "fr": "opencode-native est un nouveau client de terminal pour OpenCode, écrit en Rust. Il ressemble et fonctionne comme l’interface en mode texte d’OpenCode et utilise le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté la suite de tests complète sur Linux et Windows dans CI. Les versions macOS, Windows et Linux arm64/musl…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_6cef1a55": {
+      "fr": "Les recommandations d'inférence de l'IA générative optimisée par Amazon SageMaker sont désormais disponibles sur vos clusters Amazon SageMaker HyperPod",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_35faea65": {
+      "fr": "Les recommandations d'inférence d'IA Amazon SageMaker s'exécutent désormais sur vos clusters Amazon SageMaker HyperPod. Une tâche de recommandation évalue les configurations de service candidates sur un nœud qu'elle ajoute à votre cluster, par rapport à votre propre trafic, et renvoie un manifeste Kubernetes classé et prêt à être déployé pour chacune d'entre elles.",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_61dfd788": {
+      "fr": "Prévisualiser les applications iOS dans Codex Cloud",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_b4b09122": {
+      "fr": "Les agents gérés Amazon Bedrock pour OpenAI (BMA) exécutent la boucle d'agent Codex d'OpenAI en tant que fonctionnalité gérée sur Amazon Bedrock, ce qui vous permet de créer et d'exécuter des agents à long terme et à état, tout en conservant l'inférence et l'état de la session sur Amazon Bedrock et l'exécution des outils sur les ressources de calcul que vous contrôlez. Découvrez ce qu'est un agent et créez votre…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_96391eec": {
+      "fr": "Conception pour des modèles en évolution rapide: gestion de la fin de vie des modèles de fondation sur Amazon Bedrock",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_bc6ccda8": {
+      "fr": "Les modèles de fondation sur Amazon Bedrock suivent un cycle de vie publié, composé des étapes Active, Legacy et End-of-Life. Pourtant, de nombreuses équipes les considèrent comme permanents et s’affolent lorsque l’avis Legacy est publié. Cet article explique comment préparer le cycle de vie des modèles au moment de la conception: un inventaire des modèles par région, l'identifiant du modèle en tant que configuration, un…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_e4aa8061": {
+      "fr": "6 façons de tenir vos résolutions 2027 grâce à la recherche",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_41aa6421": {
+      "fr": "Découvrez comment le mode IA, la Recherche en direct, l’Intelligence personnelle et Google Flights peuvent vous aider à tenir vos résolutions du Nouvel An en 2027.",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_7c3f04dc": {
+      "fr": "Créez un agent d’IA local pendant les fêtes: un projet de week-end avec des petits modèles de langage",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_80251c78": {
+      "fr": "Dans cet article, vous allez apprendre à créer un agent d’IA capable d’appeler des outils, qui fonctionne entièrement sur votre propre ordinateur, à l’aide d’un petit modèle de langage,...",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_bf5d4654": {
+      "fr": "Débricker un Fiio Echo Mini",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_62bf8170": {
+      "fr": "30 points · 10 commentaires",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_d63ecd51": {
+      "fr": "OmniRoute v3.8.56",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_cbf3dcf1": {
+      "fr": "OmniRoute v3.8.56 Journal complet des modifications: CHANGELOG.md → [3.8.56], également joint à cette version sous le nom CHANGELOG-v3.8.56.md. ⚠️ Avant de mettre à niveau les clés API dans des groupes avec des règles de modèle: les règles s’appliquent désormais également aux combos, à la recherche sur le Web (/v1/search), à l’extraction sur le Web (/v1/web/fetch) et aux autres routes /v1, telles que les embeddings,…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_a0142f0d": {
+      "fr": "Claude 5.6 Sonnet et Opus, à condition qu’Anthropic les laisse travailler pour vous",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_6801153d": {
+      "fr": "Anthropic a lancé aujourd’hui deux nouveaux modèles, qui seront probablement ses dernières versions avant Noël. Claude Sonnet 5.6 et Claude Opus 5.6 sont proposés au même prix que leurs prédécesseurs, mais semblent constituer des améliorations majeures en termes de capacités. Ils sont accompagnés d'une limite d'utilisation multipliée par 2 et d'une réinitialisation gratuite pour les abonnés d'Anthropic…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_b33780f0": {
+      "fr": "Ajout de la segmentation et du pointage sans texte à vLLM pour Molmo 3",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_cbadff13": {
+      "fr": "Show HN: Harness pour jeux en pixel art open source",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_eeb5878b": {
+      "fr": "103 points · 61 commentaires — recettes visuelles, moteur de jeu Fast Rust, logique en Lua, publication en un clic, boutique de plugins, gratuit, modèle sans licence. L'IA est chargée d'attribuer une étiquette au jeu, de vérifier s'il s'agit d'un clone et de le signaler. Les clones sont…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_9c60526f": {
+      "fr": "OpenCode - natif 0.1.0-preview.10",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_0c405847": {
+      "fr": "opencode-native est un nouveau client de terminal pour OpenCode, écrit en Rust. Il ressemble et fonctionne comme l’interface en mode texte d’OpenCode et utilise le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté la suite de tests complète sur Linux et Windows dans le cadre de l’intégration continue. Les versions macOS, Windows et Linux arm64/musl…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_a04f47ad": {
+      "fr": "Harnais DeepSeek v0.4.0-alpha.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_a1a421dd": {
+      "fr": "Chinois | Anglais Nouvelles fonctionnalités Nouvelle recherche dans l’intégralité des conversations: la barre latérale permet de rechercher les titres des conversations, le corps du texte, les réflexions et le contenu des appels d’outils, et d’accéder à l’outil de recherche de modèles. @Magolor 体验优化 改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu 改善插件与连接器推荐卡布局、间距、图标和异常处理。 @Yifffan 聊天文本引用优化引用检测机制，保留正文的 Markdown 格式。 @yudshj 新会话沿用智能体团队协作开关状态。 @Dudu-0223 问题修复 修复 Fork 子代理未包含当次轮次上下文的问题。 @Dudu-0223 修复 DeepSeek 模型低像素预算下图片缩小造成不必要的画质损失的问题。 @Kingwl 修复 Windows CUA…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_99a20a6a": {
+      "fr": "Pi v1.12.0",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_7cce02ee": {
+      "fr": "Modifié Modification de la description de l'installation de Radius MCP Modification des messages d'erreur de connexion et de connexion expirée du forfait Google AI Ultra pour indiquer « Veuillez vous reconnecter » au lieu de « Exécutez /login pour vous reconnecter » Corrigé Correction d'un ReDoS modéré dans l'analyse des plages de versions en mettant à jour semver vers la version 7.8.6 (GHSA-rfgr-cjwv-66j6) Correction de l'outil bash…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_913b2137": {
+      "fr": "OpenHands v1.60.0",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_19e02b2f": {
+      "fr": "1.60.0 (24/12/2026) Qu'est-ce qui a changé? Fonctionnalités feat(factories): lire une carte de métrique de ratio installée par @jpshackelford dans #21008 feat(factories): enregistrer des cartes d'exemple et regrouper le sélecteur de cartes par @jpshackelford dans #21041 feat(factories): cartes de barre de partage d'exemple (1/3 de la pile de cartes d'exemple) par @jpshackelford dans #21035…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_8ef32bd2": {
+      "fr": "Kilo Code JetBrains 7.2.1-rc.27",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_c94715b6": {
+      "fr": "Ajout Les environnements d'espace de travail enregistrés sont désormais exposés aux sessions hébergées, de sorte qu'une demande de création peut sélectionner un environnement enregistré au lieu de toujours partir de zéro. La transcription audio gérée fonctionne à nouveau pour les utilisateurs connectés sur les clients pris en charge par l'interface de ligne de commande (CLI). Les approbations des politiques de l'organisation distinguent désormais les politiques imposées par l'organisation…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_14c208fc": {
+      "fr": "Kilo Code jetbrains/v7.2.1-rc.26: version(jetbrains): v7.2.1-rc.25 (#17583)",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_1f646698": {
+      "fr": "release(jetbrains): v7.2.1-rc.25 docs(jetbrains): modification du changelog pour v7.2.1-rc.25 Co-authored-by: kilo-maintainer[bot] Co-authored-by: Kirill Kalishev kkalishev@anaconda.com",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_bcd90e4d": {
+      "fr": "Zoo Code v3.104.1",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_2061907d": {
+      "fr": "[3.104.1] Les notes de version v3.104.0 annonçaient Zoo Pass, mais la version v3.104.0 a été publiée sans son code. Cette version corrective inclut le fournisseur Zoo Pass ainsi que le correctif associé concernant l'ordre des fournisseurs et les pastilles. Aucun autre code n'a été modifié dans ce correctif. Fournisseur Zoo Pass Ajoute Zoo Pass en tant que fournisseur distinct. Zoo Pass réutilise le Zoo…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_7678f2fb": {
+      "fr": "Zoo Code v3.102.0",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_2d5359d3": {
+      "fr": "[3.102.0] Prise en charge de nouveaux modèles: utilisation de GPT-6.3 Astra sur les fournisseurs OpenAI et OpenAI - ChatGPT Plus/Pro (Codex). Ajout de MiniMax M4 avec une fenêtre de contexte de 1 000 000 tokens. Ajout de Claude Fable 5.2 sur le fournisseur Anthropic. Paramètre du shell du terminal intégré: choisissez le shell utilisé par le terminal intégré dans Paramètres → Fonctionnalités →…",
+      "provider": "mymemory",
+      "at": "2026-12-30T23:43:52.320Z"
     }
   }
 }
