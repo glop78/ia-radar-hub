@@ -1,0 +1,53 @@
+{
+  "name": "ai-radar-hub",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Tableau de bord dynamique des gratuites, quotas, promos et actualites IA — 0 EUR",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:static": "VITE_STATIC_MODE=true vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pipeline": "tsx scripts/pipeline/index.ts",
+    "typecheck:worker": "tsc -p cloudflare/tsconfig.json --noEmit",
+    "worker:bundle": "esbuild cloudflare/src/worker.ts --bundle --format=esm --target=es2022 --outfile=.worker-build/worker.js --log-level=warning",
+    "preview:api": "tsx server/preview-proxy.ts",
+    "check:config": "python3 scripts/checks/check-config.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "@phosphor-icons/react": "^2.1.10",
+    "@tanstack/react-table": "^9.3.8",
+    "cmdk": "^1.1.1",
+    "fast-xml-parser": "^5.12.2",
+    "hono": "^5.0.6",
+    "minisearch": "^7.3.0",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.17",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

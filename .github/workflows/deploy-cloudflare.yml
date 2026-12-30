@@ -1,0 +1,79 @@
+name: deploy-cloudflare
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'cloudflare/**'
+      - 'src/**'
+      - 'packages/**'
+      - 'public/**'
+      - 'index.html'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'vite.config.ts'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: '24'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Guard (déploiement conditionné au secret CLOUDFLARE_API_TOKEN)
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN absent — déploiement Cloudflare ignoré."
+          fi
+
+      - name: Checkout
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Setup pnpm
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+
+      - name: Setup Node
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+
+      - name: Install dependencies (no lifecycle scripts)
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Typecheck worker
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        run: pnpm run typecheck:worker
+
+      - name: Build static assets
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        run: pnpm run build
+
+      - name: Apply D1 migrations
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        run: pnpm exec wrangler d1 migrations apply ai-radar-hub-db --remote --config cloudflare/wrangler.jsonc
+
+      - name: Deploy Worker + Static Assets
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        run: pnpm exec wrangler deploy --config cloudflare/wrangler.jsonc

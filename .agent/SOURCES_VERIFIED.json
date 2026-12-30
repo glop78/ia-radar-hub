@@ -1,0 +1,27 @@
+{
+  "probed_at": "2026-12-30T21:10:00Z",
+  "probe_tool": "curl -sL --max-time 12 + python3 urllib (sandbox Ubuntu 22.04, réseau sortant ouvert)",
+  "sources": [
+    {"id": "openrouter_models", "tier": 1, "url": "https://openrouter.ai/api/v1/models", "http": 200, "bytes": 998494, "status": "ok", "note": "491 modèles, 14 :free. Champs: id, pricing{prompt,completion}, context_length, architecture.input_modalities, supported_parameters, reasoning."},
+    {"id": "openrouter_endpoints", "tier": 1, "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-chat/endpoints", "http": 200, "bytes": 3406, "status": "ok", "note": "santé endpoints (uptime_last_1d)."},
+    {"id": "free_llm_catalog", "tier": 1, "url": "https://free-llm.com/catalog.json", "http": 200, "bytes": 296201, "status": "ok", "note": "schema_version, provider_count=103, model_count=580. providers[].{slug,name,type,free_tier,category,signup_requirement,verified,rate_limit,daily_limit,credits,openai_compatible,needs,anonymous_key,models[]}."},
+    {"id": "free_llm_cdn", "tier": 1, "url": "https://cdn.jsdelivr.net/gh/nejib1/Free-LLM@main/data/providers.json", "http": 200, "bytes": 293552, "status": "ok", "note": "miroir CDN."},
+    {"id": "clawlab_free_models", "tier": 1, "url": "https://raw.githubusercontent.com/ClawLabsAI/free-ai-models/main/data/models.json", "http": 200, "bytes": 20971, "status": "ok", "note": "updated_at 2026-12-30T11:37:52Z, total_free_models=18. models[].{id,provider,context_window,max_output,modalities,supports_tools,rate_limit,score,quality}."},
+    {"id": "models_dev", "tier": 1, "url": "https://models.dev/api.json", "http": 200, "bytes": 7532571, "status": "ok", "note": "330 providers. {provider:{id,env,npm,api,name,doc,models:{id:{name,family,attachment,reasoning,tool_call,cost,limit}}}}."},
+    {"id": "litellm_prices", "tier": 1, "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json", "http": 200, "bytes": 6815504, "status": "ok", "note": "prix + context window."},
+    {"id": "hf_models_api", "tier": 1, "url": "https://huggingface.co/api/models?limit=5", "http": 200, "bytes": 2809, "status": "ok", "note": "API publique sans clé."},
+    {"id": "hn_algolia", "tier": 1, "url": "https://hn.algolia.com/api/v1/search_by_date?query=llm&tags=story&hitsPerPage=5", "http": 200, "bytes": 5963, "status": "ok", "note": "JSON sans clé."},
+    {"id": "hnrss", "tier": 1, "url": "https://hnrss.org/newest?q=LLM+OR+API", "http": 502, "bytes": 150, "status": "failed", "note": "HTTP 502 -> non utilisé, repli HN Algolia."},
+    {"id": "epoch_ai_csv", "tier": 1, "url": "https://epoch.ai/data/all_ai_models.csv", "http": 200, "bytes": 6979917, "status": "ok", "note": "CC-BY 4.0. Échantillonné (cap 8 Mo) dans le pipeline."},
+    {"id": "openai_news_rss", "tier": 2, "url": "https://openai.com/news/rss.xml", "http": 200, "bytes": 918604, "status": "ok"},
+    {"id": "deepmind_blog_rss", "tier": 2, "url": "https://deepmind.google/blog/rss.xml", "http": 200, "bytes": 62006, "status": "ok"},
+    {"id": "google_ai_rss", "tier": 2, "url": "https://blog.google/technology/ai/rss/", "http": 200, "bytes": 31822, "status": "ok"},
+    {"id": "hf_blog_rss", "tier": 2, "url": "https://huggingface.co/blog/feed.xml", "http": 200, "bytes": 31414, "status": "ok"},
+    {"id": "nvidia_rss", "tier": 2, "url": "https://blogs.nvidia.com/feed/", "http": 200, "bytes": 279251, "status": "ok"},
+    {"id": "aws_ml_rss", "tier": 2, "url": "https://aws.amazon.com/blogs/machine-learning/feed/", "http": 200, "bytes": 607508, "status": "ok"},
+    {"id": "arxiv_cs_ai", "tier": 2, "url": "https://rss.arxiv.org/rss/cs.AI", "http": 200, "bytes": 770113, "status": "ok"},
+    {"id": "youtube_rss", "tier": 2, "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A", "http": 200, "bytes": 21854, "status": "ok", "note": "titre + description, sans transcription."},
+    {"id": "github_releases_api", "tier": 1, "url": "https://api.github.com/repos/anomalyco/opencode/releases", "http": 200, "bytes": 1616804, "status": "ok", "note": "non authentifié (rate limit 60/h) -> préférer .atom."},
+    {"id": "github_releases_atom", "tier": 1, "url": "https://github.com/anomalyco/opencode/releases.atom", "http": 200, "bytes": 375824, "status": "ok", "note": "pas de rate limit API."}
+  ]
+}

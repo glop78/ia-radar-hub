@@ -1,0 +1,21 @@
+# dépendances
+node_modules/
+.pnpm-store/
+
+# build
+dist/
+.worker-build/
+.wrangler/
+cloudflare/.wrangler/
+cloudflare/.worker-build/
+
+# secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# divers
+.DS_Store
+*.log
+coverage/

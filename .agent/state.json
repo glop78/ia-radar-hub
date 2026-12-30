@@ -1,0 +1,65 @@
+{
+  "project": "AI Radar Hub",
+  "reference_date": "2026-12-30",
+  "current_phase": "P5_QA_SECURITY_DOCS_FINAL",
+  "current_state": "S11_DONE",
+  "turn_number": 5,
+  "completed_states": [
+    "S0_INIT",
+    "S1_RESEARCH",
+    "S2_ARCH_DESIGN",
+    "S3_SCAFFOLD",
+    "S4_DATA_PIPELINE",
+    "S5_CLOUDFLARE_EDGE",
+    "S8_WORKFLOWS_LOCAL",
+    "S6A_DESIGN_SYSTEM_AND_M1_M3",
+    "S6B_M4_M7_AND_PWA",
+    "S9_SECURITY_QA",
+    "S10_DOCS",
+    "S11_DONE"
+  ],
+  "pending_tasks": [],
+  "verified_sources_count": 37,
+  "sources_probed_ok": 35,
+  "sources_probed_failed": 2,
+  "build_ok": true,
+  "test_ok": true,
+  "tests_passed": 80,
+  "workspace_size_mb": 7.7,
+  "loop_retry_counts": {},
+  "blockers": [
+    "MIT News CSAIL -> desactive (challenge anti-bot HTML en HTTP 200)",
+    "Siecle Digital -> desactive (HTTP 403 anti-bot)",
+    "hnrss.org -> HTTP 502 (repli HN Algolia)",
+    "MyMemory -> quota journalier partage epuise (HTTP 429) -> fallback untranslated",
+    "R2 non configure (carte bancaire requise) -> /img/* renvoie 503 r2_not_configured",
+    "EEE annote uniquement sur statuts documentes : 32 ok (29 OVHcloud UE + 3 Cloudflare ZDR), 9 Google AI Studio personal_only_no_end_users, 747 unknown",
+    "Pas de cle LLM cote serveur en preview -> /api/ai/summarize renvoie 503 (comportement voulu)",
+    "GitHub Pages ignore public/_headers (CSP appliquee via Worker/Cloudflare Pages)"
+  ],
+  "next_action": "Termine — S11_DONE. Livraison : archive ai-radar-hub-workbuddy.zip + MANIFEST.json.",
+  "tests_total": 80,
+  "gates": {
+    "typecheck": "pass",
+    "typecheck_worker": "pass",
+    "tests": "80/80",
+    "check_config": "14/14",
+    "build": "pass",
+    "build_static": "pass",
+    "wrangler_dry_run": "pass (874.21 KiB, 64 assets, bindings DB + ASSETS)",
+    "secrets_scan": "0 hit",
+    "xss_sinks": "0 innerHTML/dangerouslySetInnerHTML/eval sur donnees externes",
+    "headless_smoke": "16/16 routes x 2 themes, 0 erreur console, 0 overflow, EEE=32/788"
+  },
+  "deliverable": {
+    "archive": "ai-radar-hub-workbuddy.zip",
+    "manifest": "MANIFEST.json",
+    "docs": [
+      "README.md",
+      "docs/ARCHITECTURE.md",
+      "docs/SOURCES_AND_LIMITS.md",
+      "docs/CUSTOMIZATION.md",
+      "LICENSE"
+    ]
+  }
+}

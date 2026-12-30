@@ -1,0 +1,14 @@
+{
+  "name": "AI Radar Hub",
+  "short_name": "AI Radar",
+  "description": "Gratuités, quotas, promos et actualités IA — données vérifiées, 0 €.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e0f14",
+  "theme_color": "#0e0f14",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

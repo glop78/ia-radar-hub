@@ -1,0 +1,53 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-radar-hub",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+
+  // --- Mode 2 par défaut : 0 € SANS carte bancaire ---------------------
+  // Workers Static Assets (gratuit) + D1 (gratuit) + Workers AI (optionnel, 10K Neurons/j).
+  // R2 est STRICTEMENT OPTIONNEL : il exige une carte bancaire même pour les 10 Go gratuits.
+  // Le worker fonctionne sans R2 (voir la garde `env.SNAPSHOTS` dans src/worker.ts).
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ai-radar-hub-db",
+      "database_id": "8139b046-3121-49e0-bce9-b8179920057b",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // --- Optionnel : décommenter APRÈS `wrangler r2 bucket create ai-radar-snapshots` (CB requise)
+  // "r2_buckets": [
+  //   { "binding": "SNAPSHOTS", "bucket_name": "ai-radar-snapshots" }
+  // ],
+
+  // --- Optionnel : Workers AI (activation gratuite, 10K Neurons/jour) ---
+  // "ai": { "binding": "AI" },
+
+  "triggers": {
+    "crons": ["17 */6 * * *"]
+  },
+
+  "vars": {
+    "ALLOWED_ORIGINS": "https://actu-ai.duckdns.org",
+    "RADAR_VERSION": "0.3.0",
+    "IMG_ALLOWED_HOSTS": "images.openai.com,cdn-uploads.huggingface.co,github.com,raw.githubusercontent.com,miro.medium.com,pbs.twimg.com",
+    "ACCESS_TEAM_DOMAIN": "",
+    "ADMIN_AUD": "",
+    "GITHUB_REPO": "glop78/ia-radar-hub"
+  }
+
+  // Secrets à définir avec `wrangler secret put` (jamais dans ce fichier) :
+  //   RADAR_INGEST_TOKEN  -> Bearer attendu sur POST /api/ingest
+  //   GITHUB_DISPATCH_TOKEN -> PAT fine-grained (actions:write) pour le cron -> workflow_dispatch
+  //   CF_ACCOUNT_ID / CF_API_TOKEN -> uniquement si la synthèse Workers AI est activée
+}

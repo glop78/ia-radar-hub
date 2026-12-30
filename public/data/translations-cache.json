@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-30T13:51:26.278Z",
+  "entries": {
+    "t_c36d99fe": {
+      "fr": "Agent Hermes canary canary.20261230T064714Z-v1.1.2",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_9bd6e7a2": {
+      "fr": "Agent Hermes v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2) Date de sortie : 30 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_d8b61635": {
+      "fr": "SDK Qwen Code TypeScript Version 0.1.65",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_1c7caa45": {
+      "fr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.35.0 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.34.0 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.33.1 de l'interface CLI Source : interface CLI…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_ac0c61bb": {
+      "fr": "Version 0.35.0 de Qwen Code",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_e7c23e93": {
+      "fr": "Points forts Ajoute les ressources d'exécution à l'état du service local, ce qui permet aux utilisateurs de rechercher, de trier et de libérer les exécutions inactives individuellement, par espace de travail ou sur l'ensemble des pages correspondantes. ( #22923 ) Les sessions d'agent géré proposent désormais les options Envoyer maintenant et Envoyer tout maintenant pour les messages en file d'attente, interrompant le flux de modèles en cours pour les transmettre…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_598b108b": {
+      "fr": "Exportation du catalogue OmniRoute Radar (glissant)",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_e0c45283": {
+      "fr": "Exportation stable du catalogue OmniRoute vers Radar. Mise à jour automatique ; il ne s'agit PAS d'une version du produit.",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_2c1ad0a3": {
+      "fr": "Version de Qwen Code v0.34.0-nightly.20261230.e1193db4",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_3abde5fb": {
+      "fr": "Test des modifications (serve) : supprimer les problèmes de diagnostic en lecture seule, d'outil interdit et de délai d'expiration des processus par @qwen-code-dev-bot dans #22981 Fonctionnalité (agent géré) : intégrer la détection Git des espaces de travail et des sessions autorisés dans la branche principale par @wenshao dans #22910 Fonctionnalité (géré) : inspecter les ressources d'exécution locales et libérer les travailleurs inactifs par @wenshao dans #22923…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_b6bfdad4": {
+      "fr": "ORPilot 0.2 : Amélioration de la fiabilité de la modélisation grâce à la validation des solutions et à la génération augmentée par récupération pour la représentation intermédiaire",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_a01025f0": {
+      "fr": "arXiv :2612.45556v1 Type d’annonce : nouveau Résumé : Cet article présente ORPilot 0.2, qui étend ORPilot (un système d’IA agentique open source pour la modélisation de la recherche opérationnelle) avec la validation de solutions exécutables et la génération augmentée par la récupération (RAG) pour les composants de représentation intermédiaire (IR), afin d’améliorer…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_00291af1": {
+      "fr": "Show HN : Kanti TTS – Modèle de synthèse vocale neuronale open source de 254 Ko fonctionnant uniquement sur processeur",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_e3eefd91": {
+      "fr": "236 points · 80 commentaires — Kanti TTS est une série open source de modèles neuronaux de synthèse vocale extrêmement petits, optimisés pour une prononciation claire et de haute qualité des mots couramment utilisés. Nous sommes ravis de lancer un aperçu de deux de nos…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_f56b42c0": {
+      "fr": "L'étiquette n'est pas la vérité : repenser la façon dont nous évaluons les juges LLM pour les agents d'entreprise",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_2da8511c": {
+      "fr": "arXiv : 2612.45506v1 Type d’annonce : nouveau Résumé : Les évaluateurs LLM fiables sont des éléments constitutifs potentiels des couches d’audit et de mise à jour/publication des agents d’entreprise en évolution. Nous étudions si ces évaluateurs sont capables de distinguer les résultats concluants de la simple conformité aux procédures opérationnelles standard (POS). Un seul évaluateur peut servir à de nombreux…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_0e68a087": {
+      "fr": "Qwen Code Bun AOT Aperçu bun-aot-preview-v0.35.0",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_140f155f": {
+      "fr": "Activation des archives d’aperçu Bun AOT pour Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signées et notariées) compilées à partir de 40370ac804f404ee8e6bcc88ba2a418ba39ffc80 (version 0.35.0 de l’interface de ligne de commande). Cette version préliminaire utilise une balise bun-aot-preview-v* isolée et ne remplace ni n’affecte npm, les archives autonomes Node.js classiques,…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_e73542c5": {
+      "fr": "Qwen Code Desktop v0.35.0",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_48174db5": {
+      "fr": "Ce qui a changé test(managed-agent) : gate FG8c held-Runtime backfill across Broker restart par @yiliang114 dans #22801 feat(serve) : let create_sub_session specify reasoning effort par @callmeYe dans #22558 feat(managed) : Cache verified workspace pull request lists and revalidate stale results par @wenshao dans #22717…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_2378d95d": {
+      "fr": "CodeWhale v0.10.6",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_4757c2ad": {
+      "fr": "Nouveautés de la v0.10.6 Notes de mise à jour Utilisation de l’ordinateur et ChatGPT. Sur macOS et Windows x64, ouvrez /plugin et choisissez Utilisation de l’ordinateur. Cela commence pour les nouveaux utilisateurs. L'activer propose d'installer le plugin vérifié et vous permet de vérifier l'accès. Exécutez /computer status pour vérifier l’accès. Les modèles compatibles peuvent désormais voir des captures d'écran de…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_b5e67211": {
+      "fr": "Harnais DeepSeek v0.4.1-alpha.1",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_686cb9b1": {
+      "fr": "Chinois | Anglais 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui Optimisation de l’expérience La mise en page Markdown des conversations améliore la lisibilité des réponses courtes, réduit l’espacement entre les titres, les liens et les paragraphes et améliore l’indentation des listes imbriquées. @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_c2640433": {
+      "fr": "Citation d’Helen Toner",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_26d884ab": {
+      "fr": "Si les poids du modèle de Google n'ont pas été volés, ils devraient le dire très clairement et immédiatement. L'annonce actuelle donne l'impression que les poids ont peut-être effectivement été dérobés, ce qui constituerait le premier cas connu d'une telle situation pour une entreprise leader dans le domaine de l'IA. — Helen Toner, en réponse à la déclaration frustrante et particulièrement vague de Google…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_9164557a": {
+      "fr": "Élicitation des préférences sans méthode fixe : inférence d'une méthode multicritères et de ses paramètres à l'aide d'un réseau ajusté aux données préalables",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_c7e29f1e": {
+      "fr": "arXiv :2612.45468v1 Type d’annonce : nouveau Résumé : Les procédures d’élicitation dans l’aide à la décision multicritère permettent de déduire les paramètres d’une méthode à partir des réponses d’un décideur à quelques questions. La méthode est généralement définie avant le début de l’élicitation, et les réponses servent uniquement à fixer ses paramètres. Nous proposons de…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_8c0889c9": {
+      "fr": "Combien d’agents un LLM peut-il acheminer ? Précision, latence et coût dans un système de routage multi-agents en production",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_25103349": {
+      "fr": "arXiv : 2612.45484v1 Type d’annonce : nouveau Résumé : Avec l’augmentation rapide du nombre de sous-agents (outils ou compétences), le routage à grande échelle devient un goulot d’étranglement critique dans la construction de systèmes multi-agents efficaces. L’énumération de tous les sous-agents dans l’interface d’appel de fonctions native ou dans les requêtes échoue à grande échelle en raison de la longueur limitée du contexte…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_c1d75201": {
+      "fr": "ScattSBDD : Diffusion améliorée par diffusion graphique multi-échelles pour la conception de médicaments basée sur la structure",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_766732c1": {
+      "fr": "arXiv : 2612.45519v1 Type d’annonce : nouveau Résumé : Les modèles de diffusion conditionnés par les poches, tels que DiffSBDD, génèrent des coordonnées atomiques et des types d’atomes avant l’attribution des liaisons covalentes. Nous présentons ScattSBDD, qui utilise la diffusion géométrique pour superviser la géométrie des ligands pendant le débruitage. La perte de diffusion compare…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_93d190b2": {
+      "fr": "Une approche holistique renforcée par l’IA pour l’entretien des bâtiments",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_0de24896": {
+      "fr": "arXiv :2612.45553v1 Type d’annonce : nouveau Résumé : Dans les bâtiments commerciaux, le plan de maintenance préventive est l’artefact qui transforme la connaissance du parc d’actifs techniques en interventions programmées. Sa qualité dépend de liens qui sont rarement vérifiés ensemble : équipements, exigences, procédures de maintenance…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_3f6f8236": {
+      "fr": "De l’invite à l’impact : un système multi-agents pour l’analyse causale avec estimation conditionnée par la crédibilité",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_0107d9da": {
+      "fr": "arXiv : 2612.45560v1 Type d’annonce : nouveau Résumé : Les grands modèles de langage (LLM) ont fait leurs preuves dans le domaine de l’analyse des données, mais l’inférence causale reste difficile à automatiser, car une estimation correcte dépend de l’identification d’hypothèses que les données peuvent ne pas étayer. Les agents causaux existants se concentrent sur des étapes individuelles, et ils…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_3670805d": {
+      "fr": "Cetus : caractérisation des décisions de déploiement de MoE multi-locataires économes en énergie sur des ressources hétérogènes limitées",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_e73d49ad": {
+      "fr": "arXiv :2612.45601v1 Type d’annonce : nouveau Résumé : La mise à disposition multi-locataires de grands modèles de langage (LLM) sur des postes de travail hétérogènes aux ressources limitées peut améliorer l’utilisation des ressources et le débit global, mais l’allocation de ressources économe en énergie dans le cadre d’exigences de latence diverses des locataires reste un défi…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_3f2e1cbb": {
+      "fr": "Aevum : vérification précise et évolutive de l’inférence des LLM par relecture déterministe",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:32:20.012Z"
+    },
+    "t_3e805993": {
+      "fr": "arXiv: 2612.45611v1 Type d’annonce: nouveau Résumé: Les plateformes cloud sont devenues l’infrastructure principale pour le déploiement et l’exploitation des grands modèles de langage. Cependant, les fournisseurs de services peuvent s’écarter des paramètres spécifiés par le client lors de l’inférence, tout en générant des résultats qui semblent corrects. Bien que fondées sur des preuves et…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_dc22a190": {
+      "fr": "arXiv: 2612.45685v1 Type d’annonce: nouveau Résumé: Une règle de filtrage aléatoire détermine si une étiquette d’apprentissage est vérifiée. Une fois la vérification terminée, les évaluations supplémentaires des règles ne peuvent qu’expliquer pourquoi un élément a été sélectionné. Dans quelle mesure de telles évaluations peuvent-elles améliorer l’apprentissage? Nous donnons des bornes minimax correspondantes pour la classification agnostique…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_4fba26a9": {
+      "fr": "arXiv: 2612.45692v1 Type d’annonce: nouveau Résumé: Les agents linguistiques utilisant des outils peuvent automatiser les processus métier sans coder en dur un flux de contrôle distinct pour chaque demande d’utilisateur, mais ils doivent néanmoins satisfaire aux exigences permanentes concernant les données qu’ils modifient. Les garde-fous existants appliquent généralement des spécifications de sécurité sur…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_ee41eb3e": {
+      "fr": "arXiv: 2612.45710v1 Type d’annonce: nouveau Résumé: Les progrès rapides de l’intelligence artificielle (IA) ont amélioré la productivité, les découvertes scientifiques et les opportunités économiques. Cependant, les demandes croissantes de ressources financières, humaines, informatiques et environnementales, ainsi que les suppressions d’emplois, les inégalités…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_d27cb733": {
+      "fr": "Utiliser Skydive d’OpenAI pour contrôler vocalement Bambu Studio sur mon Mac, décrire à voix haute un objet 3D simple qu’il modélise ensuite et envoie à l’imprimante, c’est l’expérience la plus proche de Jarvis de Tony Stark que j’aie jamais vécue. Tags: IA générative, OpenAI, impression 3D, IA, LLM",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_9ef026f7": {
+      "fr": "Lorsque les ingénieurs en IA déployés en première ligne partent, les prompts, les pipelines et les évaluations qu'ils ont affinés partent avec eux. Cet article présente l’architecture d’une couche de réutilisation, un catalogue régi qui intègre, enrichit et met en évidence des éléments constitutifs validés en fonction de leur finalité, afin que les ingénieurs et les agents d’IA puissent les trouver, leur faire confiance et les réutiliser…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_e21072e6": {
+      "fr": "Les agents de codage fonctionnent de plus en plus sans surveillance, sans qu'aucun humain ne soit présent pour effectuer la connexion dans le navigateur. Cet article explique comment attribuer à chaque agent sa propre identité machine, de courte durée et révocable, ainsi qu'un accès régi aux modèles par le biais des cibles d'inférence de la passerelle Amazon Bedrock AgentCore, en utilisant l'octroi d'autorisations par identifiants client OAuth 2.0.",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_a4be974b": {
+      "fr": "Un calendrier mois par mois de 60 de nos principaux lancements Google AI en 2026, notamment Gemini 4, Gemini Omni, Pixel 11 et plus encore.",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_944f7cc3": {
+      "fr": "Voici les dernières mises à jour de Google en matière d’IA, datant de décembre 2026",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_7f620e56": {
+      "fr": "Agent Hermes v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Date de sortie: 29 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_4d64042a": {
+      "fr": "Version 0.181.0-alpha.34",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_9d26bce2": {
+      "fr": "Agent Hermes v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Date de sortie: 28 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_fc4fbd92": {
+      "fr": "Agent Hermes v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Date de sortie: 28 décembre 2026 Téléchargements Hermes Bureau Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation et mises à jour manuelles) Windows ARM (arm64/aarch64) MSIXBUNDLE (installation et…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_445b139e": {
+      "fr": "Hermes Agent v1.1.2 Date de sortie: 27 décembre 2026 Version corrective. Ce tag regroupe les 343 PR fusionnées depuis la v1.1.1 dans une version stable pour chaque canal: les applications de bureau (macOS.dmg/.zip, installateurs Windows, AppImages Linux), l'application Microsoft Store, l'interface de ligne de commande (CLI), Docker et Hermes Cloud. Notes complètes et sélectionnées pour cette…",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_edf48aa8": {
+      "fr": "OpenCode v2.7.0",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_89e2b528": {
+      "fr": "Kilo Code JetBrains 7.2.1",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_7237cc02": {
+      "fr": "Apprendre aux agents d’IA à dire « Je ne sais pas »: abstention et remontée en Python",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_82fd9b23": {
+      "fr": "Show HN: Trapman – Un labyrinthe de pièges à l'infini pour les agents d'attaque de l'IA comme ARTEX",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    },
+    "t_aab408b3": {
+      "fr": "Show HN: Stem Fission, un nouveau modèle de séparation des sources musicales",
+      "provider": "mymemory",
+      "at": "2026-12-30T13:34:34.087Z"
+    }
+  }
+}

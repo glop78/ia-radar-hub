@@ -1,0 +1,335 @@
+{
+  "generated_at": "2026-12-30T13:51:26.278Z",
+  "alerts": [
+    {
+      "id": "a_trial_amd-token-lab",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : AMD Token Lab",
+      "detail": "crédits : 5 points at sign-up · durée : 30 days · sans carte",
+      "entity_ref": "amd-token-lab",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_ant-digital-dtmaas",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Ant Digital DTMaaS",
+      "detail": "crédits : 1,000 credits, once · sans carte",
+      "entity_ref": "ant-digital-dtmaas",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_anti-refusal",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Anti-Refusal",
+      "detail": "sans carte",
+      "entity_ref": "anti-refusal",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_architect-inference",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Architect Inference",
+      "detail": "crédits : Starting credit, amount not published · sans carte",
+      "entity_ref": "architect-inference",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_arka-builditomi",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Arka (BuildItOmi)",
+      "detail": "crédits : 1M tokens per account, once · sans carte",
+      "entity_ref": "arka-builditomi",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_baichuan",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Baichuan AI",
+      "detail": "crédits : 80 CNY at sign-up · durée : 3 months · sans carte",
+      "entity_ref": "baichuan",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_baseten",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Baseten",
+      "detail": "crédits : Trial credit at sign-up ($30 mentioned by Baseten in November 2026) · sans carte",
+      "entity_ref": "baseten",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_bentoml",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : BentoML",
+      "detail": "sans carte",
+      "entity_ref": "bentoml",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_bf16",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : BF16",
+      "detail": "crédits : $0.20 at sign-up · durée : 30 days · sans carte",
+      "entity_ref": "bf16",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_cerebras",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Cerebras",
+      "detail": "crédits : $5 after adding a verified payment method (expires after 30 days) · durée : 30 days · carte bancaire requise",
+      "entity_ref": "cerebras",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_coze",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Coze",
+      "detail": "crédits : 30 free API calls, once per account · sans carte",
+      "entity_ref": "coze",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_dahl-inference",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Dahl Inference",
+      "detail": "crédits : 100M tokens, once per account · sans carte",
+      "entity_ref": "dahl-inference",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_droprouter",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : DropRouter",
+      "detail": "crédits : $1 at sign-up · sans carte",
+      "entity_ref": "droprouter",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_fireworks-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Fireworks AI",
+      "detail": "crédits : $1 starter credit for new accounts · durée : One-time · sans carte",
+      "entity_ref": "fireworks-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_vertex-ai-express",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Google Vertex AI express mode (Gemini Enterprise Agent Platform)",
+      "detail": "crédits : Free-tier quota access, no billing account · durée : Up to 90 days for new Google Cloud users · sans carte",
+      "entity_ref": "vertex-ai-express",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_hackrouter",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Hackrouter",
+      "detail": "crédits : $1 at sign-up · sans carte",
+      "entity_ref": "hackrouter",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_hpc-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : HPC-AI Model APIs",
+      "detail": "crédits : $2 free voucher on signup · durée : One-time · sans carte",
+      "entity_ref": "hpc-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_inferbase",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Inferbase",
+      "detail": "crédits : 50 requests and $0.50 of usage a day · durée : 10 days · sans carte",
+      "entity_ref": "inferbase",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_infercom",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Infercom",
+      "detail": "crédits : 5 euros at sign-up · durée : 90 days · sans carte",
+      "entity_ref": "infercom",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_jina-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Jina AI (Embeddings / Reader API)",
+      "detail": "crédits : 10M free tokens per new API key, non-commercial use · durée : One-time, per key · sans carte",
+      "entity_ref": "jina-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_liquid-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Liquid AI",
+      "detail": "crédits : $2 at sign-up · durée : 364 days · sans carte",
+      "entity_ref": "liquid-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_public-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Public AI",
+      "detail": "crédits : $2 at sign-up · durée : Not published · sans carte",
+      "entity_ref": "public-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_qwen-alibaba",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Qwen (Alibaba)",
+      "detail": "crédits : ~1M tokens per model, 90 days (Singapore region; selected models, list last reduced Dec 23, 2026) · durée : One-time per model · sans carte",
+      "entity_ref": "qwen-alibaba",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_regolo-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Regolo.ai",
+      "detail": "crédits : 30-day trial, 1M tokens/day, no card · durée : 30 days · sans carte",
+      "entity_ref": "regolo-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_replicate",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Replicate",
+      "detail": "crédits : Limited free runs on select models · durée : One-time · sans carte",
+      "entity_ref": "replicate",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_sail-research",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Sail Research",
+      "detail": "crédits : $5 free credits every month (payment method attached) · durée : Monthly, renewing · carte bancaire requise",
+      "entity_ref": "sail-research",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_sarvam-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Sarvam AI",
+      "detail": "crédits : INR 100 free credits on signup · durée : One-time; credits never expire · sans carte",
+      "entity_ref": "sarvam-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_scaleway",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Scaleway Generative APIs",
+      "detail": "crédits : 1M tokens (+60 min audio transcription), all serverless models · durée : One-time · carte bancaire requise",
+      "entity_ref": "scaleway",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_tencent-tokenhub",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Tencent Cloud TokenHub",
+      "detail": "crédits : 1M free tokens per language model, once per account per model · durée : 90 days after claim (promo page; the docs say 1 year); campaign announced until December 31, 2026 · carte bancaire requise",
+      "entity_ref": "tencent-tokenhub",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_trueopen",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : TrueOpen",
+      "detail": "sans carte",
+      "entity_ref": "trueopen",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_vlm-run",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : VLM Run Gateway",
+      "detail": "crédits : 100 free credits on sign-up (~$1, at $0.01/credit) · durée : One-time, then pay-as-you-go · sans carte",
+      "entity_ref": "vlm-run",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_volcengine-ark",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Volcengine Ark (ByteDance Doubao)",
+      "detail": "crédits : 500K tokens per model, once · sans carte",
+      "entity_ref": "volcengine-ark",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    },
+    {
+      "id": "a_trial_voyage-ai",
+      "kind": "promo",
+      "severity": "info",
+      "title": "Crédits d’essai : Voyage AI (embeddings & rerankers)",
+      "detail": "crédits : 200M free tokens per current model (voyage-4, code-4, rerank-3); 50M on finance and law · durée : One-time per account per model · sans carte",
+      "entity_ref": "voyage-ai",
+      "created_at": "2026-12-30T13:51:26.278Z",
+      "expires_at": null
+    }
+  ]
+}

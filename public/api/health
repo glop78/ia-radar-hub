@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "mode": "static",
+  "message": "Aucune API détectée sur cet hébergement — repli sur ./data/*.json."
+}

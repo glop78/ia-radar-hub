@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-30T13:51:26.278Z",
+  "reference_date": "2026-12-30",
+  "source_count": 37,
+  "ok_count": 35,
+  "fail_count": 2,
+  "counts": {
+    "models": 788,
+    "free_models": 788,
+    "providers": 127,
+    "news": 219,
+    "alerts": 33,
+    "changelog": 0,
+    "tips": 14
+  },
+  "degraded": false,
+  "translations": {
+    "translated": 25,
+    "untranslated": 159,
+    "cache_size": 58
+  }
+}

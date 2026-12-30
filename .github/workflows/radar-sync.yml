@@ -1,0 +1,114 @@
+name: radar-sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 23 */6 * * * (UTC) — décalé de 6 min par rapport au cron du Worker (minute 17)
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radar-sync
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: '24'
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RADAR_INGEST_URL: ${{ secrets.RADAR_INGEST_URL }}
+      RADAR_INGEST_TOKEN: ${{ secrets.RADAR_INGEST_TOKEN }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+
+      - name: Install dependencies (no lifecycle scripts)
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Run collection pipeline
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_TRANSLATE_MODEL: ${{ vars.OPENROUTER_TRANSLATE_MODEL }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+        run: pnpm run pipeline
+
+      - name: Typecheck + tests
+        run: |
+          pnpm run typecheck
+          pnpm run test
+
+      - name: Push datasets to Worker (/api/ingest)
+        if: ${{ env.RADAR_INGEST_URL != '' && env.RADAR_INGEST_TOKEN != '' }}
+        run: node scripts/ci/push-ingest.mjs
+
+      - name: Notify alerts (ntfy / Telegram / Discord)
+        if: ${{ always() && (env.NTFY_TOPIC != '' || env.TELEGRAM_BOT_TOKEN != '' || env.DISCORD_WEBHOOK_URL != '') }}
+        env:
+          SYNC_STATUS: ${{ job.status }}
+        run: node scripts/ci/notify-alerts.mjs
+
+      - name: Upload snapshot artifact
+        if: ${{ vars.ENABLE_SNAPSHOT_AUTO_COMMIT == 'true' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: radar-data
+          path: public/data
+          retention-days: 7
+
+  commit-snapshot:
+    needs: collect
+    if: ${{ vars.ENABLE_SNAPSHOT_AUTO_COMMIT == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Download snapshot artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: radar-data
+          path: public/data
+
+      - name: Commit snapshot if changed
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "Aucun changement de snapshot."
+            exit 0
+          fi
+          git commit -m "chore(data): snapshot radar $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
