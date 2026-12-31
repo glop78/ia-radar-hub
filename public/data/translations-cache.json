@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:43:52.320Z",
+  "updated_at": "2026-12-31T06:43:59.612Z",
   "entries": {
     "t_c36d99fe": {
       "fr": "Agent Hermes canary canary.20261230T064714Z-v1.1.2",
@@ -681,6 +681,206 @@
       "fr": "[3.102.0] Prise en charge de nouveaux modèles: utilisation de GPT-6.3 Astra sur les fournisseurs OpenAI et OpenAI - ChatGPT Plus/Pro (Codex). Ajout de MiniMax M4 avec une fenêtre de contexte de 1 000 000 tokens. Ajout de Claude Fable 5.2 sur le fournisseur Anthropic. Paramètre du shell du terminal intégré: choisissez le shell utilisé par le terminal intégré dans Paramètres → Fonctionnalités →…",
       "provider": "mymemory",
       "at": "2026-12-30T23:43:52.320Z"
+    },
+    "t_1d64fdfc": {
+      "fr": "Unveil: détection de la suppression des refus déguisés dans les modèles de langage",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_8a50fb98": {
+      "fr": "arXiv: 2612.47488v1 Type d’annonce: nouveau Résumé: Les développeurs de modèles de langage à poids ouverts investissent massivement dans la formation à la sécurité afin que leurs modèles refusent les requêtes préjudiciables, mais toute personne qui télécharge les poids peut annuler cette protection. Un modèle peut être « ablitéré », son comportement de refus supprimé en projetant quelques directions hors de son…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_f52c1c21": {
+      "fr": "SDK Qwen Code TypeScript Version v0.1.66",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_f84a48e1": {
+      "fr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.35.1 de l'interface CLI Source: interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.35.0 de l'interface CLI Source: interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.34.0 de l'interface CLI Source: interface CLI…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_6da1f1d1": {
+      "fr": "Publication de Qwen Code v0.35.1",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_6ec71171": {
+      "fr": "Points marquants Les SDK TypeScript et Python définissent désormais par défaut les sessions stream-JSON sur Demander des autorisations sur les CLI compatibles, les modes et les paramètres explicites continuant de primer. (#23178) Le démon local peut désormais planifier des sauvegardes chiffrées vers Alibaba Cloud OSS en même temps que des sauvegardes de répertoires, avec des tentatives indépendantes et des données masquées…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_4b76ec6f": {
+      "fr": "Semantic-Agent: un cadre pour l'ingénierie des ontologies avec des agents basés sur les LLM",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_5b503247": {
+      "fr": "arXiv:2612.47277v1 Type d’annonce: nouveau Résumé: Les modèles de langage ont démontré leurs capacités en matière d’ingénierie des ontologies et de tâches connexes, notamment l’exploration, l’édition et l’alignement des ontologies. Dans ce travail, nous présentons Semantic-Agent, un framework open source qui permet aux agents de modèles de langage de travailler avec des ontologies…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_d86b9bfd": {
+      "fr": "Benchmarks, compétences et workflows: l’IA agentique pour les simulations de matériaux",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_5ebdb94d": {
+      "fr": "arXiv: 2612.47202v1 Type d’annonce: nouveau Résumé: Les agents d’intelligence artificielle (IA) peuvent désormais effectuer de manière autonome des tâches de complexité variable, allant des tâches d’ingénierie logicielle avancées aux problèmes mathématiques de pointe. Nous évaluons les capacités nécessaires en physique computationnelle de la matière condensée et en science des matériaux,…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_62ec8935": {
+      "fr": "Probabilité contextuelle à partir de la minimalité sémantique: coûts d'information exacts dans la prise de décision",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_b52e7d45": {
+      "fr": "arXiv:2612.47203v1 Type d’annonce: nouveau Résumé: Comment l’exigence de minimalité sémantique contraint-elle la représentation probabiliste des systèmes de décision? Nous étudions cette question à l'aide d'un modèle de décision à ressources partagées dans lequel différentes procédures de préparation peuvent avoir une signification opérationnelle identique. En…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_2e9c457f": {
+      "fr": "Les graphiques de recommandations exécutables améliorent la prise de décision des grands modèles de langage dans la leucémie aiguë myéloïde",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_e19321f7": {
+      "fr": "arXiv: 2612.47207v1 Type d’annonce: nouveau Résumé: Objectif: Évaluer comment les grands modèles de langage traduisent les connaissances cliniques en évaluations spécifiques à chaque cas et en recommandations de prise en charge, et si l’aide aux lignes directrices exécutables améliore cette fidélité de la connaissance à l’action. Méthodes: Nous avons développé AMLbench, un…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_b5ad32f5": {
+      "fr": "Apprentissage automatique",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_4ccf4005": {
+      "fr": "arXiv:2612.47254v1 Type d’annonce: nouveau Résumé: Nous présentons l’apprentissage automatique, un problème dans lequel un agent d’IA se prépare à travailler dans un domaine nouveau en n’utilisant qu’un corpus brut, puis est testé en conditions d’examen à livre ouvert. Les agents peuvent toujours utiliser la mise à l’échelle de l’inférence pour transformer davantage de calculs en une plus grande précision. Nous définissons donc leur expertise…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_afdf95e2": {
+      "fr": "RSI en boucle: lorsque l’ensemble consolidé est supérieur à la somme de ses parties",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_055b24a6": {
+      "fr": "arXiv: 2612.47265v1 Type d’annonce: nouveau Résumé: L’auto-amélioration récursive (AAR) repose de plus en plus sur la recherche par embranchement au sein de populations d’agents auto-modifiés. Nous identifions deux limites structurelles de ce paradigme. Premièrement, les progrès utiles peuvent se fragmenter entre les lignées: une population peut accumuler…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_a002debe": {
+      "fr": "CausalMix: benchmarking de la découverte causale hybride avec des modèles de langage",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_38bdc562": {
+      "fr": "arXiv:2612.47348v1 Type d’annonce: nouveau Résumé: Les méthodes classiques de découverte causale déduisent la structure à partir de données numériques. Les grands modèles de langage (LLM) peuvent également s’appuyer sur des connaissances préalables concernant les variables et les mécanismes causaux. La combinaison de ces sources améliore-t-elle la reconstitution des graphes? Lorsque les noms des variables et les échantillons suggèrent…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_22672fb7": {
+      "fr": "QuRepair: réparation de LLM guidée par le diagnostic pour les logiciels quantiques multi-frameworks",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_286f89af": {
+      "fr": "arXiv: 2612.47351v1 Type d’annonce: nouveau Résumé: Les grands modèles de langage (LLM) ont démontré de solides performances dans la réparation de programmes classiques, mais les programmes quantiques posent des défis liés aux opérations, à la sémantique et aux cadres de programmation spécifiques au domaine quantique. Nous présentons QuRepair, un outil de réparation structuré tenant compte des spécificités quantiques…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_5f752c4d": {
+      "fr": "Les résidus d'attention fonctionnent mieux avec des blocs transformateurs entiers",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_63a36e7d": {
+      "fr": "arXiv: 2612.47402v1 Type d’annonce: nouveau Résumé: Les résidus d’attention (AttnRes) permettent à chaque couche de Transformer de prendre en compte les sorties d’attention et de MLP antérieures au lieu de recevoir leur simple somme. L’AttnRes complet attribue à chaque sortie son propre poids, tandis que l’AttnRes par blocs regroupe plusieurs sorties sous un seul poids afin d’économiser de la mémoire et…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_f59d57a4": {
+      "fr": "Un moteur qui formule ses propres questions scientifiques",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_f2f1dde0": {
+      "fr": "arXiv:2612.47516v1 Type d’annonce: nouveau Résumé: Les machines écrivent désormais du code, démontrent des théorèmes et ajustent des lois aux données, mais c’est toujours une personne qui choisit la question. Ici, un moteur déduit sa prochaine question des équations qu’il étudie, sans modèle de langage ni données d’entraînement. Chaque loi dérivée est valable sous certaines conditions, et…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_2590b0f3": {
+      "fr": "TraceVista: Comprendre les trajectoires des agents grâce à la compression cognitive hiérarchique",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_b951976b": {
+      "fr": "arXiv: 2612.47526v1 Type d’annonce: nouveau Résumé: Alors que les agents linguistiques se voient confier des tâches de plus en plus complexes, le travail humain passe de l’exécution à la compréhension, à l’examen et à l’orientation de la manière dont les agents les accomplissent. Pourtant, les journaux linéaires du raisonnement, des appels d’outils et des résultats rendent difficile la reconstruction de la manière dont les agents ont atteint leurs…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_c4a2a81b": {
+      "fr": "OmniRoute v3.8.55",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_d74e38f3": {
+      "fr": "OmniRoute v3.8.55 Registre complet des modifications: CHANGELOG.md → [3.8.55], également joint à cette version sous le nom CHANGELOG-v3.8.55.md. 📊 Version en chiffres 👥 Personnes ayant contribué 190 📝 Validations au cours du cycle (une PR intégrée par fusion ne compte qu'une seule fois) 979 🚦 PR intégrées par omni-queue 542 🔀 PR intégrées par fusion…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_47060ded": {
+      "fr": "OmniRoute v3.8.54-hotfix.1",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_44c2ba1d": {
+      "fr": "Version v3.8.54-hotfix.1",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_1475a245": {
+      "fr": "Zuora boucle le cycle d’optimisation des agents: transformation des traces de production pour l’apprentissage par renforcement agentique avec Amazon Bedrock AgentCore et Amazon SageMaker AI",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_b0541d35": {
+      "fr": "Zuora a fait passer son agent de triage des incidents d’astreinte de Claude Sonnet 4.5 au modèle Qwen3.6-27B à poids ouvert en utilisant uniquement des traces de production. Grâce à l'optimisation d'Amazon Bedrock AgentCore et à l'apprentissage par renforcement multi-tours d'Amazon SageMaker AI, Zuora a fait passer le taux de rappel des incidents P2 de 45,3 % à 93,3 % sur le trafic shadow en direct, avec…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_08da997b": {
+      "fr": "Show HN: Dardo, une réimplémentation Rust open source ultra-rapide de Skydive",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_df335053": {
+      "fr": "97 points · 57 commentaires — Dardo est un agent Mac open source que vous contrôlez en parlant. La reconnaissance vocale fonctionne sur un modèle local; le raisonnement est assuré par votre abonnement Claude ou ChatGPT, une clé API ou votre propre modèle. C'est un… indépendant.",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_a70e7905": {
+      "fr": "Nous appelons le Congrès à protéger l’IA open source et à poids ouvert.",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_951dddf5": {
+      "fr": "1 248 points · 411 commentaires — https://web.archive.org/web/20261216004833/https://openintel...",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_62fd94e4": {
+      "fr": "Show HN: Grad – pile open source post-formation pour les développeurs",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
+    },
+    "t_d3a0fe20": {
+      "fr": "234 points · 28 commentaires — Au cours des six derniers mois, nous avons entraîné de petits modèles open-weight sur des traces LLM anonymisées provenant d’environnements de production, et ils ont battu Astra et Fable sur la plupart des tâches à portée très restreinte sur lesquelles nous avons travaillé…",
+      "provider": "mymemory",
+      "at": "2026-12-31T06:43:59.612Z"
     }
   }
 }

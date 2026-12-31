@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:43:52.320Z",
-  "reference_date": "2026-12-30",
+  "generated_at": "2026-12-31T06:43:59.612Z",
+  "reference_date": "2026-12-31",
   "source_count": 37,
   "ok_count": 34,
   "fail_count": 3,
@@ -15,8 +15,8 @@
   },
   "degraded": false,
   "translations": {
-    "translated": 67,
-    "untranslated": 99,
-    "cache_size": 136
+    "translated": 72,
+    "untranslated": 94,
+    "cache_size": 176
   }
 }

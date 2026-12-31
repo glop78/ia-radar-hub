@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-30T23:43:52.320Z",
+  "generated_at": "2026-12-31T06:43:59.612Z",
   "entries": [
     {
-      "id": "c_add_kilo/openrouter/auto_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
+      "id": "c_add_kilo/liquid/lfm-3-1.7b:free_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
       "kind": "added",
-      "entity_ref": "kilo/openrouter/auto",
-      "before": null,
-      "after": "Auto Router (Kilo Gateway)",
-      "source_url": "https://models.dev/?provider=kilo"
-    },
-    {
-      "id": "c_add_kilo/kilo-auto/free_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "added",
-      "entity_ref": "kilo/kilo-auto/free",
-      "before": null,
-      "after": "Auto Free (Kilo Gateway)",
-      "source_url": "https://models.dev/?provider=kilo"
-    },
-    {
-      "id": "c_add_kilo/recursive/flint-v1.1:free_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "added",
-      "entity_ref": "kilo/recursive/flint-v1.1:free",
-      "before": null,
-      "after": "Recursive: Flint 1.1 (free) (Kilo Gateway)",
-      "source_url": "https://models.dev/?provider=kilo"
-    },
-    {
-      "id": "c_add_kilo/scaledown/toolcall_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "added",
-      "entity_ref": "kilo/scaledown/toolcall",
-      "before": null,
-      "after": "ScaleDown: Toolcall (Kilo Gateway)",
-      "source_url": "https://models.dev/?provider=kilo"
-    },
-    {
-      "id": "c_add_kilo/scaledown/toolcall:free_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "added",
-      "entity_ref": "kilo/scaledown/toolcall:free",
-      "before": null,
-      "after": "ScaleDown: Toolcall (free) (Kilo Gateway)",
-      "source_url": "https://models.dev/?provider=kilo"
-    },
-    {
-      "id": "c_del_kilo/liquid/lfm-3-1.7b:free_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "removed",
       "entity_ref": "kilo/liquid/lfm-3-1.7b:free",
-      "before": "LiquidAI: LFM3-1.7B (free) (Kilo Gateway)",
-      "after": null,
+      "before": null,
+      "after": "LiquidAI: LFM3-1.7B (free) (Kilo Gateway)",
       "source_url": "https://models.dev/?provider=kilo"
     },
     {
-      "id": "c_del_kilo/stealth/glyph-cluster_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "removed",
+      "id": "c_add_kilo/stealth/glyph-cluster_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "added",
       "entity_ref": "kilo/stealth/glyph-cluster",
-      "before": "Glyph Cluster (Kilo Gateway)",
-      "after": null,
+      "before": null,
+      "after": "Glyph Cluster (Kilo Gateway)",
       "source_url": "https://models.dev/?provider=kilo"
     },
     {
-      "id": "c_del_kilo/google/lyria-3-clip-preview_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "removed",
+      "id": "c_add_kilo/google/lyria-3-clip-preview_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "added",
       "entity_ref": "kilo/google/lyria-3-clip-preview",
-      "before": "Lyria 3 Clip Preview (Kilo Gateway)",
-      "after": null,
+      "before": null,
+      "after": "Lyria 3 Clip Preview (Kilo Gateway)",
       "source_url": "https://models.dev/?provider=kilo"
     },
     {
-      "id": "c_del_kilo/google/lyria-3-pro-preview_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
-      "kind": "removed",
+      "id": "c_add_kilo/google/lyria-3-pro-preview_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "added",
       "entity_ref": "kilo/google/lyria-3-pro-preview",
-      "before": "Lyria 3 Pro Preview (Kilo Gateway)",
+      "before": null,
+      "after": "Lyria 3 Pro Preview (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_add_kilo/google/lyria-4_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "added",
+      "entity_ref": "kilo/google/lyria-4",
+      "before": null,
+      "after": "Google: Lyria 4 (Kilo Gateway)",
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/openrouter/auto_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "removed",
+      "entity_ref": "kilo/openrouter/auto",
+      "before": "Auto Router (Kilo Gateway)",
       "after": null,
       "source_url": "https://models.dev/?provider=kilo"
     },
     {
-      "id": "c_del_kilo/google/lyria-4_2026-12-30",
-      "date": "2026-12-30T23:43:52.320Z",
+      "id": "c_del_kilo/reflection/beam-contributor_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
       "kind": "removed",
-      "entity_ref": "kilo/google/lyria-4",
-      "before": "Google: Lyria 4 (Kilo Gateway)",
+      "entity_ref": "kilo/reflection/beam-contributor",
+      "before": "Reflection: Beam 1.0 Contributor (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/upstage/solar-mini-4-5-free_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "removed",
+      "entity_ref": "kilo/upstage/solar-mini-4-5-free",
+      "before": "Upstage: Solar Mini 4.5 (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/~recursive/flint-latest:free_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "removed",
+      "entity_ref": "kilo/~recursive/flint-latest:free",
+      "before": "Recursive: Flint Latest (free) (Kilo Gateway)",
+      "after": null,
+      "source_url": "https://models.dev/?provider=kilo"
+    },
+    {
+      "id": "c_del_kilo/kilo-auto/free_2026-12-31",
+      "date": "2026-12-31T06:43:59.612Z",
+      "kind": "removed",
+      "entity_ref": "kilo/kilo-auto/free",
+      "before": "Auto Free (Kilo Gateway)",
       "after": null,
       "source_url": "https://models.dev/?provider=kilo"
     }
